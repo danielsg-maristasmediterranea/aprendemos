@@ -1,0 +1,31 @@
+{
+  "_ayuda": "Cada palabra: en (inglés), es (español), emoji. En lugar del emoji puedes poner \"imagen\": \"img/archivo.png\". Mínimo 4 palabras por nivel.",
+  "nivel": 1,
+  "nombre": "Animales, frutas y colores",
+  "palabras": [
+    {"en": "cat", "es": "gato", "emoji": "🐱"},
+    {"en": "dog", "es": "perro", "emoji": "🐶"},
+    {"en": "fish", "es": "pez", "emoji": "🐟"},
+    {"en": "bird", "es": "pájaro", "emoji": "🐦"},
+    {"en": "cow", "es": "vaca", "emoji": "🐮"},
+    {"en": "pig", "es": "cerdo", "emoji": "🐷"},
+    {"en": "horse", "es": "caballo", "emoji": "🐴"},
+    {"en": "duck", "es": "pato", "emoji": "🦆"},
+    {"en": "apple", "es": "manzana", "emoji": "🍎"},
+    {"en": "banana", "es": "plátano", "emoji": "🍌"},
+    {"en": "orange", "es": "naranja", "emoji": "🍊"},
+    {"en": "sun", "es": "sol", "emoji": "☀️"},
+    {"en": "moon", "es": "luna", "emoji": "🌙"},
+    {"en": "star", "es": "estrella", "emoji": "⭐"},
+    {"en": "house", "es": "casa", "emoji": "🏠"},
+    {"en": "car", "es": "coche", "emoji": "🚗"},
+    {"en": "ball", "es": "pelota", "emoji": "⚽"},
+    {"en": "book", "es": "libro", "emoji": "📖"},
+    {"en": "tree", "es": "árbol", "emoji": "🌳"},
+    {"en": "flower", "es": "flor", "emoji": "🌸"},
+    {"en": "red", "es": "rojo", "emoji": "🔴"},
+    {"en": "blue", "es": "azul", "emoji": "🔵"},
+    {"en": "green", "es": "verde", "emoji": "🟢"},
+    {"en": "yellow", "es": "amarillo", "emoji": "🟡"}
+  ]
+}

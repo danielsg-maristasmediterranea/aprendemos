@@ -1,0 +1,92 @@
+{
+  "_ayuda": [
+    "Las operaciones se generan al azar a partir de estas reglas. Cada nivel tiene varios 'pasos' de dificultad creciente.",
+    "Con 'aciertosParaSubir' aciertos seguidos se pasa al paso siguiente; con 'fallosParaBajar' fallos seguidos se vuelve al anterior.",
+    "Al dominar el último paso se sube de nivel automáticamente.",
+    "Campos de cada paso:",
+    "  operaciones: lista con '+', '-', '×' o '÷'",
+    "  min, max: (sumas y restas) número más pequeño y resultado/número más grande",
+    "  sinLlevadas: true para sumas sin llevar y restas sin pedir prestado",
+    "  tablas: (× y ÷) lista de números por los que se multiplica o divide",
+    "  factor: (×) [mínimo, máximo] del otro número de la multiplicación. Por defecto [1, 10]",
+    "  cociente: (÷) [mínimo, máximo] del resultado de la división (siempre exacta). Por defecto [1, 10]",
+    "  huecos: true para que a veces falte un número de la operación (7 + ? = 12)"
+  ],
+  "preguntasPorRonda": 10,
+  "aciertosParaSubir": 5,
+  "fallosParaBajar": 2,
+  "niveles": [
+    {
+      "nivel": 1,
+      "nombre": "Sumas y restas hasta 20",
+      "pasos": [
+        { "operaciones": ["+"], "min": 1, "max": 10 },
+        { "operaciones": ["+", "-"], "min": 1, "max": 10 },
+        { "operaciones": ["+"], "min": 1, "max": 20, "sinLlevadas": true },
+        { "operaciones": ["+", "-"], "min": 1, "max": 20, "sinLlevadas": true },
+        { "operaciones": ["+", "-"], "min": 1, "max": 20 },
+        { "operaciones": ["+", "-"], "min": 1, "max": 20, "huecos": true }
+      ]
+    },
+    {
+      "nivel": 2,
+      "nombre": "Hasta 100 y primeras tablas",
+      "pasos": [
+        { "operaciones": ["+", "-"], "min": 2, "max": 50, "sinLlevadas": true },
+        { "operaciones": ["+", "-"], "min": 5, "max": 100, "sinLlevadas": true },
+        { "operaciones": ["+"], "min": 5, "max": 100 },
+        { "operaciones": ["+", "-"], "min": 5, "max": 100 },
+        { "operaciones": ["×"], "tablas": [2, 5, 10] },
+        { "operaciones": ["+", "-", "×"], "min": 5, "max": 100, "tablas": [2, 3, 4, 5, 10], "huecos": true }
+      ]
+    },
+    {
+      "nivel": 3,
+      "nombre": "Hasta 1.000, tablas y divisiones",
+      "pasos": [
+        { "operaciones": ["+", "-"], "min": 10, "max": 1000, "sinLlevadas": true },
+        { "operaciones": ["+", "-"], "min": 10, "max": 1000 },
+        { "operaciones": ["×"], "tablas": [2, 3, 4, 5, 6, 7, 8, 9, 10] },
+        { "operaciones": ["÷"], "tablas": [2, 5, 10] },
+        { "operaciones": ["÷"], "tablas": [2, 3, 4, 5, 6, 7, 8, 9] },
+        { "operaciones": ["×", "÷"], "tablas": [2, 3, 4, 5, 6, 7, 8, 9], "huecos": true }
+      ]
+    },
+    {
+      "nivel": 4,
+      "nombre": "Multiplicar y dividir números grandes",
+      "pasos": [
+        { "operaciones": ["×"], "factor": [10, 99], "tablas": [2, 3, 4, 5, 6, 7, 8, 9] },
+        { "operaciones": ["+", "-"], "min": 100, "max": 10000 },
+        { "operaciones": ["÷"], "tablas": [2, 3, 4, 5, 6, 7, 8, 9], "cociente": [2, 20] },
+        { "operaciones": ["×"], "factor": [100, 999], "tablas": [2, 3, 4, 5, 6, 7, 8, 9] },
+        { "operaciones": ["÷"], "tablas": [2, 3, 4, 5, 6, 7, 8, 9], "cociente": [10, 99] },
+        { "operaciones": ["+", "-", "×", "÷"], "min": 100, "max": 10000, "factor": [10, 99], "tablas": [2, 3, 4, 5, 6, 7, 8, 9], "cociente": [2, 30], "huecos": true }
+      ]
+    },
+    {
+      "nivel": 5,
+      "nombre": "Por dos cifras y hasta 100.000",
+      "pasos": [
+        { "operaciones": ["×"], "factor": [10, 99], "tablas": [10, 11, 12, 15, 20, 25] },
+        { "operaciones": ["+", "-"], "min": 1000, "max": 100000 },
+        { "operaciones": ["÷"], "tablas": [11, 12, 15, 20, 25], "cociente": [2, 12] },
+        { "operaciones": ["×"], "factor": [100, 999], "tablas": [11, 12, 15, 20, 25, 50] },
+        { "operaciones": ["÷"], "tablas": [2, 3, 4, 5, 6, 7, 8, 9], "cociente": [100, 999] },
+        { "operaciones": ["+", "-", "×", "÷"], "min": 1000, "max": 100000, "factor": [10, 99], "tablas": [11, 12, 15, 20, 25], "cociente": [2, 20], "huecos": true }
+      ]
+    },
+    {
+      "nivel": 6,
+      "nombre": "Grandes retos",
+      "pasos": [
+        { "operaciones": ["×"], "factor": [10, 99], "tablas": [12, 13, 14, 15, 16, 18, 21, 24, 25] },
+        { "operaciones": ["÷"], "tablas": [12, 15, 16, 18, 21, 24, 25, 32], "cociente": [2, 30] },
+        { "operaciones": ["+", "-"], "min": 10000, "max": 1000000 },
+        { "operaciones": ["×"], "factor": [100, 999], "tablas": [12, 15, 21, 25, 32, 45] },
+        { "operaciones": ["÷"], "tablas": [12, 15, 25, 32, 45], "cociente": [10, 99] },
+        { "operaciones": ["+", "-", "×", "÷"], "min": 10000, "max": 1000000, "factor": [10, 99], "tablas": [12, 15, 21, 25, 32], "cociente": [2, 50], "huecos": true }
+      ]
+    }
+  ]
+}

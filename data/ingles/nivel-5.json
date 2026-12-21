@@ -1,0 +1,31 @@
+{
+  "_ayuda": "Cada palabra: en (inglés), es (español), emoji. En lugar del emoji puedes poner \"imagen\": \"img/archivo.png\". Mínimo 4 palabras por nivel.",
+  "nivel": 5,
+  "nombre": "Acciones (verbos)",
+  "palabras": [
+    {"en": "run", "es": "correr", "emoji": "🏃"},
+    {"en": "swim", "es": "nadar", "emoji": "🏊"},
+    {"en": "dance", "es": "bailar", "emoji": "💃"},
+    {"en": "sing", "es": "cantar", "emoji": "🎤"},
+    {"en": "read", "es": "leer", "emoji": "📚"},
+    {"en": "write", "es": "escribir", "emoji": "✍️"},
+    {"en": "sleep", "es": "dormir", "emoji": "😴"},
+    {"en": "eat", "es": "comer", "emoji": "🍽️"},
+    {"en": "drink", "es": "beber", "emoji": "🥤"},
+    {"en": "cook", "es": "cocinar", "emoji": "🍳"},
+    {"en": "climb", "es": "escalar", "emoji": "🧗"},
+    {"en": "ride a bike", "es": "montar en bici", "emoji": "🚴"},
+    {"en": "play", "es": "jugar", "emoji": "🎮"},
+    {"en": "draw", "es": "dibujar", "emoji": "🎨"},
+    {"en": "listen", "es": "escuchar", "emoji": "🎧"},
+    {"en": "think", "es": "pensar", "emoji": "🤔"},
+    {"en": "laugh", "es": "reírse", "emoji": "😂"},
+    {"en": "cry", "es": "llorar", "emoji": "😭"},
+    {"en": "walk", "es": "caminar", "emoji": "🚶"},
+    {"en": "call", "es": "llamar por teléfono", "emoji": "📞"},
+    {"en": "wash", "es": "lavar", "emoji": "🧼"},
+    {"en": "skate", "es": "patinar", "emoji": "🛹"},
+    {"en": "fish", "es": "pescar", "emoji": "🎣"},
+    {"en": "grow", "es": "crecer", "emoji": "🌱"}
+  ]
+}

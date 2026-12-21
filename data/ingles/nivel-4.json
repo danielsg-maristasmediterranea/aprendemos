@@ -1,0 +1,31 @@
+{
+  "_ayuda": "Cada palabra: en (inglés), es (español), emoji. En lugar del emoji puedes poner \"imagen\": \"img/archivo.png\". Mínimo 4 palabras por nivel.",
+  "nivel": 4,
+  "nombre": "Lugares, transportes y profesiones",
+  "palabras": [
+    {"en": "hospital", "es": "hospital", "emoji": "🏥"},
+    {"en": "beach", "es": "playa", "emoji": "🏖️"},
+    {"en": "mountain", "es": "montaña", "emoji": "⛰️"},
+    {"en": "city", "es": "ciudad", "emoji": "🏙️"},
+    {"en": "castle", "es": "castillo", "emoji": "🏰"},
+    {"en": "island", "es": "isla", "emoji": "🏝️"},
+    {"en": "volcano", "es": "volcán", "emoji": "🌋"},
+    {"en": "desert", "es": "desierto", "emoji": "🏜️"},
+    {"en": "bridge", "es": "puente", "emoji": "🌉"},
+    {"en": "shop", "es": "tienda", "emoji": "🏪"},
+    {"en": "train", "es": "tren", "emoji": "🚆"},
+    {"en": "bus", "es": "autobús", "emoji": "🚌"},
+    {"en": "plane", "es": "avión", "emoji": "✈️"},
+    {"en": "boat", "es": "barco", "emoji": "⛵"},
+    {"en": "bike", "es": "bicicleta", "emoji": "🚲"},
+    {"en": "tractor", "es": "tractor", "emoji": "🚜"},
+    {"en": "helicopter", "es": "helicóptero", "emoji": "🚁"},
+    {"en": "doctor", "es": "médico", "emoji": "🧑‍⚕️"},
+    {"en": "teacher", "es": "profesor", "emoji": "🧑‍🏫"},
+    {"en": "cook", "es": "cocinero", "emoji": "🧑‍🍳"},
+    {"en": "farmer", "es": "granjero", "emoji": "🧑‍🌾"},
+    {"en": "firefighter", "es": "bombero", "emoji": "🧑‍🚒"},
+    {"en": "police officer", "es": "policía", "emoji": "👮"},
+    {"en": "astronaut", "es": "astronauta", "emoji": "🧑‍🚀"}
+  ]
+}

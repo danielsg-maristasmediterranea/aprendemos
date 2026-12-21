@@ -1,0 +1,31 @@
+{
+  "_ayuda": "Cada palabra: en (inglés), es (español), emoji. En lugar del emoji puedes poner \"imagen\": \"img/archivo.png\". Mínimo 4 palabras por nivel.",
+  "nivel": 2,
+  "nombre": "Familia, cuerpo, ropa y casa",
+  "palabras": [
+    {"en": "mother", "es": "madre", "emoji": "👩"},
+    {"en": "father", "es": "padre", "emoji": "👨"},
+    {"en": "baby", "es": "bebé", "emoji": "👶"},
+    {"en": "eye", "es": "ojo", "emoji": "👁️"},
+    {"en": "ear", "es": "oreja", "emoji": "👂"},
+    {"en": "nose", "es": "nariz", "emoji": "👃"},
+    {"en": "mouth", "es": "boca", "emoji": "👄"},
+    {"en": "hand", "es": "mano", "emoji": "✋"},
+    {"en": "foot", "es": "pie", "emoji": "🦶"},
+    {"en": "hat", "es": "sombrero", "emoji": "👒"},
+    {"en": "shoe", "es": "zapato", "emoji": "👟"},
+    {"en": "T-shirt", "es": "camiseta", "emoji": "👕"},
+    {"en": "dress", "es": "vestido", "emoji": "👗"},
+    {"en": "socks", "es": "calcetines", "emoji": "🧦"},
+    {"en": "pencil", "es": "lápiz", "emoji": "✏️"},
+    {"en": "school", "es": "colegio", "emoji": "🏫"},
+    {"en": "schoolbag", "es": "mochila", "emoji": "🎒"},
+    {"en": "chair", "es": "silla", "emoji": "🪑"},
+    {"en": "bed", "es": "cama", "emoji": "🛏️"},
+    {"en": "door", "es": "puerta", "emoji": "🚪"},
+    {"en": "clock", "es": "reloj", "emoji": "🕐"},
+    {"en": "milk", "es": "leche", "emoji": "🥛"},
+    {"en": "bread", "es": "pan", "emoji": "🍞"},
+    {"en": "egg", "es": "huevo", "emoji": "🥚"}
+  ]
+}

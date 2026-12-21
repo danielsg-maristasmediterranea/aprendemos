@@ -1,0 +1,31 @@
+{
+  "_ayuda": "tipo puede ser: racha, estrellas, aciertos, nivel, dias, rondasPerfectas, jefe, textos, subidas, pronunciadas, record. 'materia' (opcional) puede ser mates, lectura, ingles o juegos.",
+  "logros": [
+    { "id": "primer-acierto",  "nombre": "¡Primer paso!",      "emoji": "👣", "tipo": "aciertos", "valor": 1,   "descripcion": "Acierta tu primera pregunta." },
+    { "id": "racha-5",         "nombre": "¡En racha!",         "emoji": "🔥", "tipo": "racha",    "valor": 5,   "descripcion": "Acierta 5 seguidas." },
+    { "id": "racha-10",        "nombre": "¡Imparable!",        "emoji": "🚀", "tipo": "racha",    "valor": 10,  "descripcion": "Acierta 10 seguidas." },
+    { "id": "racha-25",        "nombre": "Supercerebro",       "emoji": "🧠", "tipo": "racha",    "valor": 25,  "descripcion": "Acierta 25 seguidas." },
+    { "id": "estrellas-50",    "nombre": "Cazaestrellas",      "emoji": "⭐", "tipo": "estrellas","valor": 50,  "descripcion": "Reúne 50 estrellas." },
+    { "id": "estrellas-200",   "nombre": "Constelación",       "emoji": "🌟", "tipo": "estrellas","valor": 200, "descripcion": "Reúne 200 estrellas." },
+    { "id": "estrellas-500",   "nombre": "Galaxia",            "emoji": "🌌", "tipo": "estrellas","valor": 500, "descripcion": "Reúne 500 estrellas." },
+    { "id": "mates-50",        "nombre": "Calculadora humana", "emoji": "🧮", "tipo": "aciertos", "materia": "mates", "valor": 50,  "descripcion": "Acierta 50 operaciones." },
+    { "id": "mates-200",       "nombre": "Maestro de números", "emoji": "🔢", "tipo": "aciertos", "materia": "mates", "valor": 200, "descripcion": "Acierta 200 operaciones." },
+    { "id": "lectura-30",      "nombre": "Ratón de biblioteca","emoji": "📚", "tipo": "aciertos", "materia": "lectura", "valor": 30, "descripcion": "Acierta 30 preguntas de lectura." },
+    { "id": "textos-1",        "nombre": "Primera lectura",    "emoji": "📖", "tipo": "textos",   "valor": 1,   "descripcion": "Termina tu primer texto." },
+    { "id": "textos-10",       "nombre": "Gran lector",        "emoji": "🤓", "tipo": "textos",   "valor": 10,  "descripcion": "Termina 10 textos distintos." },
+    { "id": "textos-40",       "nombre": "Devorador de libros","emoji": "🐛", "tipo": "textos",   "valor": 40,  "descripcion": "Termina 40 textos distintos." },
+    { "id": "ingles-30",       "nombre": "Hello, world!",      "emoji": "🇬🇧", "tipo": "aciertos", "materia": "ingles", "valor": 30, "descripcion": "Acierta 30 palabras en inglés." },
+    { "id": "ingles-150",      "nombre": "Políglota",          "emoji": "🌍", "tipo": "aciertos", "materia": "ingles", "valor": 150, "descripcion": "Acierta 150 palabras en inglés." },
+    { "id": "habla-1",         "nombre": "¡Te he entendido!",  "emoji": "🎤", "tipo": "pronunciadas", "valor": 1,  "descripcion": "Di una palabra en inglés y que la app la entienda." },
+    { "id": "habla-20",        "nombre": "Qué buen acento",    "emoji": "🗣️", "tipo": "pronunciadas", "valor": 20, "descripcion": "Di bien 20 palabras en inglés en voz alta." },
+    { "id": "perfecta-1",      "nombre": "¡Pleno!",            "emoji": "💯", "tipo": "rondasPerfectas", "valor": 1, "descripcion": "Termina una ronda sin fallos." },
+    { "id": "perfecta-10",     "nombre": "Perfeccionista",     "emoji": "🏅", "tipo": "rondasPerfectas", "valor": 10, "descripcion": "Termina 10 rondas sin fallos." },
+    { "id": "sube-nivel",      "nombre": "¡Subo de nivel!",    "emoji": "📈", "tipo": "subidas",  "valor": 1,   "descripcion": "Sube de nivel jugando en cualquier materia." },
+    { "id": "dias-3",          "nombre": "Constante",          "emoji": "📅", "tipo": "dias",     "valor": 3,   "descripcion": "Practica 3 días distintos." },
+    { "id": "dias-10",         "nombre": "Hábito de campeón",  "emoji": "🏆", "tipo": "dias",     "valor": 10,  "descripcion": "Practica 10 días distintos." },
+    { "id": "jefe-1",          "nombre": "Vencedor del jefe",  "emoji": "🐉", "tipo": "jefe",     "valor": 1,   "descripcion": "Derrota a un jefe final." },
+    { "id": "jefe-5",          "nombre": "Cazador de jefes",   "emoji": "⚔️", "tipo": "jefe",     "valor": 5,   "descripcion": "Derrota a 5 jefes finales." },
+    { "id": "record-15",       "nombre": "Rayo veloz",         "emoji": "⚡", "tipo": "record",   "valor": 15,  "descripcion": "Acierta 15 en la contrarreloj." },
+    { "id": "record-30",       "nombre": "Supersónico",        "emoji": "🌠", "tipo": "record",   "valor": 30,  "descripcion": "Acierta 30 en la contrarreloj." }
+  ]
+}

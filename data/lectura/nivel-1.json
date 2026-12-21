@@ -1,0 +1,517 @@
+{
+  "nivel": 1,
+  "textos": [
+    {
+      "id": "l1-001",
+      "titulo": "El gato de Lía",
+      "emoji": "🐱",
+      "texto": "Lía tiene un gato. El gato se llama Bigotes. Es gris y tiene los ojos verdes.\n\nA Bigotes le gusta dormir en el sofá. Por la tarde, juega con una pelota roja. Lía lo quiere mucho.",
+      "preguntas": [
+        {
+          "pregunta": "¿Cómo se llama el gato?",
+          "opciones": [
+            "Bigotes",
+            "Pelusa",
+            "Manchas"
+          ]
+        },
+        {
+          "pregunta": "¿De qué color es el gato?",
+          "opciones": [
+            "Gris",
+            "Negro",
+            "Blanco"
+          ]
+        },
+        {
+          "pregunta": "¿Dónde le gusta dormir a Bigotes?",
+          "opciones": [
+            "En el sofá",
+            "En la cama",
+            "En la silla"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-002",
+      "titulo": "La huerta del abuelo",
+      "emoji": "🥕",
+      "texto": "El abuelo Tomás tiene una huerta. En la huerta hay tomates, lechugas y zanahorias.\n\nHugo ayuda a su abuelo. Los dos riegan las plantas con una regadera azul. Después, recogen tres zanahorias grandes para la cena.",
+      "preguntas": [
+        {
+          "pregunta": "¿Quién tiene una huerta?",
+          "opciones": [
+            "El abuelo Tomás",
+            "La tía Rosa",
+            "El vecino Luis"
+          ]
+        },
+        {
+          "pregunta": "¿De qué color es la regadera?",
+          "opciones": [
+            "Azul",
+            "Verde",
+            "Amarilla"
+          ]
+        },
+        {
+          "pregunta": "¿Cuántas zanahorias recogen?",
+          "opciones": [
+            "Tres",
+            "Dos",
+            "Cinco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-003",
+      "titulo": "El primer día de cole",
+      "emoji": "🎒",
+      "texto": "Hoy es el primer día de colegio. Aisha lleva una mochila nueva. Es morada y tiene estrellas.\n\nEn clase, la maestra Carmen saluda a todos. Aisha se sienta al lado de Pablo. Pablo le presta un lápiz. ¡Ya son amigos!",
+      "preguntas": [
+        {
+          "pregunta": "¿De qué color es la mochila de Aisha?",
+          "opciones": [
+            "Morada",
+            "Rosa",
+            "Naranja"
+          ]
+        },
+        {
+          "pregunta": "¿Cómo se llama la maestra?",
+          "opciones": [
+            "Carmen",
+            "Lucía",
+            "Marta"
+          ]
+        },
+        {
+          "pregunta": "¿Qué le presta Pablo a Aisha?",
+          "opciones": [
+            "Un lápiz",
+            "Una goma",
+            "Un cuento"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-004",
+      "titulo": "La abeja",
+      "emoji": "🐝",
+      "texto": "La abeja es un insecto pequeño. Tiene alas y rayas amarillas y negras.\n\nLas abejas vuelan de flor en flor. Toman el néctar de las flores. Con el néctar, hacen la miel. Viven todas juntas en una colmena.",
+      "preguntas": [
+        {
+          "pregunta": "¿De qué color son las rayas de la abeja?",
+          "opciones": [
+            "Amarillas y negras",
+            "Rojas y blancas",
+            "Verdes y azules"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hacen las abejas con el néctar?",
+          "opciones": [
+            "Miel",
+            "Leche",
+            "Pan"
+          ]
+        },
+        {
+          "pregunta": "¿Dónde viven las abejas?",
+          "opciones": [
+            "En una colmena",
+            "En una cueva",
+            "En un nido"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-005",
+      "titulo": "Un día de nieve",
+      "emoji": "⛄",
+      "texto": "Es invierno y hace mucho frío. Por la mañana, todo está blanco. ¡Ha nevado!\n\nMarco y su hermana Inés salen al jardín. Llevan gorro, bufanda y guantes. Hacen un muñeco de nieve. Le ponen una nariz de zanahoria y dos botones.",
+      "preguntas": [
+        {
+          "pregunta": "¿En qué estación pasa la historia?",
+          "opciones": [
+            "En invierno",
+            "En verano",
+            "En otoño"
+          ]
+        },
+        {
+          "pregunta": "¿Cómo se llama la hermana de Marco?",
+          "opciones": [
+            "Inés",
+            "Clara",
+            "Sofía"
+          ]
+        },
+        {
+          "pregunta": "¿Qué le ponen de nariz al muñeco?",
+          "opciones": [
+            "Una zanahoria",
+            "Un botón",
+            "Una piedra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-006",
+      "titulo": "El perro Toby",
+      "emoji": "🐶",
+      "texto": "Toby es un perro marrón con una mancha blanca. Vive con la familia de Daniel.\n\nCada tarde, Daniel y Toby van al parque. Toby corre detrás de un palo. Luego bebe agua de una fuente. Al volver a casa, Toby está muy cansado y se duerme.",
+      "preguntas": [
+        {
+          "pregunta": "¿De qué color es Toby?",
+          "opciones": [
+            "Marrón",
+            "Negro",
+            "Gris"
+          ]
+        },
+        {
+          "pregunta": "¿Adónde van Daniel y Toby cada tarde?",
+          "opciones": [
+            "Al parque",
+            "A la playa",
+            "Al colegio"
+          ]
+        },
+        {
+          "pregunta": "¿Detrás de qué corre Toby?",
+          "opciones": [
+            "De un palo",
+            "De un gato",
+            "De una bici"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-007",
+      "titulo": "Batido de plátano",
+      "emoji": "🍌",
+      "texto": "Vamos a hacer un batido de plátano. Necesitas un plátano, un vaso de leche y una cucharada de miel.\n\nPrimero, pela el plátano. Después, ponlo en la batidora con la leche y la miel. Pide a un adulto que la encienda. ¡Ya puedes beber tu batido!",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué fruta lleva el batido?",
+          "opciones": [
+            "Plátano",
+            "Fresa",
+            "Manzana"
+          ]
+        },
+        {
+          "pregunta": "¿Qué haces primero?",
+          "opciones": [
+            "Pelar el plátano",
+            "Echar la leche",
+            "Beber el batido"
+          ]
+        },
+        {
+          "pregunta": "¿Cuántas cucharadas de miel necesitas?",
+          "opciones": [
+            "Una",
+            "Dos",
+            "Tres"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-008",
+      "titulo": "La mariquita Pepa",
+      "emoji": "🐞",
+      "texto": "En el jardín vive una mariquita. Se llama Pepa. Es roja y tiene siete puntos negros.\n\nPepa sube por una hoja verde. Desde arriba, ve una mariposa y una hormiga. Pepa abre sus alas y vuela hasta una flor.",
+      "preguntas": [
+        {
+          "pregunta": "¿Cómo se llama la mariquita?",
+          "opciones": [
+            "Pepa",
+            "Lola",
+            "Rita"
+          ]
+        },
+        {
+          "pregunta": "¿Cuántos puntos negros tiene?",
+          "opciones": [
+            "Siete",
+            "Cinco",
+            "Nueve"
+          ]
+        },
+        {
+          "pregunta": "¿Adónde vuela Pepa al final?",
+          "opciones": [
+            "A una flor",
+            "A un árbol",
+            "A una piedra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-009",
+      "titulo": "En la playa",
+      "emoji": "🏖️",
+      "texto": "Es verano. Nora va a la playa con su papá y su mamá.\n\nNora hace un castillo de arena con un cubo amarillo. Su papá busca conchas. Su mamá lee un libro bajo la sombrilla. Después, todos se bañan en el mar. ¡El agua está fresquita!",
+      "preguntas": [
+        {
+          "pregunta": "¿Con quién va Nora a la playa?",
+          "opciones": [
+            "Con su papá y su mamá",
+            "Con sus abuelos",
+            "Con su tía"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hace Nora con el cubo?",
+          "opciones": [
+            "Un castillo de arena",
+            "Un muñeco de nieve",
+            "Un pastel de barro"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hace la mamá de Nora?",
+          "opciones": [
+            "Lee un libro",
+            "Busca conchas",
+            "Hace un castillo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-010",
+      "titulo": "El cumpleaños de Iker",
+      "emoji": "🎂",
+      "texto": "Hoy es el cumpleaños de Iker. Cumple siete años.\n\nSus amigos vienen a casa. Hay globos de colores y una tarta de chocolate. Iker sopla las velas y todos aplauden. Su amiga Wei le regala un libro de dinosaurios. ¡Qué contento está Iker!",
+      "preguntas": [
+        {
+          "pregunta": "¿Cuántos años cumple Iker?",
+          "opciones": [
+            "Siete",
+            "Seis",
+            "Ocho"
+          ]
+        },
+        {
+          "pregunta": "¿De qué es la tarta?",
+          "opciones": [
+            "De chocolate",
+            "De fresa",
+            "De limón"
+          ]
+        },
+        {
+          "pregunta": "¿Qué le regala Wei?",
+          "opciones": [
+            "Un libro de dinosaurios",
+            "Un balón de fútbol",
+            "Un puzle de animales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-011",
+      "titulo": "Llega el otoño",
+      "emoji": "🍂",
+      "texto": "En otoño, las hojas de los árboles cambian de color. Se ponen amarillas, naranjas y marrones. Luego caen al suelo.\n\nLa ardilla guarda nueces y bellotas para el invierno. A Lucas le gusta saltar sobre las hojas secas. ¡Hacen crac, crac!",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué cambia de color en otoño?",
+          "opciones": [
+            "Las hojas",
+            "Las flores",
+            "Las piedras"
+          ]
+        },
+        {
+          "pregunta": "¿Qué guarda la ardilla?",
+          "opciones": [
+            "Nueces y bellotas",
+            "Fresas y uvas",
+            "Pan y queso"
+          ]
+        },
+        {
+          "pregunta": "¿Qué le gusta hacer a Lucas?",
+          "opciones": [
+            "Saltar sobre las hojas",
+            "Subir a los árboles",
+            "Coger flores"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-012",
+      "titulo": "El pez Burbuja",
+      "emoji": "🐠",
+      "texto": "Carla tiene un pez en una pecera. El pez se llama Burbuja. Es naranja y nada muy rápido.\n\nCada mañana, Carla le da un poco de comida. Burbuja sube y abre la boca. En la pecera hay piedras azules y una planta.",
+      "preguntas": [
+        {
+          "pregunta": "¿Dónde vive Burbuja?",
+          "opciones": [
+            "En una pecera",
+            "En un río",
+            "En el mar"
+          ]
+        },
+        {
+          "pregunta": "¿De qué color es Burbuja?",
+          "opciones": [
+            "Naranja",
+            "Azul",
+            "Verde"
+          ]
+        },
+        {
+          "pregunta": "¿Cuándo le da Carla la comida?",
+          "opciones": [
+            "Cada mañana",
+            "Cada noche",
+            "Cada tarde"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-013",
+      "titulo": "La granja de la tía Elena",
+      "emoji": "🐄",
+      "texto": "Rocío visita la granja de su tía Elena. En la granja hay muchos animales.\n\nHay dos vacas, un caballo y cinco gallinas. Las gallinas ponen huevos. Rocío ayuda a su tía a recoger los huevos en una cesta. ¡Hoy hay ocho huevos!",
+      "preguntas": [
+        {
+          "pregunta": "¿De quién es la granja?",
+          "opciones": [
+            "De la tía Elena",
+            "Del abuelo Juan",
+            "De la prima Ana"
+          ]
+        },
+        {
+          "pregunta": "¿Cuántas vacas hay en la granja?",
+          "opciones": [
+            "Dos",
+            "Tres",
+            "Cinco"
+          ]
+        },
+        {
+          "pregunta": "¿Cuántos huevos hay hoy?",
+          "opciones": [
+            "Ocho",
+            "Cinco",
+            "Diez"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-014",
+      "titulo": "Un día de lluvia",
+      "emoji": "☔",
+      "texto": "Hoy llueve mucho. Samuel se pone sus botas verdes y su chubasquero amarillo. Coge su paraguas.\n\nEn la calle hay muchos charcos. Samuel salta en un charco. ¡Plof! Después de la lluvia sale el sol. En el cielo aparece un arcoíris.",
+      "preguntas": [
+        {
+          "pregunta": "¿De qué color son las botas de Samuel?",
+          "opciones": [
+            "Verdes",
+            "Rojas",
+            "Azules"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hace Samuel en la calle?",
+          "opciones": [
+            "Salta en un charco",
+            "Juega al balón",
+            "Monta en bici"
+          ]
+        },
+        {
+          "pregunta": "¿Qué aparece en el cielo al final?",
+          "opciones": [
+            "Un arcoíris",
+            "Una nube negra",
+            "La luna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-015",
+      "titulo": "Copo y la zanahoria",
+      "emoji": "🐰",
+      "texto": "Había una vez un conejo llamado Copo. Era blanco y tenía las orejas muy largas.\n\nUn día, Copo encontró una zanahoria enorme. No podía llevarla solo. Sus amigos el erizo y la tortuga le ayudaron. Al final, ¡los tres se la comieron juntos!",
+      "preguntas": [
+        {
+          "pregunta": "¿Cómo se llamaba el conejo?",
+          "opciones": [
+            "Copo",
+            "Nube",
+            "Tambor"
+          ]
+        },
+        {
+          "pregunta": "¿Qué encontró Copo?",
+          "opciones": [
+            "Una zanahoria enorme",
+            "Una manzana roja",
+            "Una seta grande"
+          ]
+        },
+        {
+          "pregunta": "¿Quiénes le ayudaron?",
+          "opciones": [
+            "El erizo y la tortuga",
+            "El zorro y el búho",
+            "La rana y el pato"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-016",
+      "titulo": "Lávate las manos",
+      "emoji": "🧼",
+      "texto": "Antes de comer, hay que lavarse las manos. Es muy fácil.\n\nPrimero, moja las manos con agua. Después, pon un poco de jabón. Frota bien las manos y los dedos mientras cuentas hasta veinte. Luego, aclara con agua. Por último, sécate con una toalla.",
+      "preguntas": [
+        {
+          "pregunta": "¿Cuándo hay que lavarse las manos?",
+          "opciones": [
+            "Antes de comer",
+            "Antes de jugar",
+            "Antes de dormir"
+          ]
+        },
+        {
+          "pregunta": "¿Hasta qué número cuentas mientras frotas?",
+          "opciones": [
+            "Hasta veinte",
+            "Hasta diez",
+            "Hasta cinco"
+          ]
+        },
+        {
+          "pregunta": "¿Con qué te secas las manos?",
+          "opciones": [
+            "Con una toalla",
+            "Con un papel",
+            "Con la ropa"
+          ]
+        }
+      ]
+    }
+  ]
+}

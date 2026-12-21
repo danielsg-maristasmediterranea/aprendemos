@@ -1,0 +1,21 @@
+{
+  "_ayuda": "Lista de archivos de contenido. Si añades un nivel nuevo de lectura o inglés, añádelo aquí y en ARCHIVOS dentro de sw.js.",
+  "matematicas": "data/matematicas/niveles.json",
+  "logros": "data/logros.json",
+  "lectura": {
+    "1": "data/lectura/nivel-1.json",
+    "2": "data/lectura/nivel-2.json",
+    "3": "data/lectura/nivel-3.json",
+    "4": "data/lectura/nivel-4.json",
+    "5": "data/lectura/nivel-5.json",
+    "6": "data/lectura/nivel-6.json"
+  },
+  "ingles": {
+    "1": "data/ingles/nivel-1.json",
+    "2": "data/ingles/nivel-2.json",
+    "3": "data/ingles/nivel-3.json",
+    "4": "data/ingles/nivel-4.json",
+    "5": "data/ingles/nivel-5.json",
+    "6": "data/ingles/nivel-6.json"
+  }
+}

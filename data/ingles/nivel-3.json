@@ -1,0 +1,31 @@
+{
+  "_ayuda": "Cada palabra: en (inglés), es (español), emoji. En lugar del emoji puedes poner \"imagen\": \"img/archivo.png\". Mínimo 4 palabras por nivel.",
+  "nivel": 3,
+  "nombre": "Animales salvajes, tiempo y comida",
+  "palabras": [
+    {"en": "lion", "es": "león", "emoji": "🦁"},
+    {"en": "tiger", "es": "tigre", "emoji": "🐯"},
+    {"en": "elephant", "es": "elefante", "emoji": "🐘"},
+    {"en": "monkey", "es": "mono", "emoji": "🐒"},
+    {"en": "snake", "es": "serpiente", "emoji": "🐍"},
+    {"en": "frog", "es": "rana", "emoji": "🐸"},
+    {"en": "rabbit", "es": "conejo", "emoji": "🐰"},
+    {"en": "bear", "es": "oso", "emoji": "🐻"},
+    {"en": "penguin", "es": "pingüino", "emoji": "🐧"},
+    {"en": "rain", "es": "lluvia", "emoji": "🌧️"},
+    {"en": "snow", "es": "nieve", "emoji": "❄️"},
+    {"en": "cloud", "es": "nube", "emoji": "☁️"},
+    {"en": "rainbow", "es": "arcoíris", "emoji": "🌈"},
+    {"en": "strawberry", "es": "fresa", "emoji": "🍓"},
+    {"en": "grapes", "es": "uvas", "emoji": "🍇"},
+    {"en": "carrot", "es": "zanahoria", "emoji": "🥕"},
+    {"en": "tomato", "es": "tomate", "emoji": "🍅"},
+    {"en": "water", "es": "agua", "emoji": "💧"},
+    {"en": "cake", "es": "tarta", "emoji": "🎂"},
+    {"en": "ice cream", "es": "helado", "emoji": "🍦"},
+    {"en": "pizza", "es": "pizza", "emoji": "🍕"},
+    {"en": "sandwich", "es": "bocadillo", "emoji": "🥪"},
+    {"en": "cheese", "es": "queso", "emoji": "🧀"},
+    {"en": "soup", "es": "sopa", "emoji": "🍲"}
+  ]
+}

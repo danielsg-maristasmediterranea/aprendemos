@@ -1,0 +1,31 @@
+{
+  "_ayuda": "Cada palabra: en (inglés), es (español), emoji. En lugar del emoji puedes poner \"imagen\": \"img/archivo.png\". Mínimo 4 palabras por nivel.",
+  "nivel": 6,
+  "nombre": "Adjetivos y emociones",
+  "palabras": [
+    {"en": "happy", "es": "feliz", "emoji": "😀"},
+    {"en": "sad", "es": "triste", "emoji": "😢"},
+    {"en": "angry", "es": "enfadado", "emoji": "😠"},
+    {"en": "scared", "es": "asustado", "emoji": "😨"},
+    {"en": "tired", "es": "cansado", "emoji": "😫"},
+    {"en": "surprised", "es": "sorprendido", "emoji": "😮"},
+    {"en": "bored", "es": "aburrido", "emoji": "🥱"},
+    {"en": "hot", "es": "caluroso", "emoji": "🥵"},
+    {"en": "cold", "es": "frío", "emoji": "🥶"},
+    {"en": "fast", "es": "rápido", "emoji": "🏎️"},
+    {"en": "slow", "es": "lento", "emoji": "🐢"},
+    {"en": "strong", "es": "fuerte", "emoji": "💪"},
+    {"en": "sick", "es": "enfermo", "emoji": "🤒"},
+    {"en": "delicious", "es": "delicioso", "emoji": "😋"},
+    {"en": "brave", "es": "valiente", "emoji": "🦸"},
+    {"en": "loud", "es": "ruidoso", "emoji": "📢"},
+    {"en": "quiet", "es": "silencioso", "emoji": "🤫"},
+    {"en": "heavy", "es": "pesado", "emoji": "🏋️"},
+    {"en": "light", "es": "ligero", "emoji": "🪶"},
+    {"en": "old", "es": "viejo", "emoji": "👴"},
+    {"en": "young", "es": "joven", "emoji": "🧒"},
+    {"en": "rich", "es": "rico", "emoji": "💰"},
+    {"en": "clever", "es": "listo", "emoji": "🧠"},
+    {"en": "funny", "es": "divertido", "emoji": "🤣"}
+  ]
+}

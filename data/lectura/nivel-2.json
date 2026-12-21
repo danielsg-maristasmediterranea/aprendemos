@@ -1,0 +1,637 @@
+{
+  "nivel": 2,
+  "textos": [
+    {
+      "id": "l2-001",
+      "titulo": "Martina y la cometa",
+      "emoji": "🪁",
+      "texto": "El domingo hacía mucho viento. Martina y su abuelo Andrés fueron a la colina con una cometa nueva. La cometa tenía forma de pez y era verde y azul.\n\nAl principio, la cometa no subía. Se caía una y otra vez. Entonces, su abuelo le enseñó a correr contra el viento. ¡La cometa subió muy alto! Martina se rio y dio saltos de alegría. Fue una tarde estupenda.",
+      "preguntas": [
+        {
+          "pregunta": "¿Con quién fue Martina a la colina?",
+          "opciones": [
+            "Con su abuelo Andrés",
+            "Con su padre",
+            "Con su prima Lola"
+          ]
+        },
+        {
+          "pregunta": "¿Qué forma tenía la cometa?",
+          "opciones": [
+            "De pez",
+            "De pájaro",
+            "De estrella"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué consiguió subir la cometa?",
+          "opciones": [
+            "Porque Martina corrió contra el viento",
+            "Porque de pronto dejó de hacer viento",
+            "Porque el abuelo la lanzó desde un árbol"
+          ]
+        },
+        {
+          "pregunta": "¿Cómo se sintió Martina al final?",
+          "opciones": [
+            "Muy alegre",
+            "Muy enfadada",
+            "Muy aburrida"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-002",
+      "titulo": "Cómo viven las hormigas",
+      "emoji": "🐜",
+      "texto": "Las hormigas son insectos muy pequeños, pero muy fuertes. Pueden llevar cosas más pesadas que su propio cuerpo.\n\nViven en grupos muy grandes, dentro de un hormiguero. El hormiguero está bajo la tierra y tiene muchos túneles y salas. En cada hormiguero hay una reina, que pone los huevos. Las demás hormigas trabajan: buscan comida, cuidan de las crías y limpian.\n\nEn verano guardan mucha comida. Así, en invierno no tienen que salir.",
+      "preguntas": [
+        {
+          "pregunta": "¿Dónde viven las hormigas?",
+          "opciones": [
+            "En un hormiguero",
+            "En una colmena",
+            "En un árbol"
+          ]
+        },
+        {
+          "pregunta": "¿Quién pone los huevos?",
+          "opciones": [
+            "La reina",
+            "Todas las hormigas",
+            "Las crías"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué guardan comida en verano?",
+          "opciones": [
+            "Para tener comida en invierno",
+            "Para regalarla a otros insectos",
+            "Para construir el hormiguero"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-003",
+      "titulo": "La nueva compañera",
+      "emoji": "🌍",
+      "texto": "Un lunes llegó una niña nueva a la clase de segundo. Se llamaba Amira y venía de Marruecos. Al principio estaba muy callada y miraba al suelo.\n\nEn el recreo, Lucas se acercó a ella con una pelota y le preguntó: «¿Quieres jugar con nosotros?». Amira sonrió y dijo que sí. Jugaron todo el recreo.\n\nAl día siguiente, Amira enseñó a sus compañeros a decir «hola» en árabe: «salam». ¡A todos les encantó!",
+      "preguntas": [
+        {
+          "pregunta": "¿De dónde venía Amira?",
+          "opciones": [
+            "De Marruecos",
+            "De China",
+            "De Italia"
+          ]
+        },
+        {
+          "pregunta": "¿Qué llevaba Lucas en el recreo?",
+          "opciones": [
+            "Una pelota",
+            "Una comba",
+            "Un cuento"
+          ]
+        },
+        {
+          "pregunta": "¿Cómo se sentía Amira al principio?",
+          "opciones": [
+            "Tímida",
+            "Enfadada",
+            "Muy contenta"
+          ]
+        },
+        {
+          "pregunta": "Según el texto, ¿cómo se dice «hola» en árabe?",
+          "opciones": [
+            "Salam",
+            "Ciao",
+            "Hello"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-004",
+      "titulo": "El árbol de la plaza",
+      "emoji": "🌳",
+      "texto": "En la plaza del pueblo hay un árbol muy viejo. Cada estación del año, el árbol cambia.\n\nEn primavera le salen hojas nuevas y flores blancas. En verano tiene muchas hojas verdes y da una sombra fresquita. En otoño sus hojas se vuelven doradas y caen al suelo.\n\nEn invierno sus ramas se quedan sin hojas, pero el árbol no está triste: está descansando para volver a florecer.",
+      "preguntas": [
+        {
+          "pregunta": "¿Dónde está el árbol?",
+          "opciones": [
+            "En la plaza del pueblo",
+            "En el patio del cole",
+            "En medio del bosque"
+          ]
+        },
+        {
+          "pregunta": "¿De qué color son sus flores?",
+          "opciones": [
+            "Blancas",
+            "Rosas",
+            "Amarillas"
+          ]
+        },
+        {
+          "pregunta": "¿Cuándo da el árbol una sombra fresquita?",
+          "opciones": [
+            "En verano",
+            "En invierno",
+            "En otoño"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hace el árbol en invierno?",
+          "opciones": [
+            "Descansa",
+            "Florece",
+            "Da sombra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-005",
+      "titulo": "Galletas de avena",
+      "emoji": "🍪",
+      "texto": "Hoy Sergio y su madre van a hacer galletas de avena. Estos son los ingredientes: dos plátanos maduros, una taza de copos de avena y un puñado de pasas.\n\nPrimero, aplastan los plátanos con un tenedor. Después, añaden la avena y las pasas y lo mezclan todo bien. Con las manos, hacen bolitas y las aplastan un poco. Las ponen en una bandeja.\n\nLa madre de Sergio las mete en el horno caliente durante quince minutos. ¡Huelen de maravilla!",
+      "preguntas": [
+        {
+          "pregunta": "¿Cuántos plátanos necesitan?",
+          "opciones": [
+            "Dos",
+            "Uno",
+            "Cuatro"
+          ]
+        },
+        {
+          "pregunta": "¿Con qué aplastan los plátanos?",
+          "opciones": [
+            "Con un tenedor",
+            "Con un vaso",
+            "Con un cuchillo"
+          ]
+        },
+        {
+          "pregunta": "¿Quién mete las galletas en el horno?",
+          "opciones": [
+            "La madre de Sergio",
+            "Sergio",
+            "El abuelo de Sergio"
+          ]
+        },
+        {
+          "pregunta": "¿Cuánto tiempo están las galletas en el horno?",
+          "opciones": [
+            "Quince minutos",
+            "Cinco minutos",
+            "Una hora"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-006",
+      "titulo": "El búho Olegario",
+      "emoji": "🦉",
+      "texto": "En lo alto de un roble vivía un búho llamado Olegario. Durante el día dormía, y por la noche abría sus grandes ojos amarillos.\n\nUna noche, una luciérnaga pequeñita se perdió en el bosque. Estaba asustada y no sabía volver a casa. Olegario la vio y le dijo: «No te preocupes, yo conozco el camino».\n\nJuntos volaron hasta el estanque, donde la esperaba su familia. La luciérnaga brilló más fuerte que nunca para darle las gracias.",
+      "preguntas": [
+        {
+          "pregunta": "¿Dónde vivía Olegario?",
+          "opciones": [
+            "En lo alto de un roble",
+            "En una cueva oscura",
+            "Junto al estanque"
+          ]
+        },
+        {
+          "pregunta": "¿Cuándo dormía el búho?",
+          "opciones": [
+            "Durante el día",
+            "Por la noche",
+            "Nunca dormía"
+          ]
+        },
+        {
+          "pregunta": "¿Cómo se sentía la luciérnaga al perderse?",
+          "opciones": [
+            "Asustada",
+            "Contenta",
+            "Aburrida"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué brilló tan fuerte la luciérnaga?",
+          "opciones": [
+            "Para dar las gracias",
+            "Para asustar al búho",
+            "Porque tenía frío"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-007",
+      "titulo": "Los delfines",
+      "emoji": "🐬",
+      "texto": "Los delfines viven en el mar, pero no son peces. Son mamíferos, como nosotros. Por eso tienen que subir a la superficie para respirar aire.\n\nRespiran por un agujero que tienen encima de la cabeza. Son animales muy listos y juguetones. Viven en grupos y se comunican con silbidos y chasquidos.\n\nA veces saltan fuera del agua y parece que bailan. Comen peces y calamares.",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué son los delfines?",
+          "opciones": [
+            "Mamíferos",
+            "Peces",
+            "Aves"
+          ]
+        },
+        {
+          "pregunta": "¿Por dónde respiran los delfines?",
+          "opciones": [
+            "Por un agujero en la cabeza",
+            "Por unas branquias",
+            "Por la boca abierta"
+          ]
+        },
+        {
+          "pregunta": "¿Cómo se comunican los delfines?",
+          "opciones": [
+            "Con silbidos y chasquidos",
+            "Con rugidos y gruñidos",
+            "Con cantos y aullidos"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué suben a la superficie?",
+          "opciones": [
+            "Para respirar aire",
+            "Para buscar comida",
+            "Para dormir"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-008",
+      "titulo": "Excursión al museo",
+      "emoji": "🦖",
+      "texto": "El viernes, la clase de Valeria fue de excursión al Museo de Ciencias. Viajaron en autobús y cantaron canciones por el camino.\n\nEn el museo vieron el esqueleto de un dinosaurio enorme. ¡Era tan largo como el autobús! También vieron piedras brillantes y fósiles de caracolas. A Valeria lo que más le gustó fue la sala de los planetas, porque quiere ser astronauta.\n\nAl volver, todos estaban cansados, pero muy felices.",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué día fueron al museo?",
+          "opciones": [
+            "El viernes",
+            "El lunes",
+            "El miércoles"
+          ]
+        },
+        {
+          "pregunta": "¿Cómo viajaron hasta el museo?",
+          "opciones": [
+            "En autobús",
+            "En tren",
+            "Andando"
+          ]
+        },
+        {
+          "pregunta": "¿Qué fue lo que más le gustó a Valeria?",
+          "opciones": [
+            "La sala de los planetas",
+            "El esqueleto del dinosaurio",
+            "Las piedras brillantes"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué le gustó tanto?",
+          "opciones": [
+            "Porque quiere ser astronauta",
+            "Porque era la sala más grande",
+            "Porque allí estaba su amiga"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-009",
+      "titulo": "La semilla de Leo",
+      "emoji": "🌻",
+      "texto": "En primavera, la maestra dio a cada niño una semilla de girasol y un vaso con tierra. Leo plantó su semilla con mucho cuidado y puso el vaso junto a la ventana.\n\nCada día la regaba un poquito. Durante una semana no pasó nada, y Leo pensó que no iba a crecer. Pero una mañana vio un brote verde. ¡Qué ilusión!\n\nSemanas después, la planta era más alta que él y tenía una flor amarilla enorme que miraba al sol.",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué semilla le dio la maestra?",
+          "opciones": [
+            "De girasol",
+            "De tomate",
+            "De margarita"
+          ]
+        },
+        {
+          "pregunta": "¿Dónde puso Leo el vaso?",
+          "opciones": [
+            "Junto a la ventana",
+            "Encima de la pizarra",
+            "Dentro de un armario"
+          ]
+        },
+        {
+          "pregunta": "¿Cómo se sintió Leo al ver el brote?",
+          "opciones": [
+            "Muy ilusionado",
+            "Muy preocupado",
+            "Muy enfadado"
+          ]
+        },
+        {
+          "pregunta": "¿De qué color era la flor?",
+          "opciones": [
+            "Amarilla",
+            "Roja",
+            "Morada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-010",
+      "titulo": "Una cena sorpresa",
+      "emoji": "🍝",
+      "texto": "El sábado era el aniversario de los padres de Hugo y Elsa. Los dos hermanos quisieron darles una sorpresa.\n\nCon ayuda de su tía Marisa, prepararon macarrones con tomate y una ensalada. Elsa puso la mesa con un mantel de cuadros y unas velas. Hugo dibujó un cartel con un corazón que decía: «¡Felicidades, papá y mamá!».\n\nCuando los padres llegaron a casa, se quedaron con la boca abierta y dieron un abrazo enorme a sus hijos.",
+      "preguntas": [
+        {
+          "pregunta": "¿Quién ayudó a los hermanos?",
+          "opciones": [
+            "Su tía Marisa",
+            "Su abuela Rosa",
+            "Su vecina Paula"
+          ]
+        },
+        {
+          "pregunta": "¿Qué cocinaron?",
+          "opciones": [
+            "Macarrones y ensalada",
+            "Pizza y sopa",
+            "Tortilla y croquetas"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hizo Hugo?",
+          "opciones": [
+            "Dibujó un cartel",
+            "Puso la mesa",
+            "Hizo la ensalada"
+          ]
+        },
+        {
+          "pregunta": "¿Cómo se sintieron los padres?",
+          "opciones": [
+            "Sorprendidos y felices",
+            "Enfadados y tristes",
+            "Cansados y aburridos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-011",
+      "titulo": "El caracol Ramiro",
+      "emoji": "🐌",
+      "texto": "Después de una tormenta de verano, el jardín olía a tierra mojada. Entonces salió el caracol Ramiro, despacito, con su casa a cuestas.\n\nA los caracoles les gusta la humedad. Cuando hace mucho calor y sol, se esconden dentro de su concha para no secarse. Pero cuando llueve, salen a pasear y a comer hojas tiernas.\n\nRamiro avanzó por una hoja de lechuga y dejó un caminito brillante detrás de él. ¡Qué banquete!",
+      "preguntas": [
+        {
+          "pregunta": "¿Cuándo salió Ramiro?",
+          "opciones": [
+            "Después de una tormenta",
+            "En una tarde de mucho sol",
+            "Una noche de invierno"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hacen los caracoles cuando hace mucho sol?",
+          "opciones": [
+            "Se esconden en su concha",
+            "Salen a pasear",
+            "Comen hojas tiernas"
+          ]
+        },
+        {
+          "pregunta": "¿Qué dejó Ramiro detrás de él?",
+          "opciones": [
+            "Un caminito brillante",
+            "Un montón de hojas",
+            "Unas huellas de barro"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué estaba contento Ramiro al final?",
+          "opciones": [
+            "Porque tenía mucha comida",
+            "Porque salió el sol",
+            "Porque encontró a un amigo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-012",
+      "titulo": "Los Halcones",
+      "emoji": "🏀",
+      "texto": "Mateo, Yara y Bruno juegan en el equipo de baloncesto del colegio. El equipo se llama Los Halcones y su camiseta es naranja.\n\nEl sábado jugaron un partido contra Las Panteras. Yara metió la primera canasta. Mateo pasaba muy bien el balón a sus compañeros. Al final, Las Panteras ganaron por dos puntos.\n\nLos Halcones no se enfadaron: dieron la mano a sus rivales y se fueron todos juntos a merendar. ¡El próximo partido será otra aventura!",
+      "preguntas": [
+        {
+          "pregunta": "¿Cómo se llama el equipo del colegio?",
+          "opciones": [
+            "Los Halcones",
+            "Las Panteras",
+            "Los Leones"
+          ]
+        },
+        {
+          "pregunta": "¿De qué color es su camiseta?",
+          "opciones": [
+            "Naranja",
+            "Azul",
+            "Verde"
+          ]
+        },
+        {
+          "pregunta": "¿Quién metió la primera canasta?",
+          "opciones": [
+            "Yara",
+            "Mateo",
+            "Bruno"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hicieron Los Halcones después del partido?",
+          "opciones": [
+            "Dieron la mano a sus rivales",
+            "Pidieron jugar otra vez",
+            "Se fueron sin despedirse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-013",
+      "titulo": "Un comedero para pájaros",
+      "emoji": "🐦",
+      "texto": "Puedes hacer un comedero para pájaros con una piña del bosque. Necesitas una piña, un cordel, mantequilla de cacahuete y semillas.\n\nPrimero, ata el cordel a la parte de arriba de la piña. Después, unta la piña con mantequilla de cacahuete. A continuación, hazla rodar sobre un plato lleno de semillas, para que se queden pegadas.\n\nPor último, cuélgala de la rama de un árbol. ¡Pronto vendrán los gorriones a comer!",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué cosa del bosque usas para el comedero?",
+          "opciones": [
+            "Una piña",
+            "Una piedra",
+            "Una hoja"
+          ]
+        },
+        {
+          "pregunta": "¿Qué haces primero?",
+          "opciones": [
+            "Atar el cordel",
+            "Untar la mantequilla",
+            "Colgar la piña"
+          ]
+        },
+        {
+          "pregunta": "¿Dónde cuelgas el comedero?",
+          "opciones": [
+            "En la rama de un árbol",
+            "En la ventana de casa",
+            "En la puerta del jardín"
+          ]
+        },
+        {
+          "pregunta": "¿Para qué sirve la mantequilla de cacahuete?",
+          "opciones": [
+            "Para pegar las semillas",
+            "Para que la piña brille",
+            "Para que huela bien"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-014",
+      "titulo": "Verano en el pueblo",
+      "emoji": "🚲",
+      "texto": "Este verano, Paula pasó dos semanas en el pueblo de sus abuelos, en Asturias. Allí todo era verde y había vacas en los prados.\n\nCada mañana iba con su abuelo Manuel a comprar pan. Por las tardes montaba en bici con su primo Óscar junto al río. Por la noche, su abuela Pilar le contaba historias en el porche mientras miraban las estrellas.\n\nCuando volvió a la ciudad, Paula ya tenía ganas de que llegara el próximo verano.",
+      "preguntas": [
+        {
+          "pregunta": "¿Dónde está el pueblo de los abuelos?",
+          "opciones": [
+            "En Asturias",
+            "En Galicia",
+            "En Murcia"
+          ]
+        },
+        {
+          "pregunta": "¿Cuánto tiempo estuvo Paula en el pueblo?",
+          "opciones": [
+            "Dos semanas",
+            "Un mes entero",
+            "Tres días"
+          ]
+        },
+        {
+          "pregunta": "¿Con quién montaba en bici?",
+          "opciones": [
+            "Con su primo Óscar",
+            "Con su abuelo Manuel",
+            "Con su abuela Pilar"
+          ]
+        },
+        {
+          "pregunta": "¿Le gustaron a Paula sus vacaciones?",
+          "opciones": [
+            "Sí, quiere volver pronto",
+            "No, se aburrió mucho",
+            "No, quería irse a casa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-015",
+      "titulo": "Los pingüinos",
+      "emoji": "🐧",
+      "texto": "Los pingüinos son aves, pero no pueden volar. Sus alas les sirven para nadar muy deprisa bajo el agua, como si fueran aletas.\n\nMuchos pingüinos viven en la Antártida, donde hace muchísimo frío. Tienen plumas muy apretadas y una capa de grasa que los protege. Para estar calentitos, se juntan en grupos muy grandes.\n\nComen peces y pequeños animales del mar. En tierra caminan dando pasitos o se deslizan sobre la tripa.",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué son los pingüinos?",
+          "opciones": [
+            "Aves",
+            "Peces",
+            "Mamíferos"
+          ]
+        },
+        {
+          "pregunta": "¿Para qué usan sus alas?",
+          "opciones": [
+            "Para nadar",
+            "Para volar",
+            "Para cavar"
+          ]
+        },
+        {
+          "pregunta": "¿Dónde viven muchos pingüinos?",
+          "opciones": [
+            "En la Antártida",
+            "En el desierto",
+            "En la selva"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué se juntan en grupos grandes?",
+          "opciones": [
+            "Para estar calentitos",
+            "Para jugar al escondite",
+            "Para dormir de día"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-016",
+      "titulo": "Tito, el dragón de las burbujas",
+      "emoji": "🐉",
+      "texto": "En una montaña vivía un dragón pequeño llamado Tito. Todos los dragones echaban fuego por la boca, pero Tito solo echaba burbujas de colores.\n\nAl principio, a Tito le daba vergüenza. Un día, los niños del pueblo subieron a la montaña y vieron sus burbujas. ¡Les encantaron! Corrían y saltaban para atraparlas.\n\nDesde entonces, cada domingo Tito hace una fiesta de burbujas. Ahora está muy orgulloso de ser diferente.",
+      "preguntas": [
+        {
+          "pregunta": "¿Cómo se llamaba el dragón?",
+          "opciones": [
+            "Tito",
+            "Pipo",
+            "Rufo"
+          ]
+        },
+        {
+          "pregunta": "¿Qué echaba Tito por la boca?",
+          "opciones": [
+            "Burbujas de colores",
+            "Fuego muy caliente",
+            "Humo de colores"
+          ]
+        },
+        {
+          "pregunta": "¿Cómo se sentía Tito al principio?",
+          "opciones": [
+            "Avergonzado",
+            "Orgulloso",
+            "Enfadado"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hace Tito cada domingo?",
+          "opciones": [
+            "Una fiesta de burbujas",
+            "Una carrera de dragones",
+            "Un viaje al pueblo"
+          ]
+        }
+      ]
+    }
+  ]
+}

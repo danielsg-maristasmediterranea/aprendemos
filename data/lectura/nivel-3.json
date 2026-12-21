@@ -1,0 +1,709 @@
+{
+  "nivel": 3,
+  "textos": [
+    {
+      "id": "l3-001",
+      "titulo": "El huerto del colegio",
+      "emoji": "🥕",
+      "texto": "En el colegio de Lucía hay un huerto pequeño detrás del gimnasio. Cada martes, los alumnos de tercero salen con sus regaderas y sus guantes para cuidarlo.\n\nEste año han plantado tomates, lechugas y zanahorias. Lucía se encarga de regar, y su amigo Omar arranca las malas hierbas, que son plantas que crecen sin que nadie las siembre y les quitan agua a las demás.\n\nAl principio, las zanahorias tardaban mucho en asomar y Omar pensaba que no crecerían nunca. Pero la maestra, Carmen, les explicó que las zanahorias crecen bajo tierra y que había que tener paciencia.\n\nEn junio, por fin, sacaron las primeras zanahorias. Eran pequeñas y un poco torcidas, pero todos las probaron en el recreo y dijeron que eran las más ricas del mundo.",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué día cuidan el huerto los alumnos?",
+          "opciones": [
+            "Los martes",
+            "Los lunes",
+            "Los viernes",
+            "Los jueves"
+          ]
+        },
+        {
+          "pregunta": "Según el texto, ¿qué son las «malas hierbas»?",
+          "opciones": [
+            "Plantas que crecen sin que nadie las siembre",
+            "Verduras que crecen debajo de la tierra",
+            "Plantas que la maestra trajo de su casa",
+            "Hojas secas que caen de los árboles"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué Omar pensaba que las zanahorias no crecerían?",
+          "opciones": [
+            "Porque no las veía salir",
+            "Porque Lucía no las regaba",
+            "Porque hacía demasiado frío",
+            "Porque los pájaros se las comían"
+          ]
+        },
+        {
+          "pregunta": "¿Cuál es la idea principal del texto?",
+          "opciones": [
+            "Unos alumnos cuidan un huerto con paciencia",
+            "Omar no sabe distinguir unas plantas de otras",
+            "El gimnasio del colegio es muy pequeño",
+            "A Lucía no le gustan nada las zanahorias"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-002",
+      "titulo": "El pulpo, un animal sorprendente",
+      "emoji": "🐙",
+      "texto": "El pulpo es un animal marino muy curioso. No tiene huesos, por eso puede meterse por agujeros muy pequeños, casi tan estrechos como una moneda.\n\nTiene ocho brazos llenos de ventosas. Las ventosas son como pequeñas tazas que se pegan a las rocas y le ayudan a atrapar cangrejos y otros animales para comer.\n\nAdemás, el pulpo tiene tres corazones y su sangre es de color azul. Cuando se siente en peligro, puede cambiar de color para confundirse con el fondo del mar. Si eso no funciona, lanza una nube de tinta oscura y escapa nadando muy deprisa.\n\nLos científicos dicen que es uno de los animales más inteligentes del mar, porque es capaz de abrir frascos y resolver pequeños problemas.",
+      "preguntas": [
+        {
+          "pregunta": "¿Cuántos corazones tiene el pulpo?",
+          "opciones": [
+            "Tres",
+            "Uno",
+            "Dos",
+            "Ocho"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué el pulpo puede meterse por agujeros muy pequeños?",
+          "opciones": [
+            "Porque no tiene huesos",
+            "Porque tiene ocho brazos",
+            "Porque cambia de color",
+            "Porque lanza tinta oscura"
+          ]
+        },
+        {
+          "pregunta": "En el texto, ¿qué son las «ventosas»?",
+          "opciones": [
+            "Partes de los brazos que se pegan",
+            "Manchas de colores de su piel",
+            "Nubes de tinta para escapar",
+            "Conchas pequeñas que se come"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hace primero el pulpo cuando se siente en peligro?",
+          "opciones": [
+            "Cambia de color",
+            "Lanza tinta oscura",
+            "Abre un frasco",
+            "Ataca a un cangrejo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-003",
+      "titulo": "Sin ruedines",
+      "emoji": "🚲",
+      "texto": "Mateo tenía una bicicleta verde con ruedines, esas ruedas pequeñas que se ponen a los lados para no caerse. Un sábado, su tía Rosa le dijo:\n\n—Creo que ya estás preparado para montar sin ellos.\n\nMateo no estaba tan seguro. Le temblaban las piernas solo de pensarlo. Su tía quitó los ruedines y sujetó el sillín mientras él pedaleaba por el parque.\n\nLa primera vez, Mateo se cayó sobre la hierba. La segunda vez, consiguió avanzar un poco más. A la quinta vez, miró hacia atrás y vio que su tía estaba lejos, aplaudiendo. ¡Llevaba un buen rato montando solo!\n\nEsa noche, Mateo le contó a su hermana pequeña que caerse no es tan terrible si te vuelves a levantar.",
+      "preguntas": [
+        {
+          "pregunta": "¿Quién ayudó a Mateo a montar sin ruedines?",
+          "opciones": [
+            "Su tía Rosa",
+            "Su hermana pequeña",
+            "Su padre",
+            "Un amigo del parque"
+          ]
+        },
+        {
+          "pregunta": "¿Qué quiere decir que a Mateo «le temblaban las piernas»?",
+          "opciones": [
+            "Que estaba nervioso",
+            "Que tenía mucho frío",
+            "Que estaba muy cansado",
+            "Que se había hecho daño"
+          ]
+        },
+        {
+          "pregunta": "¿En qué intento se dio cuenta Mateo de que montaba solo?",
+          "opciones": [
+            "En el quinto",
+            "En el primero",
+            "En el segundo",
+            "En el tercero"
+          ]
+        },
+        {
+          "pregunta": "¿Qué aprendió Mateo ese día?",
+          "opciones": [
+            "Que hay que levantarse tras caer",
+            "Que los ruedines son peligrosos",
+            "Que el parque es demasiado pequeño",
+            "Que su tía no sabe montar en bici"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-004",
+      "titulo": "La vida en la colmena",
+      "emoji": "🐝",
+      "texto": "Las abejas viven en grupos muy grandes dentro de las colmenas. En cada colmena hay una reina, que pone los huevos, y miles de abejas obreras, que hacen casi todo el trabajo.\n\nLas obreras vuelan de flor en flor para recoger néctar, un líquido dulce que guardan las flores. Con él fabrican la miel, que es su alimento durante el invierno.\n\nCuando una abeja encuentra un lugar con muchas flores, vuelve a la colmena y hace una especie de baile. Con sus movimientos, explica a sus compañeras hacia dónde tienen que volar.\n\nLas abejas son muy importantes para la naturaleza. Al pasar de una flor a otra, llevan polen pegado a su cuerpo y ayudan a que nazcan nuevas frutas y semillas.",
+      "preguntas": [
+        {
+          "pregunta": "¿Quién pone los huevos en la colmena?",
+          "opciones": [
+            "La reina",
+            "Las obreras",
+            "Las abejas más jóvenes",
+            "Todas las abejas"
+          ]
+        },
+        {
+          "pregunta": "Según el texto, ¿qué es el «néctar»?",
+          "opciones": [
+            "Un líquido dulce de las flores",
+            "El polvo amarillo de las flores",
+            "La comida de la abeja reina",
+            "La cera con la que hacen la colmena"
+          ]
+        },
+        {
+          "pregunta": "¿Para qué bailan las abejas?",
+          "opciones": [
+            "Para indicar dónde hay flores",
+            "Para celebrar el invierno",
+            "Para despertar a la reina",
+            "Para espantar a otros insectos"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué son importantes las abejas para la naturaleza?",
+          "opciones": [
+            "Ayudan a que nazcan frutas y semillas",
+            "Construyen colmenas enormes",
+            "Bailan dentro de la colmena",
+            "Comen miel en invierno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-005",
+      "titulo": "Truco y la tormenta",
+      "emoji": "🐶",
+      "texto": "Truco es el perro de la familia de Aitana. Es grande, peludo y muy valiente cuando juega en el parque. Pero hay una cosa que le da mucho miedo: las tormentas.\n\nUna tarde de otoño, el cielo se puso gris oscuro y empezaron los truenos. Truco se escondió debajo de la mesa de la cocina y no paraba de temblar.\n\nAitana se sentó en el suelo a su lado. No lo obligó a salir. Le habló en voz bajita, le puso su manta favorita y encendió una música tranquila.\n\nPoco a poco, Truco dejó de temblar y apoyó la cabeza en las rodillas de Aitana. Cuando la tormenta terminó, los dos estaban dormidos debajo de la mesa.",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué le da miedo a Truco?",
+          "opciones": [
+            "Las tormentas",
+            "El parque",
+            "La música",
+            "Las mantas"
+          ]
+        },
+        {
+          "pregunta": "¿Dónde se escondió Truco?",
+          "opciones": [
+            "Debajo de la mesa de la cocina",
+            "Dentro del armario del salón",
+            "Detrás del sofá de la sala",
+            "Debajo de la cama de Aitana"
+          ]
+        },
+        {
+          "pregunta": "¿Qué significa hablar «en voz bajita»?",
+          "opciones": [
+            "Hablar suave y tranquilo",
+            "Hablar fuerte y enfadado",
+            "Hablar rápido y nervioso",
+            "Hablar agudo y chillón"
+          ]
+        },
+        {
+          "pregunta": "Por lo que hace en la historia, ¿cómo es Aitana?",
+          "opciones": [
+            "Paciente y cariñosa",
+            "Miedosa y nerviosa",
+            "Distraída y perezosa",
+            "Seria y mandona"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-006",
+      "titulo": "El rincón del intercambio",
+      "emoji": "📚",
+      "texto": "En la clase de 3.º B han preparado un rincón muy especial: el intercambio de libros. Cada alumno trae de casa un libro que ya ha leído y lo deja en una estantería. A cambio, puede llevarse otro libro diferente.\n\nLa idea fue de Wei, que tenía muchos cuentos de dinosaurios y ganas de leer historias nuevas. A la profesora, Elena, le gustó mucho la propuesta.\n\nAhora, cada viernes, los niños cambian sus libros y luego cuentan a los demás de qué tratan. Así descubren lecturas que no conocían.\n\nGracias al intercambio, Samuel, que decía que leer era aburrido, ha encontrado un libro de piratas que no puede soltar. Ya va por el tercer capítulo y quiere saber cómo termina.",
+      "preguntas": [
+        {
+          "pregunta": "¿De quién fue la idea del intercambio de libros?",
+          "opciones": [
+            "De Wei",
+            "De Samuel",
+            "De la profesora Elena",
+            "Del director del colegio"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hacen los niños después de cambiar sus libros?",
+          "opciones": [
+            "Cuentan de qué tratan",
+            "Escriben un cuento nuevo",
+            "Dibujan a los personajes",
+            "Ordenan la estantería"
+          ]
+        },
+        {
+          "pregunta": "¿Qué quiere decir que Samuel «no puede soltar» el libro?",
+          "opciones": [
+            "Que le encanta y sigue leyéndolo",
+            "Que se le ha pegado a la mano",
+            "Que es un libro muy pesado",
+            "Que tiene que devolverlo ya"
+          ]
+        },
+        {
+          "pregunta": "¿Cuál es la idea principal del texto?",
+          "opciones": [
+            "Un intercambio anima a la clase a leer",
+            "Wei colecciona cuentos de dinosaurios",
+            "Samuel prefiere los piratas a los dinosaurios",
+            "La profesora trae libros de su casa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-007",
+      "titulo": "La concha de Iker",
+      "emoji": "🐚",
+      "texto": "Durante las vacaciones, Iker paseaba cada mañana por la orilla de la playa con su abuelo Andrés. Les gustaba buscar conchas, piedras de colores y trozos de cristal pulidos por el mar.\n\nUn día, Iker encontró una concha enorme, con forma de espiral y de color rosado. Estaba tan contento que quiso llevársela a casa. Pero, al mirarla de cerca, vio que dentro se movía algo: ¡era un cangrejo ermitaño!\n\nEl abuelo le explicó que estos cangrejos usan conchas vacías como casa para proteger su cuerpo blando. Cuando crecen, buscan una concha más grande y se mudan.\n\nIker miró la concha un momento y después la dejó con cuidado sobre la arena húmeda. El cangrejo asomó sus patas y se alejó despacio hacia el agua.",
+      "preguntas": [
+        {
+          "pregunta": "¿Con quién paseaba Iker por la playa?",
+          "opciones": [
+            "Con su abuelo Andrés",
+            "Con su hermana mayor",
+            "Con su madre",
+            "Con un amigo del pueblo"
+          ]
+        },
+        {
+          "pregunta": "¿Qué había dentro de la concha?",
+          "opciones": [
+            "Un cangrejo ermitaño",
+            "Un trozo de cristal",
+            "Arena y piedras",
+            "Una perla rosada"
+          ]
+        },
+        {
+          "pregunta": "¿Para qué usan las conchas los cangrejos ermitaños?",
+          "opciones": [
+            "Para proteger su cuerpo blando",
+            "Para guardar su comida",
+            "Para nadar más deprisa",
+            "Para asustar a los peces"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué crees que Iker dejó la concha en la arena?",
+          "opciones": [
+            "Porque era la casa del cangrejo",
+            "Porque pesaba demasiado",
+            "Porque ya tenía muchas conchas",
+            "Porque su abuelo se enfadó"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-008",
+      "titulo": "Pingüinos: aves que nadan",
+      "emoji": "🐧",
+      "texto": "Los pingüinos son aves, pero no pueden volar. Sus alas son cortas y duras, y les sirven como aletas para nadar muy rápido bajo el agua, donde cazan peces y calamares.\n\nCasi todos los pingüinos viven en la mitad sur del planeta. Algunos, como el pingüino emperador, soportan el frío intenso de la Antártida gracias a una gruesa capa de grasa y a sus plumas muy apretadas.\n\nEn el caso del pingüino emperador, la hembra pone un solo huevo y se marcha al mar a buscar comida. El macho se queda cuidándolo: lo coloca sobre sus patas y lo tapa con un pliegue de piel para darle calor. Así pasa semanas sin comer, hasta que la hembra regresa.",
+      "preguntas": [
+        {
+          "pregunta": "¿Para qué usan los pingüinos sus alas?",
+          "opciones": [
+            "Para nadar",
+            "Para volar",
+            "Para cavar",
+            "Para correr"
+          ]
+        },
+        {
+          "pregunta": "¿Qué ayuda al pingüino emperador a soportar el frío?",
+          "opciones": [
+            "La grasa y las plumas apretadas",
+            "Sus alas cortas y duras",
+            "Los peces y los calamares",
+            "Los viajes largos por el mar"
+          ]
+        },
+        {
+          "pregunta": "¿Quién cuida el huevo del pingüino emperador?",
+          "opciones": [
+            "El macho",
+            "La hembra",
+            "Los dos a la vez",
+            "Otros pingüinos"
+          ]
+        },
+        {
+          "pregunta": "En el texto, ¿qué significa «intenso»?",
+          "opciones": [
+            "Muy fuerte",
+            "Muy suave",
+            "Poco frecuente",
+            "Muy húmedo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-009",
+      "titulo": "El regalo de la abuela Pilar",
+      "emoji": "🎂",
+      "texto": "El domingo era el cumpleaños de la abuela Pilar y sus nietos, Marta y Bruno, querían darle una sorpresa. Como no tenían dinero para comprar un regalo, decidieron hacer uno ellos mismos.\n\nMarta tuvo una idea: preparar un álbum con fotos antiguas de la familia. Bruno buscó las fotos en una caja del desván, el cuarto que hay bajo el tejado, y Marta escribió debajo de cada una una frase divertida.\n\nEl día de la fiesta, la abuela abrió el álbum y empezó a pasar las hojas. Se reía con cada frase y, al llegar a una foto de cuando ella era niña, se le escapó una lágrima.\n\n—Es el mejor regalo que me han hecho nunca —dijo, y les dio un abrazo enorme a los dos.",
+      "preguntas": [
+        {
+          "pregunta": "¿Por qué decidieron hacer el regalo ellos mismos?",
+          "opciones": [
+            "Porque no tenían dinero",
+            "Porque las tiendas estaban cerradas",
+            "Porque la abuela se lo pidió",
+            "Porque se les olvidó comprarlo"
+          ]
+        },
+        {
+          "pregunta": "¿Dónde encontró Bruno las fotos?",
+          "opciones": [
+            "En una caja del desván",
+            "En el móvil de su madre",
+            "En un cajón de la cocina",
+            "En la casa de la abuela"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hizo Marta en el álbum?",
+          "opciones": [
+            "Escribió frases divertidas",
+            "Pegó dibujos de colores",
+            "Buscó las fotos antiguas",
+            "Compró las hojas del álbum"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué crees que a la abuela se le escapó una lágrima?",
+          "opciones": [
+            "Porque se emocionó",
+            "Porque se hizo daño",
+            "Porque estaba enfadada",
+            "Porque no le gustó"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-010",
+      "titulo": "El viaje de Gota",
+      "emoji": "💧",
+      "texto": "Hola, me llamo Gota y vivo en el mar. Cuando el sol calienta mucho, me convierto en vapor, un gas invisible, y subo hacia el cielo.\n\nAllí arriba hace frío. Me junto con otras muchas gotitas y formamos una nube. Viajamos empujadas por el viento sobre montañas y ciudades.\n\nCuando la nube pesa demasiado, caemos en forma de lluvia. Si hace mucho frío, caemos como copos de nieve. Algunas gotas van a parar a los ríos, otras se meten bajo la tierra y otras sirven para que beban las plantas y los animales.\n\nAl final, casi siempre, los ríos me llevan otra vez hasta el mar. Y entonces, ¡vuelta a empezar! Este viaje se llama el ciclo del agua.",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué le pasa a Gota cuando el sol calienta mucho?",
+          "opciones": [
+            "Se convierte en vapor",
+            "Se convierte en nieve",
+            "Se mete bajo la tierra",
+            "Cae en forma de lluvia"
+          ]
+        },
+        {
+          "pregunta": "¿Qué forman las gotitas en el cielo?",
+          "opciones": [
+            "Una nube",
+            "Un río",
+            "Un copo",
+            "Un lago"
+          ]
+        },
+        {
+          "pregunta": "¿Quién cuenta esta historia?",
+          "opciones": [
+            "Una gota de agua",
+            "Una nube de lluvia",
+            "Un río de montaña",
+            "Un copo de nieve"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué dice Gota «¡vuelta a empezar!»?",
+          "opciones": [
+            "Porque el viaje se repite siempre",
+            "Porque se perdió por el camino",
+            "Porque la nube no quería moverse",
+            "Porque el mar se quedó sin agua"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-011",
+      "titulo": "La alumna nueva",
+      "emoji": "🤝",
+      "texto": "El lunes llegó una alumna nueva a la clase de Hugo. Se llamaba Amira y venía de otra ciudad, porque su familia se había mudado por el trabajo de su padre.\n\nAmira se sentó al lado de Hugo. Estaba muy callada y, en el recreo, se quedó sola junto a la fuente, mirando cómo los demás jugaban al pillapilla.\n\nHugo se acordó de cuando él cambió de colegio y no conocía a nadie. Así que se acercó y le preguntó si quería jugar con ellos.\n\nAmira sonrió por primera vez en todo el día. Resultó que corría rapidísimo y nadie conseguía pillarla. Al volver a clase, ya no estaba callada: no paraba de contarle a Hugo cosas de su antigua ciudad.",
+      "preguntas": [
+        {
+          "pregunta": "¿Por qué se mudó la familia de Amira?",
+          "opciones": [
+            "Por el trabajo de su padre",
+            "Para vivir junto al mar",
+            "Porque su casa era pequeña",
+            "Por el colegio de su hermano"
+          ]
+        },
+        {
+          "pregunta": "¿Dónde estaba Amira durante el recreo?",
+          "opciones": [
+            "Junto a la fuente",
+            "En la biblioteca",
+            "En la pista de fútbol",
+            "Dentro de clase"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué Hugo se acercó a Amira?",
+          "opciones": [
+            "Recordó cuando él cambió de colegio",
+            "La profesora se lo había pedido",
+            "Les faltaba alguien para el partido",
+            "Amira le pidió ayuda en clase"
+          ]
+        },
+        {
+          "pregunta": "¿Qué cambió en Amira al final del día?",
+          "opciones": [
+            "Dejó de estar callada",
+            "Volvió a su ciudad",
+            "Se enfadó con Hugo",
+            "Prefirió jugar sola"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-012",
+      "titulo": "El bosque en otoño",
+      "emoji": "🍂",
+      "texto": "En otoño, el bosque cambia de color. Las hojas de muchos árboles, como los robles y los castaños, pasan del verde al amarillo, al naranja y al marrón. Después, se secan y caen al suelo.\n\nLos árboles pierden sus hojas para ahorrar energía durante el invierno, cuando hay menos luz y hace más frío. En primavera, les saldrán hojas nuevas.\n\nLas hojas caídas no se desperdician. Forman una alfombra que protege el suelo y, poco a poco, se convierten en abono, que alimenta la tierra.\n\nMientras tanto, los animales se preparan para el frío. Las ardillas esconden bellotas y nueces para tener comida en invierno, y algunas aves viajan a lugares más cálidos.",
+      "preguntas": [
+        {
+          "pregunta": "¿Por qué los árboles pierden sus hojas en otoño?",
+          "opciones": [
+            "Para ahorrar energía en invierno",
+            "Porque los animales se las comen",
+            "Porque el viento sopla muy fuerte",
+            "Para dar sombra a las ardillas"
+          ]
+        },
+        {
+          "pregunta": "¿En qué se convierten poco a poco las hojas caídas?",
+          "opciones": [
+            "En abono",
+            "En bellotas",
+            "En nieve",
+            "En semillas"
+          ]
+        },
+        {
+          "pregunta": "¿Qué quiere decir que las hojas «no se desperdician»?",
+          "opciones": [
+            "Que sirven para algo",
+            "Que nunca se caen",
+            "Que son muy bonitas",
+            "Que se las lleva el viento"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hacen las ardillas en otoño?",
+          "opciones": [
+            "Esconden bellotas y nueces",
+            "Viajan a lugares cálidos",
+            "Construyen nidos de hojas",
+            "Pintan las hojas de colores"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-013",
+      "titulo": "La sala de los dinosaurios",
+      "emoji": "🦕",
+      "texto": "La clase de tercero fue de excursión al museo de ciencias. Lo que más esperaba Daniela era la sala de los dinosaurios.\n\nNada más entrar, vieron el esqueleto de un dinosaurio de cuello larguísimo. El guía, que se llamaba Tomás, les explicó que era herbívoro, es decir, que solo comía plantas. Su cuello largo le servía para alcanzar las hojas de los árboles más altos.\n\nDespués les enseñó un diente enorme y afilado. Era de un dinosaurio carnívoro, que comía carne.\n\nAl final, los niños pudieron jugar a ser paleontólogos, los científicos que estudian los fósiles. Con pinceles, fueron quitando arena hasta descubrir unos huesos de mentira. Daniela decidió que de mayor quería dedicarse a eso.",
+      "preguntas": [
+        {
+          "pregunta": "Según el texto, ¿qué significa «herbívoro»?",
+          "opciones": [
+            "Que solo come plantas",
+            "Que solo come carne",
+            "Que tiene el cuello largo",
+            "Que vive en el agua"
+          ]
+        },
+        {
+          "pregunta": "¿Para qué le servía el cuello largo a aquel dinosaurio?",
+          "opciones": [
+            "Para alcanzar hojas altas",
+            "Para defenderse de otros",
+            "Para beber en los ríos",
+            "Para dormir de pie"
+          ]
+        },
+        {
+          "pregunta": "¿Qué hicieron los niños al final de la visita?",
+          "opciones": [
+            "Buscaron huesos con pinceles",
+            "Dibujaron un dinosaurio",
+            "Comieron en el museo",
+            "Vieron una película"
+          ]
+        },
+        {
+          "pregunta": "¿Qué quiere ser Daniela de mayor?",
+          "opciones": [
+            "Paleontóloga",
+            "Guía de museo",
+            "Profesora",
+            "Veterinaria"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-014",
+      "titulo": "El caracol y su casa",
+      "emoji": "🐌",
+      "texto": "El caracol es un animal pequeño y lento que lleva su casa a cuestas: una concha en forma de espiral. Cuando hay peligro o hace demasiado calor, se mete dentro y queda protegido.\n\nEn la cabeza tiene cuatro tentáculos. Los dos más largos tienen los ojos en la punta, y los dos más cortos le sirven para tocar y oler lo que encuentra.\n\nPara moverse, el caracol fabrica una baba que le ayuda a deslizarse sin hacerse daño, incluso sobre superficies rugosas. Por eso, a veces vemos un rastro brillante en el suelo.\n\nA los caracoles les gusta la humedad. Por eso salen sobre todo de noche o después de llover, cuando la tierra está mojada.",
+      "preguntas": [
+        {
+          "pregunta": "¿Dónde tiene los ojos el caracol?",
+          "opciones": [
+            "En los tentáculos largos",
+            "En los tentáculos cortos",
+            "Dentro de su concha",
+            "Debajo de la cabeza"
+          ]
+        },
+        {
+          "pregunta": "¿Para qué le sirve la baba al caracol?",
+          "opciones": [
+            "Para deslizarse sin hacerse daño",
+            "Para construir su concha",
+            "Para atrapar insectos",
+            "Para beber agua"
+          ]
+        },
+        {
+          "pregunta": "¿Qué significa «superficies rugosas»?",
+          "opciones": [
+            "Suelos con arrugas y bultos",
+            "Suelos lisos y brillantes",
+            "Suelos muy fríos",
+            "Suelos mojados por la lluvia"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué es fácil ver caracoles después de llover?",
+          "opciones": [
+            "Porque les gusta la humedad",
+            "Porque la lluvia los arrastra",
+            "Porque se asustan del agua",
+            "Porque buscan un sitio seco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-015",
+      "titulo": "El concurso de cometas",
+      "emoji": "🪁",
+      "texto": "Cada primavera, en el pueblo de Valeria se celebra un concurso de cometas en lo alto de una colina. Este año, Valeria y su primo Jorge decidieron construir la suya.\n\nUsaron dos cañas, papel de colores, cuerda y mucho pegamento. Le pusieron una cola larga con lazos, porque Jorge había leído que así la cometa vuela más estable.\n\nEl día del concurso, el viento soplaba con fuerza. Muchas cometas se enredaban o caían al suelo. La de Valeria y Jorge subió despacio, se balanceó un poco y, por fin, se quedó quieta en lo alto del cielo.\n\nNo ganaron el premio a la cometa más alta, pero sí el de la más original, porque tenía forma de pez.",
+      "preguntas": [
+        {
+          "pregunta": "¿Dónde se celebra el concurso de cometas?",
+          "opciones": [
+            "En lo alto de una colina",
+            "En la playa grande del pueblo",
+            "En el patio del colegio",
+            "En la plaza mayor"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué le pusieron a la cometa una cola larga?",
+          "opciones": [
+            "Para que volara más estable",
+            "Para que fuera mucho más bonita",
+            "Para que pesara menos",
+            "Para atarla mejor"
+          ]
+        },
+        {
+          "pregunta": "En el texto, ¿qué significa «estable»?",
+          "opciones": [
+            "Firme, sin moverse demasiado",
+            "Muy rápida y muy alta",
+            "Llena de muchos colores",
+            "Ligera como el papel"
+          ]
+        },
+        {
+          "pregunta": "¿Qué premio ganaron Valeria y Jorge?",
+          "opciones": [
+            "El de la cometa más original",
+            "El de la cometa más alta",
+            "El de la cometa más grande del año",
+            "No ganaron ningún premio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-016",
+      "titulo": "Nuestra vecina, la Luna",
+      "emoji": "🌙",
+      "texto": "La Luna es el satélite de la Tierra, es decir, un astro que gira alrededor de nuestro planeta. Tarda unos veintisiete días en dar una vuelta completa.\n\nAunque por la noche brilla mucho, la Luna no tiene luz propia. Lo que vemos es la luz del Sol que se refleja en su superficie.\n\nSegún cómo le dé la luz del Sol, vemos la Luna de formas distintas: a veces redonda, a veces como una uña y a veces casi no la vemos. Son las fases de la Luna.\n\nEn la Luna no hay aire ni lluvia. En 1969, dos astronautas caminaron por primera vez sobre ella. Sus huellas siguen allí, porque no hay viento que las borre.",
+      "preguntas": [
+        {
+          "pregunta": "Según el texto, ¿qué es un satélite?",
+          "opciones": [
+            "Un astro que gira en torno a un planeta",
+            "Una estrella que tiene luz propia",
+            "Un planeta pequeño y sin agua",
+            "Una nave que llevó astronautas"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué brilla la Luna por la noche?",
+          "opciones": [
+            "Refleja la luz del Sol",
+            "Tiene luz propia",
+            "Está muy caliente",
+            "Tiene muchos volcanes"
+          ]
+        },
+        {
+          "pregunta": "¿Qué son las fases de la Luna?",
+          "opciones": [
+            "Las formas en que la vemos",
+            "Los viajes de los astronautas",
+            "Las huellas de su superficie",
+            "Los días que tarda en girar"
+          ]
+        },
+        {
+          "pregunta": "¿Por qué siguen allí las huellas de los astronautas?",
+          "opciones": [
+            "Porque no hay viento",
+            "Porque son muy profundas",
+            "Porque nadie las pisa",
+            "Porque están congeladas"
+          ]
+        }
+      ]
+    }
+  ]
+}
