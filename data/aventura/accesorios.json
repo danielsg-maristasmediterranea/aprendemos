@@ -57,6 +57,18 @@
       "nombre": "Corona real",
       "emoji": "👑",
       "lugar": "cabeza"
+    },
+    {
+      "id": "linterna",
+      "nombre": "Linterna",
+      "emoji": "🔦",
+      "lugar": "mano"
+    },
+    {
+      "id": "cascos",
+      "nombre": "Cascos de música",
+      "emoji": "🎧",
+      "lugar": "cabeza"
     }
   ]
 }

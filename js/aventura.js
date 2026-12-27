@@ -17,6 +17,10 @@ const TIPOS = ['puerta', 'guardian', 'puente', 'pergamino', 'cofre', 'jefe'];
 // Piezas que se van completando en cada tipo de reto: [pendiente, conseguida]
 const PIEZAS = { puerta: ['🔒', '🔓'], guardian: ['💭', '💬'], puente: ['🕳️', '🪵'], pergamino: ['📜', '✨'] };
 
+// Sitios del decorado en el mapa, en %: entre las filas de paradas y en los bordes
+const ADORNOS = [[7, 52], [30, 50], [52, 53], [78, 49], [92, 53], [18, 8], [62, 7], [20, 94]];
+const ADORNOS_VERTICAL = [[34, 37], [62, 35], [92, 40], [8, 70], [36, 69], [64, 67], [18, 8], [62, 7]];
+
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 const barajar = (lista) => lista.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 
@@ -129,7 +133,7 @@ function elegirMundo(cont, perfil, mundos) {
       ${mundos.map((m, i) => {
         const ok = abierto(perfil, mundos, i);
         return `
-          <button class="mundo" data-mundo="${esc(m.id)}" ${ok ? '' : 'disabled'}>
+          <button class="mundo ${ok ? '' : 'cerrado'}" data-tema="${esc(m.tema || '')}" data-mundo="${esc(m.id)}" ${ok ? '' : 'disabled'}>
             <span class="emoji">${ok ? esc(m.emoji) : '🔒'}</span>
             <strong>${esc(m.nombre)}</strong>
             <span>${ok ? `${indiceActual(perfil, m)} de ${m.paradas.length}` : 'Completa el mundo anterior'}</span>
@@ -169,11 +173,14 @@ async function mapa(cont, perfil, mundo, { llegada, volver }) {
 
   function pintar() {
     const pos = posiciones(n, orientacion.matches);
+    const sitios = orientacion.matches ? ADORNOS_VERTICAL : ADORNOS;
     const linea = (hasta) => pos.slice(0, hasta).map((p) => `${p.x},${p.y}`).join(' ');
     cont.innerHTML = `
       ${cabecera({ titulo: `${mundo.emoji} ${mundo.nombre}`, volver, perfil })}
-      <section class="mapa" style="--luz:${actual / n}">
+      <section class="mapa" data-tema="${esc(mundo.tema || '')}" style="--luz:${actual / n}">
         <div class="mapa-luz"></div>
+        ${(mundo.decorado || []).slice(0, sitios.length).map((x, i) => `
+          <span class="adorno" style="left:${sitios[i][0]}%;top:${sitios[i][1]}%" aria-hidden="true">${esc(x)}</span>`).join('')}
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           <polyline class="camino" points="${linea(n)}"/>
           <polyline class="camino hecho" points="${linea(Math.min(actual + 1, n))}"/>
@@ -295,13 +302,17 @@ async function terminar(cont, perfil, mundo, parada, { estrellas, logros }) {
     hablar(`¡Has conseguido: ${r.premio.nombre}!`);
     await preguntar({
       emoji: esc(r.premio.emoji), titulo: `¡${r.premio.nombre}!`,
-      texto: r.premio.esAccesorio ? 'Es para tu avatar. Lo tienes en la mochila 🎒' : '¡A la mochila! 🎒',
+      texto: r.premio.esAccesorio ? 'Es para tu avatar: mira en la mochila 🎒' : '¡A la mochila! 🎒',
       botones: [{ texto: '¡Qué bien!', valor: true }]
     });
     if (!activa()) return;
   }
   if (!antes && superado(perfil, mundo)) {
     await contar(mundo.final, '¡Fin! 🎉');
+    if (!activa()) return;
+    const mundos = await cargarMundos();
+    const otro = mundos[mundos.findIndex((m) => m.id === mundo.id) + 1];
+    if (otro) await contar([{ emoji: otro.emoji, texto: `¡Se ha abierto un mundo nuevo: ${otro.nombre}!` }], '¡Bien! 🎉');
     if (!activa()) return;
   }
   await celebrarLogros([...logros, ...comprobarLogros(perfil)]);
@@ -374,9 +385,9 @@ async function reto(cont, perfil, mundo, parada, irAlMapa) {
   const $ = (s) => cont.querySelector(s);
 
   function pintarPiezas(nueva = -1) {
-    const [no, si] = PIEZAS[tipo];
+    const [no, si] = parada.piezas?.length === 2 ? parada.piezas : PIEZAS[tipo];
     $('#piezas').innerHTML = Array.from({ length: meta }, (_, i) =>
-      `<span class="${i < e.hechos ? 'puesta' : ''} ${i === nueva ? 'recien' : ''}">${i < e.hechos ? si : no}</span>`).join('');
+      `<span class="${i < e.hechos ? 'puesta' : ''} ${i === nueva ? 'recien' : ''}">${esc(i < e.hechos ? si : no)}</span>`).join('');
   }
 
   function mensaje(texto, clase = '') {

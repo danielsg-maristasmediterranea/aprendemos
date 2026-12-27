@@ -919,6 +919,13 @@ body.herido::after {
   .reto .juego-zona { grid-template-rows: 1fr auto; }
 }
 
+/* La selva empieza gris y recupera el color */
+.adorno { position: absolute; transform: translate(-50%, -50%); font-size: 4rem; line-height: 1; pointer-events: none; filter: grayscale(calc(1 - var(--luz))); opacity: calc(.45 + var(--luz) * .55); }
+.mapa[data-tema="selva"] { background: linear-gradient(180deg, #a9b0b3, #c3c7c6 22%, #7f8a85 22%, #59645f); }
+.mapa[data-tema="selva"] .mapa-luz { background: radial-gradient(circle at 88% 9%, #ffd23f 0 36px, transparent 38px), linear-gradient(180deg, #8fdcff, #d6f5e4 22%, #58c06a 22%, #1f7a45); }
+.mundo[data-tema="selva"] { background: linear-gradient(180deg, #2f9e5b, #14532f); }
+.mundo.cerrado { filter: grayscale(.8); }
+
 /* ---------- Mochila ---------- */
 
 .mochila { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }

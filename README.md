@@ -19,7 +19,7 @@ App educativa para practicar en casa con el iPad: matemáticas, comprensión lec
 | Comprensión lectora (6 niveles, 16 textos por nivel) | ✅ |
 | Inglés (6 niveles, 24 palabras por nivel, micrófono) | ✅ |
 | Juegos (contrarreloj y jefe final) | ✅ |
-| Modo Aventura (1 mundo: el castillo dormido) y mochila | ✅ |
+| Modo Aventura (2 mundos: el castillo dormido y la selva silenciosa) y mochila | ✅ |
 
 ---
 
@@ -141,7 +141,7 @@ Los juegos no tienen archivo propio: mezclan preguntas de **matemáticas** (del 
 
 Para cambiar la duración, la vida del jefe, los corazones o los premios, edita las constantes del principio de `js/juegos.js` y sube la `VERSION` de `sw.js`.
 
-### Aventura — `data/aventura/castillo.json`
+### Aventura — `data/aventura/castillo.json` y `selva.json`
 
 Cada mundo es un archivo con su historia y un camino de **paradas** que se abren en orden. La historia es igual para todos, pero las preguntas de mates e inglés salen del nivel de cada niño, y las pistas de lectura, de su nivel de lectura.
 
@@ -161,11 +161,14 @@ Cada mundo es un archivo con su historia y un camino de **paradas** que se abren
 ```
 
 - `aciertos`: preguntas que hay que superar.
+- `piezas` (opcional): los dos emojis del progreso, pendiente y conseguido, por ejemplo `["🥚", "🐣"]`.
 - `premio` (opcional): `{ "objeto": id }`, de la lista `objetos` del mismo archivo, o `{ "accesorio": id }`, de `data/aventura/accesorios.json`.
 - `pistas` (solo en `pergamino`): grupos según el nivel de lectura. El grupo `"1"` sirve para los niveles 1 y 2, el `"3"` para 3 y 4, y el `"5"` para 5 y 6. Cada pista tiene `texto`, `pregunta`, `opciones` (**la primera es la correcta**) y `pista`, la ayuda que sale al fallar. Pon al menos una más de las que pide `aciertos`.
 - No cambies los `id` después de publicarlos, porque con ellos se guarda el progreso.
 
 **Si el niño falla:** sale una pista y puede volver a intentarlo. Solo cuentan los aciertos a la primera, pero si sigue fallando las preguntas se hacen más fáciles y también cuenta el segundo intento. Con el jefe, cada derrota da un corazón más, hasta 6. Nunca se pierde lo avanzado, y las paradas superadas se pueden repetir. La aventura no cambia el nivel de las materias.
+
+**Paisaje del mundo** (opcional): `decorado` es una lista de hasta 8 emojis para el mapa. `tema` elige los colores: `"selva"`, o nada para el cielo nocturno del castillo. Un tema nuevo se define en `css/estilos.css`.
 
 **Para añadir un mundo:** copia `castillo.json` con otro nombre, cambia su `id` y añádelo a la lista `aventura` de `data/indice.json` y a `ARCHIVOS` en `sw.js`. Sube la `VERSION`. Con más de un mundo aparece una pantalla para elegir, y cada mundo se abre al completar el anterior. El repositorio es público: no pongas nombres reales de los niños en las historias.
 

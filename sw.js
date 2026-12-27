@@ -12,7 +12,7 @@
    Si añades un archivo nuevo, añádelo también a ARCHIVOS.
    ========================================================= */
 
-const VERSION = '1.4.0';
+const VERSION = '1.5.0';
 const PREFIJO = 'aprendemos-';
 const CACHE = PREFIJO + VERSION;
 
@@ -42,6 +42,7 @@ const ARCHIVOS = [
   'data/indice.json',
   'data/logros.json',
   'data/aventura/castillo.json',
+  'data/aventura/selva.json',
   'data/aventura/accesorios.json',
   'data/matematicas/niveles.json',
   'data/lectura/nivel-1.json',

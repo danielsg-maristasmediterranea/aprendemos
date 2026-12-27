@@ -2,7 +2,7 @@
   "_ayuda": "Lista de archivos de contenido. Si añades un nivel nuevo de lectura o inglés, añádelo aquí y en ARCHIVOS dentro de sw.js.",
   "matematicas": "data/matematicas/niveles.json",
   "logros": "data/logros.json",
-  "aventura": ["data/aventura/castillo.json"],
+  "aventura": ["data/aventura/castillo.json", "data/aventura/selva.json"],
   "accesorios": "data/aventura/accesorios.json",
   "lectura": {
     "1": "data/lectura/nivel-1.json",

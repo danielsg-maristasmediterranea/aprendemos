@@ -29,6 +29,8 @@
     { "id": "record-30",       "nombre": "Supersónico",        "emoji": "🌠", "tipo": "record",   "valor": 30,  "descripcion": "Acierta 30 en la contrarreloj." },
     { "id": "aventura-1",      "nombre": "Comienza la aventura", "emoji": "🗺️", "tipo": "paradas", "valor": 1,  "descripcion": "Supera tu primera parada de la aventura." },
     { "id": "aventura-5",      "nombre": "Explorador valiente", "emoji": "🧭", "tipo": "paradas",  "valor": 5,   "descripcion": "Supera 5 paradas de la aventura." },
-    { "id": "mundo-1",         "nombre": "¡El rey despierta!", "emoji": "🏰", "tipo": "mundos",   "valor": 1,   "descripcion": "Completa un mundo de la aventura." }
+    { "id": "mundo-1",         "nombre": "¡El rey despierta!", "emoji": "🏰", "tipo": "mundos",   "valor": 1,   "descripcion": "Completa un mundo de la aventura." },
+    { "id": "aventura-15",     "nombre": "Trotamundos",        "emoji": "🥾", "tipo": "paradas",  "valor": 15,  "descripcion": "Supera 15 paradas de la aventura." },
+    { "id": "mundo-2",         "nombre": "¡Vuelve la música!", "emoji": "🎶", "tipo": "mundos",   "valor": 2,   "descripcion": "Completa dos mundos de la aventura." }
   ]
 }

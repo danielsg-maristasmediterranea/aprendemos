@@ -1,0 +1,453 @@
+{
+  "_ayuda": [
+    "Segundo mundo de la aventura. El formato está explicado en castillo.json y en el README."
+  ],
+  "id": "selva",
+  "nombre": "La selva silenciosa",
+  "emoji": "🌴",
+  "tema": "selva",
+  "decorado": [
+    "🌴",
+    "🌿",
+    "🌺",
+    "🌴",
+    "🍃",
+    "🌳",
+    "🦋",
+    "🌿"
+  ],
+  "intro": [
+    {
+      "emoji": "🌴",
+      "texto": "En la selva siempre había música: cantaban los pájaros, los monos y hasta las ranas."
+    },
+    {
+      "emoji": "🤫",
+      "texto": "Pero hoy no se oye nada. ¡Alguien se ha llevado los sonidos y la selva se ha quedado gris!"
+    },
+    {
+      "emoji": "🥁",
+      "texto": "Para que vuelva la música hay que encontrar tres instrumentos perdidos. ¿Te atreves a entrar?"
+    }
+  ],
+  "final": [
+    {
+      "emoji": "🎶",
+      "texto": "¡Suenan el tambor, la trompeta y la campana! La selva recupera su música y sus colores."
+    },
+    {
+      "emoji": "🐊",
+      "texto": "El cocodrilo Gruñón agacha la cabeza: «Escondí los sonidos porque nadie me dejaba cantar»."
+    },
+    {
+      "emoji": "🎤",
+      "texto": "Los animales le hacen un hueco en el coro. ¡Resulta que canta de maravilla!"
+    }
+  ],
+  "objetos": [
+    {
+      "id": "tambor",
+      "nombre": "Tambor del mono",
+      "emoji": "🥁"
+    },
+    {
+      "id": "trompeta",
+      "nombre": "Trompeta perdida",
+      "emoji": "🎺"
+    },
+    {
+      "id": "campana",
+      "nombre": "Campana del águila",
+      "emoji": "🔔"
+    },
+    {
+      "id": "piedra-brillante",
+      "nombre": "Piedra brillante",
+      "emoji": "💎"
+    },
+    {
+      "id": "flor-jaguar",
+      "nombre": "Flor del jaguar",
+      "emoji": "🌺"
+    }
+  ],
+  "paradas": [
+    {
+      "id": "rio",
+      "tipo": "puente",
+      "nombre": "El río de las ranas",
+      "emoji": "🐸",
+      "aciertos": 5,
+      "piezas": [
+        "💧",
+        "🍀"
+      ],
+      "historia": "Para cruzar el río hay que saltar de hoja en hoja. Cada acierto hace aparecer una.",
+      "exito": "¡Has cruzado sin mojarte los pies!"
+    },
+    {
+      "id": "mono",
+      "tipo": "guardian",
+      "nombre": "El mono bromista",
+      "emoji": "🐒",
+      "aciertos": 4,
+      "piezas": [
+        "🥥",
+        "🍌"
+      ],
+      "historia": "Este mono habla inglés y tiene un tambor. Te lo dará si respondes a sus preguntas.",
+      "exito": "«You win!», grita el mono, y te lanza el tambor.",
+      "premio": {
+        "objeto": "tambor"
+      }
+    },
+    {
+      "id": "templo",
+      "tipo": "puerta",
+      "nombre": "El templo escondido",
+      "emoji": "🗿",
+      "aciertos": 4,
+      "historia": "Una estatua enorme tapa el camino. Tiene cuatro candados con números.",
+      "exito": "La estatua se aparta y te deja pasar."
+    },
+    {
+      "id": "huellas",
+      "tipo": "pergamino",
+      "nombre": "Las huellas misteriosas",
+      "emoji": "🐾",
+      "aciertos": 3,
+      "piezas": [
+        "🐾",
+        "✨"
+      ],
+      "historia": "Alguien ha dejado huellas y notas por el sendero. Léelas para encontrar la trompeta.",
+      "exito": "¡Eres un gran detective de la selva!",
+      "premio": {
+        "objeto": "trompeta"
+      },
+      "pistas": {
+        "1": [
+          {
+            "texto": "El mono come plátanos. El loro come semillas.\n\nEn el camino hay pieles de plátano.",
+            "pregunta": "¿Quién ha pasado por aquí?",
+            "opciones": [
+              "El mono",
+              "El loro",
+              "El pez"
+            ],
+            "pista": "¿Quién come plátanos?"
+          },
+          {
+            "texto": "La trompeta está debajo de un árbol.\n\nEl árbol es alto y tiene flores amarillas.",
+            "pregunta": "¿Qué árbol buscas?",
+            "opciones": [
+              "El alto de flores amarillas",
+              "El bajo de flores amarillas",
+              "El alto de flores rojas"
+            ],
+            "pista": "Fíjate en dos cosas: el tamaño y las flores."
+          },
+          {
+            "texto": "Hay huellas grandes y huellas pequeñas.\n\nSigue las pequeñas. Llegan al río.",
+            "pregunta": "¿Adónde llegas?",
+            "opciones": [
+              "Al río",
+              "A la cueva",
+              "A la playa"
+            ],
+            "pista": "Lee otra vez la última frase."
+          },
+          {
+            "texto": "El tucán vuela. El mono salta. La tortuga anda muy despacio.\n\nLa trompeta la tiene el animal más lento.",
+            "pregunta": "¿Quién tiene la trompeta?",
+            "opciones": [
+              "La tortuga",
+              "El tucán",
+              "El mono"
+            ],
+            "pista": "Lento quiere decir que va despacio."
+          }
+        ],
+        "3": [
+          {
+            "texto": "Un animal dejó huellas en la orilla. Tiene cuatro patas y arrastra una cola larga y pesada.\n\nAl lado hay un cartel: «Cuidado con los dientes».",
+            "pregunta": "¿De quién son las huellas?",
+            "opciones": [
+              "Del cocodrilo",
+              "Del tucán",
+              "De la rana"
+            ],
+            "pista": "Piensa en la cola y en los dientes."
+          },
+          {
+            "texto": "El sendero rojo termina en el lago. El azul pasa por el lago y sigue hasta la cascada. El verde no tiene salida.\n\nLa trompeta está en la cascada.",
+            "pregunta": "¿Qué sendero tomas?",
+            "opciones": [
+              "El azul",
+              "El rojo",
+              "El verde"
+            ],
+            "pista": "¿Cuál llega más lejos que el lago?"
+          },
+          {
+            "texto": "Ayer la exploradora durmió en la playa. Hoy ha recogido la tienda y está en el bosque. Mañana subirá a la montaña.",
+            "pregunta": "Si la buscas hoy, ¿adónde vas?",
+            "opciones": [
+              "Al bosque",
+              "A la playa",
+              "A la montaña"
+            ],
+            "pista": "Separa lo que pasó ayer, lo de hoy y lo de mañana."
+          },
+          {
+            "texto": "Una nota dice: «Camina cuando el sol esté en lo más alto. Por la noche salen las serpientes».",
+            "pregunta": "¿Cuándo debes caminar?",
+            "opciones": [
+              "Al mediodía",
+              "Al anochecer",
+              "De madrugada"
+            ],
+            "pista": "¿A qué hora está el sol en lo más alto?"
+          }
+        ],
+        "5": [
+          {
+            "texto": "El mono, el loro y el jaguar hablan, pero solo uno dice la verdad.\n\nMono: «La trompeta la tiene el loro».\nLoro: «Yo no la tengo».\nJaguar: «Yo tampoco la tengo».",
+            "pregunta": "¿Quién tiene la trompeta?",
+            "opciones": [
+              "El jaguar",
+              "El loro",
+              "El mono"
+            ],
+            "pista": "Imagina que la tiene cada uno y cuenta cuántos dirían la verdad."
+          },
+          {
+            "texto": "Las huellas eran profundas en el barro y apenas se veían en la hierba seca. Al llegar a las rocas desaparecieron, aunque el animal siguió andando.",
+            "pregunta": "¿Por qué desaparecieron?",
+            "opciones": [
+              "Porque la roca es muy dura",
+              "Porque el animal se detuvo",
+              "Porque el animal voló"
+            ],
+            "pista": "Compara el barro blando con las rocas."
+          },
+          {
+            "texto": "La exploradora salió a las ocho y media. Tardó tres cuartos de hora en llegar al río y descansó quince minutos.\n\nJusto entonces oyó la trompeta.",
+            "pregunta": "¿A qué hora la oyó?",
+            "opciones": [
+              "A las nueve y media",
+              "A las nueve y cuarto",
+              "A las nueve"
+            ],
+            "pista": "Suma primero los tres cuartos de hora y después los quince minutos."
+          },
+          {
+            "texto": "El guía advirtió: «No os fieis de la rana más bonita. En esta selva, cuanto más vivos son sus colores, más peligroso es su veneno».",
+            "pregunta": "¿Qué rana es la menos peligrosa?",
+            "opciones": [
+              "La marrón apagada",
+              "La roja brillante",
+              "La amarilla brillante"
+            ],
+            "pista": "Si más color es más peligro, busca la de menos color."
+          }
+        ]
+      }
+    },
+    {
+      "id": "campamento",
+      "tipo": "cofre",
+      "nombre": "El campamento",
+      "emoji": "⛺",
+      "historia": "Una exploradora ha dejado un regalo en su tienda. Hay una nota: «Te hará falta en la cueva».",
+      "premio": {
+        "accesorio": "linterna"
+      }
+    },
+    {
+      "id": "cueva",
+      "tipo": "pergamino",
+      "nombre": "La cueva de los murciélagos",
+      "emoji": "🦇",
+      "aciertos": 3,
+      "piezas": [
+        "🌑",
+        "💡"
+      ],
+      "historia": "Enciende la linterna. En las paredes hay mensajes que te ayudarán a salir.",
+      "exito": "¡Has encontrado la salida! Algo brilla en el suelo.",
+      "premio": {
+        "objeto": "piedra-brillante"
+      },
+      "pistas": {
+        "1": [
+          {
+            "texto": "En la cueva hay tres murciélagos.\n\nDos duermen. Uno está despierto.",
+            "pregunta": "¿Cuántos están despiertos?",
+            "opciones": [
+              "Uno",
+              "Dos",
+              "Tres"
+            ],
+            "pista": "Lee otra vez la última frase."
+          },
+          {
+            "texto": "Hay un túnel con luz. Los otros están oscuros.\n\nLa salida está en el túnel con luz.",
+            "pregunta": "¿Por dónde sales?",
+            "opciones": [
+              "Por el túnel con luz",
+              "Por un túnel oscuro",
+              "Por el río"
+            ],
+            "pista": "¿Dónde está la salida?"
+          },
+          {
+            "texto": "La piedra mágica es azul y redonda.\n\nNo está mojada. Está seca.",
+            "pregunta": "¿Qué piedra es?",
+            "opciones": [
+              "La azul, redonda y seca",
+              "La azul, redonda y mojada",
+              "La roja, redonda y seca"
+            ],
+            "pista": "Tiene que cumplir las tres cosas."
+          },
+          {
+            "texto": "El murciélago duerme de día. De noche sale a comer.\n\nAhora es de noche.",
+            "pregunta": "¿Qué hace el murciélago?",
+            "opciones": [
+              "Sale a comer",
+              "Duerme",
+              "Toma el sol"
+            ],
+            "pista": "¿Qué hace cuando es de noche?"
+          }
+        ],
+        "3": [
+          {
+            "texto": "Del techo caen gotas sin parar. La exploradora puso debajo su taza vacía hace una hora.\n\nAhora la taza está casi llena.",
+            "pregunta": "¿De qué está llena?",
+            "opciones": [
+              "De agua",
+              "De arena",
+              "De hojas"
+            ],
+            "pista": "¿Qué cae del techo?"
+          },
+          {
+            "texto": "En la pared hay un sol, una luna y una estrella.\n\nEl túnel bueno no está junto al sol. Tampoco está junto a la luna.",
+            "pregunta": "¿Junto a qué dibujo está?",
+            "opciones": [
+              "Junto a la estrella",
+              "Junto al sol",
+              "Junto a la luna"
+            ],
+            "pista": "Descarta los dos que dice el texto."
+          },
+          {
+            "texto": "El murciélago más viejo dice: «Si oyes agua, da la vuelta. Si notas viento, sigue, porque la salida está cerca».\n\nEn tu túnel, el aire te mueve el pelo.",
+            "pregunta": "¿Qué haces?",
+            "opciones": [
+              "Seguir adelante",
+              "Dar la vuelta",
+              "Sentarte a esperar"
+            ],
+            "pista": "¿Qué es lo que te mueve el pelo?"
+          },
+          {
+            "texto": "Tres exploradores entraron en la cueva. Nora entró antes que Leo. Iker entró después que Leo.",
+            "pregunta": "¿Quién entró en segundo lugar?",
+            "opciones": [
+              "Leo",
+              "Nora",
+              "Iker"
+            ],
+            "pista": "Ponlos en fila: ¿quién va delante de Leo y quién detrás?"
+          }
+        ],
+        "5": [
+          {
+            "texto": "Mucha gente cree que los murciélagos son ciegos, pero no es verdad. Aun así, en la oscuridad total no usan los ojos: lanzan chillidos y escuchan cómo rebotan en las paredes.",
+            "pregunta": "¿Cómo se orientan en la oscuridad total?",
+            "opciones": [
+              "Con el eco de sus chillidos",
+              "Con el olor de las paredes",
+              "Con la vista"
+            ],
+            "pista": "¿Qué rebota en las paredes?"
+          },
+          {
+            "texto": "En la pared hay una adivinanza:\n\n«Vivo en las cuevas y en las montañas. Repito lo que dices, pero nunca hablo primero».",
+            "pregunta": "¿Quién es?",
+            "opciones": [
+              "El eco",
+              "El murciélago",
+              "La sombra"
+            ],
+            "pista": "Grita «¡hola!» en una cueva y verás quién contesta."
+          },
+          {
+            "texto": "El túnel ancho es más corto que el estrecho. El inundado es el más corto de todos, pero por él no se puede pasar.",
+            "pregunta": "¿Cuál es el camino más corto por el que puedes pasar?",
+            "opciones": [
+              "El ancho",
+              "El estrecho",
+              "El inundado"
+            ],
+            "pista": "Quita primero el túnel por el que no se puede pasar."
+          },
+          {
+            "texto": "La linterna tiene pila para dos horas. Ir hasta el fondo de la cueva lleva setenta minutos, y volver lleva otros setenta.",
+            "pregunta": "¿Qué pasará si vas al fondo y vuelves?",
+            "opciones": [
+              "Te quedarás sin luz a la vuelta",
+              "Tendrás luz de sobra",
+              "Te quedarás sin luz a la ida"
+            ],
+            "pista": "Suma la ida y la vuelta y compáralo con dos horas, que son 120 minutos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nido",
+      "tipo": "puerta",
+      "nombre": "El nido del águila",
+      "emoji": "🦅",
+      "aciertos": 5,
+      "piezas": [
+        "🥚",
+        "🐣"
+      ],
+      "historia": "En el nido hay cinco huevos a punto de abrirse. Resuelve una operación para ayudar a cada pollito.",
+      "exito": "¡Han nacido los cinco! El águila te da las gracias con una campana.",
+      "premio": {
+        "objeto": "campana"
+      }
+    },
+    {
+      "id": "jaguar",
+      "tipo": "guardian",
+      "nombre": "El jaguar elegante",
+      "emoji": "🐆",
+      "aciertos": 5,
+      "historia": "El jaguar solo deja pasar a quien sabe hablar con él en inglés.",
+      "exito": "«Good job!», ronronea el jaguar, y te regala una flor.",
+      "premio": {
+        "objeto": "flor-jaguar"
+      }
+    },
+    {
+      "id": "cocodrilo",
+      "tipo": "jefe",
+      "nombre": "El cocodrilo Gruñón",
+      "emoji": "🐊",
+      "jefe": "el cocodrilo Gruñón",
+      "vida": 10,
+      "historia": "¡Él escondió los sonidos de la selva! Acierta las preguntas para recuperarlos.",
+      "exito": "Gruñón se rinde y abre el saco de los sonidos.",
+      "premio": {
+        "accesorio": "cascos"
+      }
+    }
+  ]
+}
