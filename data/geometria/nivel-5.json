@@ -1,0 +1,25 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 5,
+  "nombre": "Áreas, ángulos y coordenadas",
+  "preguntas": [
+    {"pregunta": "¿Cuánto suman los tres ángulos de un triángulo?", "figura": "triangulo", "opciones": ["180°", "90°", "360°"]},
+    {"pregunta": "¿Cuántos cm² hay en 1 dm²?", "opciones": ["100", "10", "1000"], "explica": "Un cuadrado de 10 cm por 10 cm: 100 cm²."},
+    {"pregunta": "¿Cómo son dos ángulos que suman 90°?", "opciones": ["Complementarios", "Suplementarios", "Iguales"]},
+    {"pregunta": "¿Cómo son dos ángulos que suman 180°?", "opciones": ["Suplementarios", "Complementarios", "Rectos"]},
+    {"pregunta": "¿Cuánto mide cada ángulo de un triángulo equilátero?", "figura": "equilatero", "opciones": ["60°", "45°", "90°"], "explica": "180 ÷ 3 = 60°."},
+    {"pregunta": "¿Cuántas caras tiene esta pirámide de base cuadrada?", "figura": "piramide", "opciones": ["5", "4", "6"], "explica": "La base y 4 triángulos."},
+    {"pregunta": "¿Qué cuerpo tiene dos bases circulares?", "opciones": [{"figura": "cilindro"}, {"figura": "cono"}, {"figura": "piramide"}]},
+    {"pregunta": "¿Cuántos lados tiene un heptágono?", "figura": "heptagono", "opciones": ["7", "6", "9"]},
+    {"pregunta": "¿Cómo se llama el borde de un círculo?", "figura": "circulo", "opciones": ["Circunferencia", "Radio", "Vértice"]},
+    {"pregunta": "Si doblas el lado de un cuadrado, ¿qué pasa con su perímetro?", "figura": "cuadrado", "opciones": ["Es el doble", "Es el cuádruple", "No cambia"]},
+    {"generar": "area", "forma": "triangulo"},
+    {"generar": "area", "forma": "rectangulo", "min": 5, "max": 15},
+    {"generar": "angulo-triangulo"},
+    {"generar": "angulo-suma", "total": 90},
+    {"generar": "angulo-suma", "total": 180},
+    {"generar": "coordenadas"},
+    {"generar": "perimetro", "forma": "regular", "lados": 8, "min": 4, "max": 12},
+    {"generar": "radio", "min": 5, "max": 25}
+  ]
+}

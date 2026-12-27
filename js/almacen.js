@@ -1,8 +1,8 @@
 // Guarda todo el progreso en localStorage, en el propio iPad.
 
 const CLAVE = 'aprendemos:v1';
-export const MATERIAS = ['mates', 'lectura', 'ingles', 'juegos'];
-export const MATERIAS_CON_NIVEL = ['mates', 'lectura', 'ingles'];
+export const MATERIAS = ['mates', 'geometria', 'lengua', 'lectura', 'ingles', 'ciencias', 'juegos'];
+export const MATERIAS_CON_NIVEL = MATERIAS.filter((m) => m !== 'juegos');
 export const NIVEL_MAX = 6;
 const DIAS_GUARDADOS = 90;
 
@@ -60,10 +60,12 @@ function nivelDeCurso(curso) {
 function progresoVacio(curso) {
   const nivel = nivelDeCurso(curso);
   return {
-    niveles: { mates: nivel, lectura: nivel, ingles: nivel },
+    niveles: Object.fromEntries(MATERIAS_CON_NIVEL.map((m) => [m, nivel])),
     mates: { paso: 0, seguidos: 0, fallosSeguidos: 0 },
     lectura: { leidos: {}, perfectosSeguidos: 0 },
     ingles: { palabras: {}, perfectasSeguidas: 0, pronunciadas: 0 },
+    // geometría, lengua y ciencias: { [materia]: { vistas: { [clave]: { a, f } }, perfectasSeguidas } }
+    preguntas: {},
     juegos: { record: 0, partidas: 0 },
     // mundos: { [id]: { visto, hechas: { [parada]: fecha }, terminado, derrotas } }; puesto: { cabeza, mano }
     aventura: { mundos: {}, objetos: {}, accesorios: {}, puesto: {} },

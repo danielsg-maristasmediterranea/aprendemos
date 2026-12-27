@@ -1,0 +1,30 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 4,
+  "nombre": "Tildes, clases de palabras y ortografía",
+  "preguntas": [
+    {"pregunta": "¿Qué tipo de palabra es «café»?", "opciones": ["Aguda", "Llana", "Esdrújula"], "explica": "La sílaba fuerte es la última: ca-FÉ."},
+    {"pregunta": "¿Qué tipo de palabra es «árbol»?", "opciones": ["Llana", "Aguda", "Esdrújula"], "explica": "La sílaba fuerte es la penúltima: ÁR-bol."},
+    {"pregunta": "¿Qué tipo de palabra es «música»?", "opciones": ["Esdrújula", "Llana", "Aguda"], "explica": "La sílaba fuerte es la antepenúltima: MÚ-si-ca."},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🐦", "opciones": ["pájaro", "pajaro", "pajáro"], "explica": "Todas las esdrújulas llevan tilde."},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🚚", "opciones": ["camión", "cámion", "camion"], "explica": "Es aguda y acaba en n: lleva tilde."},
+    {"pregunta": "¿Qué palabra es un adverbio?", "opciones": ["lentamente", "lento", "lentitud"], "explica": "Muchos adverbios acaban en -mente."},
+    {"pregunta": "Completa: «___ agua está fría».", "opciones": ["El", "La", "Los"], "explica": "Decimos el agua porque empieza por a tónica, aunque agua es femenino."},
+    {"pregunta": "Completa: «Antes ___ un árbol aquí».", "opciones": ["había", "abía", "habia"]},
+    {"pregunta": "¿Qué palabra está bien escrita?", "opciones": ["volvió", "bolvió", "volbió"]},
+    {"pregunta": "En «aquel coche», ¿qué determinante es «aquel»?", "opciones": ["Demostrativo", "Posesivo", "Numeral"], "explica": "Indica distancia: este, ese, aquel."},
+    {"pregunta": "En «nuestra casa», ¿qué determinante es «nuestra»?", "opciones": ["Posesivo", "Demostrativo", "Numeral"], "explica": "Indica de quién es la casa."},
+    {"pregunta": "¿Cuál es el infinitivo de «durmieron»?", "opciones": ["dormir", "durmir", "dormido"]},
+    {"pregunta": "¿Qué persona es «cantáis»?", "opciones": ["2.ª del plural", "3.ª del plural", "1.ª del plural"], "explica": "Vosotros cantáis: segunda persona del plural."},
+    {"pregunta": "«Corre como el viento». ¿Qué es?", "opciones": ["Una comparación", "Un diálogo", "Una rima"], "explica": "Compara usando la palabra «como»."},
+    {"pregunta": "¿Qué prefijo significa «otra vez»?", "opciones": ["re-", "des-", "in-"], "explica": "Releer es leer otra vez."},
+    {"pregunta": "Completa: «Vamos ___ qué pasa».", "opciones": ["a ver", "haber", "aver"], "explica": "«A ver» tiene que ver con mirar."},
+    {"pregunta": "¿Cómo se escribe lo que rodea y cierra un campo?", "opciones": ["valla", "vaya", "baya"], "explica": "Vaya es del verbo ir, y una baya es un fruto."},
+    {"pregunta": "¿Qué es lo contrario de «generoso»?", "opciones": ["tacaño", "amable", "rico"]},
+    {"pregunta": "¿Qué significa «altísimo»?", "opciones": ["Muy alto", "Un poco alto", "Menos alto"]},
+    {"pregunta": "¿Qué tipo de oración es «¡Qué frío hace!»?", "opciones": ["Exclamativa", "Interrogativa", "Negativa"]},
+    {"pregunta": "¿Qué signo indica que habla un personaje en un cuento?", "opciones": ["La raya (—)", "El paréntesis", "El asterisco"]},
+    {"pregunta": "Ordena las partes de un cuento", "emoji": "📖", "ordenar": ["planteamiento", "nudo", "desenlace"]},
+    {"pregunta": "Ordena la frase", "ordenar": ["Mi", "abuela", "prepara", "las", "mejores", "croquetas"]}
+  ]
+}

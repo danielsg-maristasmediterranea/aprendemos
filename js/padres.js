@@ -6,7 +6,10 @@ import { AVATARES, COLORES } from './perfiles.js';
 import { versionApp } from './actualizaciones.js';
 import { sonido } from './audio.js';
 
-const NOMBRES_MATERIA = { mates: 'Matemáticas', lectura: 'Lectura', ingles: 'Inglés', juegos: 'Juegos' };
+const NOMBRES_MATERIA = {
+  mates: 'Matemáticas', geometria: 'Geometría', lengua: 'Lengua', lectura: 'Lectura', ingles: 'Inglés', ciencias: 'Ciencias', juegos: 'Juegos'
+};
+const EMOJI_MATERIA = { mates: '🔢', geometria: '📐', lengua: '✏️', lectura: '📖', ingles: '🇬🇧', ciencias: '🔬' };
 
 export function pantallaPadres(cont, params = {}) {
   // "desbloqueado" solo se pasa desde dentro de esta zona, tras meter el PIN.
@@ -141,7 +144,7 @@ async function vistaPanel(cont) {
               <strong>${esc(p.nombre)}</strong> · <span class="suave">${esc(almacen.cursoNombre(p.curso))}</span><br>
               <span class="suave">
                 ⭐ ${p.estrellas} · 🔥 mejor racha ${p.rachaMax} ·
-                Niveles: 🔢 ${p.niveles.mates} 📖 ${p.niveles.lectura} 🇬🇧 ${p.niveles.ingles}
+                Niveles: ${almacen.MATERIAS_CON_NIVEL.map((m) => `${EMOJI_MATERIA[m]} ${p.niveles[m]}`).join(' ')}
               </span><br>
               <span class="suave">Últimos 7 días: ${almacen.MATERIAS.map((m) => {
                 const s = resumenSemana(p, m);
@@ -224,7 +227,7 @@ function vistaEditar(cont, id) {
     : {
         nombre: '', avatar: AVATARES[Math.floor(Math.random() * AVATARES.length)],
         color: COLORES.find((c) => !usados.includes(c)) || COLORES[0],
-        curso: 1, niveles: { mates: 1, lectura: 1, ingles: 1 }, leerEnVoz: true
+        curso: 1, niveles: Object.fromEntries(almacen.MATERIAS_CON_NIVEL.map((m) => [m, 1])), leerEnVoz: true
       };
 
   cont.innerHTML = `

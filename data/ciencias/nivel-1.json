@@ -1,0 +1,28 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 1,
+  "nombre": "Mi cuerpo, animales y plantas",
+  "preguntas": [
+    {"pregunta": "¿Qué usamos para ver?", "opciones": ["Los ojos", "Las orejas", "La nariz"]},
+    {"pregunta": "¿Qué usamos para oler?", "emoji": "🌹", "opciones": ["La nariz", "La boca", "Las manos"]},
+    {"pregunta": "¿Con qué notamos el sabor?", "emoji": "🍦", "opciones": ["Con la lengua", "Con el codo", "Con la oreja"]},
+    {"pregunta": "¿Qué animal vuela?", "opciones": ["El águila", "El perro", "El pez"]},
+    {"pregunta": "¿Dónde viven los peces?", "emoji": "🐟", "opciones": ["En el agua", "En los árboles", "En un nido"]},
+    {"pregunta": "¿Qué necesita una planta para vivir?", "emoji": "🌱", "opciones": ["Agua y luz", "Leche", "Juguetes"]},
+    {"pregunta": "¿En qué estación hace más frío?", "opciones": ["En invierno", "En verano", "En primavera"]},
+    {"pregunta": "¿En qué estación caen muchas hojas de los árboles?", "emoji": "🍂", "opciones": ["En otoño", "En verano", "En primavera"]},
+    {"pregunta": "¿Qué animal sale de un huevo?", "emoji": "🥚", "opciones": ["El pollito", "El gatito", "El perrito"]},
+    {"pregunta": "¿Qué animal nos da leche?", "emoji": "🥛", "opciones": ["La vaca", "El pato", "El pez"]},
+    {"pregunta": "¿Qué parte de esta planta está bajo la tierra?", "emoji": "🌻", "opciones": ["La raíz", "La flor", "La hoja"]},
+    {"pregunta": "¿Qué nos da luz durante el día?", "opciones": ["El Sol", "La Luna", "Las nubes"]},
+    {"pregunta": "¿Cuántos dedos tiene una mano?", "emoji": "✋", "opciones": ["5", "4", "6"]},
+    {"pregunta": "¿Cuál de estas cosas está viva?", "opciones": ["Un árbol", "Una piedra", "Un coche"]},
+    {"pregunta": "¿Qué le pasa al hielo si le da el sol?", "emoji": "🧊", "opciones": ["Se derrite", "Se quema", "Crece"]},
+    {"pregunta": "¿Qué fabrican las abejas?", "emoji": "🐝", "opciones": ["Miel", "Leche", "Lana"]},
+    {"pregunta": "¿Cuál es una fruta?", "opciones": ["La pera", "El pan", "El queso"]},
+    {"pregunta": "¿Cuándo hay que lavarse los dientes?", "emoji": "🪥", "opciones": ["Después de comer", "Nunca", "Solo en verano"]},
+    {"pregunta": "Ordena de más joven a más mayor", "ordenar": ["bebé", "niño", "adulto", "anciano"]},
+    {"pregunta": "Ordena las estaciones empezando por la primavera", "ordenar": ["primavera", "verano", "otoño", "invierno"]},
+    {"pregunta": "Ordena los momentos del día", "ordenar": ["mañana", "tarde", "noche"]}
+  ]
+}

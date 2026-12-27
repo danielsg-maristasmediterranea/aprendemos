@@ -1,0 +1,25 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 6,
+  "nombre": "Círculo, volumen y repaso",
+  "preguntas": [
+    {"pregunta": "¿Cuánto vale π, más o menos?", "opciones": ["3,14", "2,14", "4,13"]},
+    {"pregunta": "¿Cuánto suman los ángulos de un cuadrilátero?", "figura": "trapecio", "opciones": ["360°", "180°", "540°"], "explica": "Se puede dividir en dos triángulos: 180 + 180."},
+    {"pregunta": "¿Con qué fórmula se halla el área de un triángulo?", "figura": "triangulo", "opciones": ["base × altura ÷ 2", "base × altura", "lado × 3"]},
+    {"pregunta": "¿Con qué fórmula se halla el área de un rombo?", "figura": "rombo", "opciones": ["diagonal × diagonal ÷ 2", "lado × 4", "lado + lado"]},
+    {"pregunta": "¿Cuántos litros caben en 1 dm³?", "figura": "cubo", "opciones": ["1", "10", "100"], "explica": "1 dm³ es lo mismo que 1 litro."},
+    {"pregunta": "¿Cuántos cm³ hay en 1 dm³?", "figura": "cubo", "opciones": ["1000", "100", "10"], "explica": "10 × 10 × 10 = 1000."},
+    {"pregunta": "En un plano a escala 1:100, 1 cm del dibujo, ¿cuánto es en la realidad?", "opciones": ["1 metro", "10 metros", "10 centímetros"], "explica": "Son 100 cm, es decir, 1 metro."},
+    {"pregunta": "Si doblas el lado de un cuadrado, ¿qué pasa con su área?", "figura": "cuadrado", "opciones": ["Es 4 veces mayor", "Es el doble", "Es 8 veces mayor"], "explica": "Caben 4 cuadrados como el primero."},
+    {"pregunta": "¿Cuántas aristas tiene una pirámide de base cuadrada?", "figura": "piramide", "opciones": ["8", "5", "6"], "explica": "4 en la base y 4 que suben."},
+    {"pregunta": "¿Cuánto mide cada ángulo de un hexágono regular?", "figura": "hexagono", "opciones": ["120°", "60°", "90°"]},
+    {"generar": "circunferencia"},
+    {"generar": "area-circulo"},
+    {"generar": "volumen", "forma": "prisma"},
+    {"generar": "volumen", "forma": "cubo"},
+    {"generar": "area", "forma": "triangulo", "min": 5, "max": 14},
+    {"generar": "angulo-triangulo"},
+    {"generar": "coordenadas"},
+    {"generar": "angulo-suma", "total": 180}
+  ]
+}

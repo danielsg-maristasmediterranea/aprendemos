@@ -12,7 +12,7 @@
    Si añades un archivo nuevo, añádelo también a ARCHIVOS.
    ========================================================= */
 
-const VERSION = '1.5.0';
+const VERSION = '1.6.0';
 const PREFIJO = 'aprendemos-';
 const CACHE = PREFIJO + VERSION;
 
@@ -39,12 +39,32 @@ const ARCHIVOS = [
   'js/aventura.js',
   'js/coleccion.js',
   'js/padres.js',
+  'js/preguntas.js',
+  'js/figuras.js',
   'data/indice.json',
   'data/logros.json',
   'data/aventura/castillo.json',
   'data/aventura/selva.json',
   'data/aventura/accesorios.json',
   'data/matematicas/niveles.json',
+  'data/geometria/nivel-1.json',
+  'data/geometria/nivel-2.json',
+  'data/geometria/nivel-3.json',
+  'data/geometria/nivel-4.json',
+  'data/geometria/nivel-5.json',
+  'data/geometria/nivel-6.json',
+  'data/lengua/nivel-1.json',
+  'data/lengua/nivel-2.json',
+  'data/lengua/nivel-3.json',
+  'data/lengua/nivel-4.json',
+  'data/lengua/nivel-5.json',
+  'data/lengua/nivel-6.json',
+  'data/ciencias/nivel-1.json',
+  'data/ciencias/nivel-2.json',
+  'data/ciencias/nivel-3.json',
+  'data/ciencias/nivel-4.json',
+  'data/ciencias/nivel-5.json',
+  'data/ciencias/nivel-6.json',
   'data/lectura/nivel-1.json',
   'data/lectura/nivel-2.json',
   'data/lectura/nivel-3.json',

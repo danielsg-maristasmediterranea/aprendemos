@@ -1,0 +1,29 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 5,
+  "nombre": "Verbos, conectores y recursos",
+  "preguntas": [
+    {"pregunta": "¿Qué palabra tiene un diptongo?", "opciones": ["ciudad", "poeta", "caer"], "explica": "En ciu-dad, la i y la u van en la misma sílaba."},
+    {"pregunta": "¿Qué palabra tiene un hiato?", "opciones": ["río", "nieve", "agua"], "explica": "En rí-o, las dos vocales van en sílabas distintas."},
+    {"pregunta": "Completa: «Este regalo es para ___».", "opciones": ["mí", "mi", "mío"], "explica": "Mí lleva tilde cuando es pronombre."},
+    {"pregunta": "Completa: «___ vienes, te espero».", "opciones": ["Si", "Sí", "Se"], "explica": "Sin tilde indica una condición. Con tilde sirve para afirmar."},
+    {"pregunta": "Completa: «Quiero ___ helado».", "opciones": ["más", "mas", "máz"], "explica": "Más, de cantidad, lleva tilde."},
+    {"pregunta": "¿Cuál es el participio de «escribir»?", "opciones": ["escrito", "escribido", "escribiendo"]},
+    {"pregunta": "¿Cuál es el participio de «romper»?", "opciones": ["roto", "rompido", "rompiendo"]},
+    {"pregunta": "¿Cuál es el gerundio de «leer»?", "opciones": ["leyendo", "leído", "leeré"]},
+    {"pregunta": "¿Qué verbo está en pretérito imperfecto?", "opciones": ["cantaba", "cantó", "cantará"], "explica": "Cantaba: una acción del pasado sin decir cuándo acabó."},
+    {"pregunta": "¿Qué verbo está en condicional?", "opciones": ["comería", "comerá", "comía"]},
+    {"pregunta": "¿Qué conector expresa una causa?", "opciones": ["porque", "aunque", "sin embargo"], "explica": "Me abrigo porque hace frío."},
+    {"pregunta": "¿Qué conector expresa oposición?", "opciones": ["sin embargo", "además", "por eso"], "explica": "Llovía; sin embargo, salimos."},
+    {"pregunta": "«Tus ojos son dos estrellas». ¿Qué recurso es?", "opciones": ["Metáfora", "Comparación", "Onomatopeya"], "explica": "Llama estrellas a los ojos sin usar «como»."},
+    {"pregunta": "«El viento susurraba secretos». ¿Qué recurso es?", "opciones": ["Personificación", "Comparación", "Onomatopeya"], "explica": "Da al viento una acción humana."},
+    {"pregunta": "¿Cuál es el núcleo de «los altos árboles del parque»?", "opciones": ["árboles", "altos", "parque"], "explica": "Es el nombre principal: de lo que se habla."},
+    {"pregunta": "Completa: «Ya he ___ los deberes».", "opciones": ["hecho", "echo", "hechos"], "explica": "Hecho, del verbo hacer, lleva h."},
+    {"pregunta": "Completa: «Voy a ___ sal a la sopa».", "opciones": ["echar", "hechar", "hechár"], "explica": "El verbo echar no lleva h."},
+    {"pregunta": "¿Qué palabra está bien escrita?", "opciones": ["extranjero", "extrangero", "estranjero"]},
+    {"pregunta": "¿Qué palabra es compuesta?", "emoji": "☂️", "opciones": ["paraguas", "lluvioso", "aguacero"], "explica": "Para + aguas."},
+    {"pregunta": "¿Cómo se llama alguien de Cádiz?", "opciones": ["gaditano", "cadizano", "cadicense"]},
+    {"pregunta": "Ordena como en el diccionario", "explica": "Todas empiezan por cab: mira la cuarta letra.", "ordenar": ["cabeza", "cabina", "cable", "cabra"]},
+    {"pregunta": "Ordena la frase", "ordenar": ["Aunque", "llovía,", "salimos", "a", "pasear"]}
+  ]
+}

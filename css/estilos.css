@@ -940,3 +940,47 @@ body.herido::after {
 .accesorio .emoji { font-size: 3rem; line-height: 1; }
 .accesorio[aria-pressed="true"] { border-color: var(--verde); background: #ddf7ea; }
 .accesorio.bloqueado .emoji { filter: grayscale(1); opacity: .35; }
+
+/* ---------- Geometría, Lengua y Ciencias ---------- */
+
+/* Siete materias: la última (Juegos) ocupa dos huecos */
+.rejilla-materias { gap: 16px; }
+.materia { min-height: 140px; padding: 14px 10px; gap: 6px; }
+.materia .emoji { font-size: clamp(3rem, 7vw, 4.4rem); }
+.materia:last-child { grid-column: span 2; }
+
+.figura { width: min(100%, 300px); max-height: 34vh; fill: #e6f6fa; stroke: var(--texto); stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+.figura text { fill: var(--texto); stroke: none; font-size: 17px; font-weight: 800; text-anchor: middle; font-family: var(--fuente); }
+.figura text.pequeno { font-size: 13px; }
+.figura .sin-relleno { fill: none; }
+.figura .discontinua { stroke-dasharray: 6 8; stroke-width: 3; }
+.figura .rejilla { stroke: #d5cfee; stroke-width: 1.5; }
+.figura .fuerte { stroke: var(--naranja); stroke-width: 6; }
+.figura .punto { fill: var(--rojo); stroke: none; }
+
+.preguntas .tarjeta-juego { padding: 80px 24px 24px; }
+/* El dibujo va centrado y deja libre la esquina del altavoz */
+.preguntas .tarjeta-juego:has(> .figura) { padding-top: 24px; }
+.preguntas .opciones-ingles { grid-template-columns: 1fr; }
+.preguntas .con-figuras .opcion-ingles { min-height: 130px; padding: 6px; }
+.preguntas .con-figuras .figura { max-height: 19vh; }
+@media (orientation: portrait) {
+  .preguntas { grid-template-rows: 1fr auto; }
+  .preguntas .con-figuras { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); grid-auto-flow: column; grid-auto-columns: 1fr; }
+}
+.ordenar { display: flex; flex-direction: column; justify-content: center; gap: 28px; }
+.huecos-orden, .piezas-orden { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.huecos-orden { background: #fff; border-radius: 28px; padding: 20px; box-shadow: var(--sombra); }
+.hueco-orden, .pieza-orden { min-height: var(--toque); min-width: 84px; padding: 8px 20px; border-radius: 20px; font-size: 1.35rem; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; }
+.hueco-orden { border: 4px dashed #cfc6ee; color: #b9afe0; }
+.pieza-orden { background: #fff; border: 4px solid var(--acento); box-shadow: 0 5px 0 rgba(45, 35, 80, .14); }
+.pieza-orden:active { transform: translateY(3px); box-shadow: none; }
+.pieza-orden:disabled { opacity: .2; }
+.huecos-orden.bien .pieza-orden { background: #ddf7ea; border-color: var(--verde); }
+.huecos-orden.solucion .pieza-orden { background: #fff1dc; border-color: var(--naranja); }
+@media (orientation: portrait) {
+  .rejilla-materias { gap: 12px; }
+  .materia { min-height: 112px; padding: 8px 10px; gap: 2px; }
+  .materia .emoji { font-size: 2.7rem; }
+  .preguntas .tarjeta-juego > .figura { max-height: 23vh; }
+}

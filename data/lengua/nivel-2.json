@@ -1,0 +1,29 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 2,
+  "nombre": "Palabras y ortografía",
+  "preguntas": [
+    {"pregunta": "¿Qué palabra es un verbo?", "opciones": ["saltar", "mesa", "azul"], "explica": "Los verbos dicen lo que hacemos: saltar."},
+    {"pregunta": "¿Qué palabra es un nombre?", "opciones": ["árbol", "verde", "cantar"], "explica": "Los nombres sirven para llamar a las cosas, animales y personas."},
+    {"pregunta": "¿Qué palabra es un adjetivo?", "opciones": ["alegre", "comer", "lápiz"], "explica": "Los adjetivos dicen cómo son las cosas: alegre."},
+    {"pregunta": "¿Qué palabra significa lo mismo que «bonito»?", "opciones": ["hermoso", "feo", "pequeño"]},
+    {"pregunta": "¿Qué palabra significa lo mismo que «contento»?", "opciones": ["alegre", "triste", "enfadado"]},
+    {"pregunta": "¿Qué es lo contrario de «rápido»?", "opciones": ["lento", "veloz", "fuerte"]},
+    {"pregunta": "¿Qué palabra está bien escrita?", "opciones": ["campo", "canpo", "camppo"], "explica": "Antes de p y b se escribe m."},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "💡", "opciones": ["bombilla", "bonbilla", "bombiya"], "explica": "Antes de b se escribe m: bombilla."},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🎸", "opciones": ["guitarra", "gitarra", "guitara"], "explica": "El sonido suave de gui lleva u, y la rr suena fuerte."},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🍒", "opciones": ["cereza", "zereza", "cereca"], "explica": "Con e se escribe c; con a se escribe z."},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🐶", "opciones": ["perro", "pero", "perrro"], "explica": "Entre vocales, el sonido fuerte se escribe rr."},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🦒", "opciones": ["jirafa", "girafa", "jiraffa"]},
+    {"pregunta": "¿Cuál es el plural de «pez»?", "opciones": ["peces", "pezes", "pez"], "explica": "La z cambia a c: pez, peces."},
+    {"pregunta": "¿Cómo se llama a una casa pequeña?", "opciones": ["casita", "casona", "caserón"]},
+    {"pregunta": "Completa: «___ niñas juegan».", "opciones": ["Las", "La", "Los"]},
+    {"pregunta": "¿Cuántas sílabas tiene «murciélago»?", "emoji": "🦇", "opciones": ["4", "5", "3"], "explica": "mur-cié-la-go"},
+    {"pregunta": "¿Qué palabra va primero en el diccionario?", "opciones": ["abeja", "barco", "casa"], "explica": "El orden es a, b, c…"},
+    {"pregunta": "¿Qué frase expresa sorpresa?", "opciones": ["¡Qué bien!", "¿Qué bien?", "Qué bien,"]},
+    {"pregunta": "¿Cuál es un nombre propio?", "opciones": ["Sevilla", "ciudad", "río"], "explica": "Los nombres propios empiezan por mayúscula."},
+    {"pregunta": "Completa: «Ayer ___ al parque».", "opciones": ["fui", "voy", "iré"], "explica": "Ayer ya pasó: fui."},
+    {"pregunta": "Ordena como en el diccionario", "ordenar": ["luna", "mano", "nube", "sol"]},
+    {"pregunta": "Ordena la frase", "emoji": "🚲", "ordenar": ["Mi", "hermana", "tiene", "una", "bicicleta"]}
+  ]
+}

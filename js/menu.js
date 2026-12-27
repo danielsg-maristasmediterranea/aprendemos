@@ -6,10 +6,13 @@ import { resumenAventura } from './aventura.js';
 import { hablar } from './audio.js';
 
 const SECCIONES = [
-  { id: 'mates',   nombre: 'Matemáticas', emoji: '🔢', color: '#7c5cff', lista: true },
-  { id: 'lectura', nombre: 'Lectura',     emoji: '📖', color: '#ff6f91', lista: true },
-  { id: 'ingles',  nombre: 'Inglés',      emoji: '🇬🇧', color: '#3a86ff', lista: true },
-  { id: 'juegos',  nombre: 'Juegos',      emoji: '🎮', color: '#ff9f1c', lista: true }
+  { id: 'mates',     nombre: 'Matemáticas', emoji: '🔢', color: '#7c5cff', lista: true },
+  { id: 'geometria', nombre: 'Geometría',   emoji: '📐', color: '#0089a8', lista: true },
+  { id: 'lengua',    nombre: 'Lengua',      emoji: '✏️', color: '#e84393', lista: true },
+  { id: 'lectura',   nombre: 'Lectura',     emoji: '📖', color: '#ff6f91', lista: true },
+  { id: 'ingles',    nombre: 'Inglés',      emoji: '🇬🇧', color: '#3a86ff', lista: true },
+  { id: 'ciencias',  nombre: 'Ciencias',    emoji: '🔬', color: '#1f9d63', lista: true },
+  { id: 'juegos',    nombre: 'Juegos',      emoji: '🎮', color: '#ff9f1c', lista: true }
 ];
 
 export function pantallaMenu(cont) {

@@ -1,0 +1,29 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 5,
+  "nombre": "Células, energía, luz y sonido",
+  "preguntas": [
+    {"pregunta": "¿Cuál es la unidad más pequeña de un ser vivo?", "opciones": ["La célula", "El órgano", "El tejido"]},
+    {"pregunta": "¿En qué parte de tus células está casi todo el ADN?", "emoji": "🧬", "opciones": ["En el núcleo", "En la membrana", "En la pared celular"]},
+    {"pregunta": "¿En qué parte de la célula vegetal se hace la fotosíntesis?", "opciones": ["En los cloroplastos", "En el núcleo", "En la pared celular"]},
+    {"pregunta": "¿Qué función tienen los glóbulos rojos?", "emoji": "🩸", "opciones": ["Transportar oxígeno", "Atacar microbios", "Digerir alimentos"]},
+    {"pregunta": "¿Qué función tienen los glóbulos blancos?", "opciones": ["Defendernos de infecciones", "Transportar el oxígeno", "Dar color rojo a la sangre"]},
+    {"pregunta": "¿Qué hacen las arterias?", "opciones": ["Llevan sangre desde el corazón", "Llevan sangre hacia el corazón", "Llevan aire a los pulmones"], "explica": "Las que vuelven al corazón son las venas."},
+    {"pregunta": "¿Por qué flota un tronco en el agua?", "emoji": "🪵", "opciones": ["Porque es menos denso que el agua", "Porque es más duro que el agua", "Porque es marrón"]},
+    {"pregunta": "¿Por qué vemos el rayo antes de oír el trueno?", "emoji": "⛈️", "opciones": ["La luz viaja más rápido", "El trueno ocurre más tarde", "El sonido viaja más rápido"]},
+    {"pregunta": "¿Por dónde NO se propaga el sonido?", "opciones": ["Por el vacío", "Por el agua", "Por el aire"], "explica": "El sonido necesita un material para viajar."},
+    {"pregunta": "¿Qué hace la luz en un espejo?", "emoji": "🪞", "opciones": ["Se refleja", "Se apaga", "Se calienta"]},
+    {"pregunta": "Un lápiz dentro del agua parece doblado. ¿Por qué?", "opciones": ["Por la refracción de la luz", "Porque el agua lo ablanda", "Por la fuerza de la gravedad"], "explica": "La luz cambia de dirección al pasar del agua al aire."},
+    {"pregunta": "¿Cuál es un cambio químico?", "opciones": ["Quemar un papel", "Romper un vaso", "Derretir hielo"], "explica": "Al quemarlo se forman sustancias nuevas."},
+    {"pregunta": "¿Qué gas aumenta el efecto invernadero?", "emoji": "🐄", "opciones": ["El metano", "El oxígeno", "El helio"], "explica": "El metano y el dióxido de carbono retienen el calor."},
+    {"pregunta": "¿Qué nos protege de los rayos ultravioleta del Sol?", "opciones": ["La capa de ozono", "La corteza terrestre", "El viento"]},
+    {"pregunta": "¿Cuál es la capa más interna de la Tierra?", "emoji": "🌍", "opciones": ["El núcleo", "El manto", "La corteza"]},
+    {"pregunta": "¿Con qué unidad se mide la masa?", "emoji": "⚖️", "opciones": ["Con el kilogramo", "Con el litro", "Con el metro"]},
+    {"pregunta": "¿A qué grupo pertenecen las setas?", "emoji": "🍄", "opciones": ["A los hongos", "A las plantas", "A los animales"]},
+    {"pregunta": "¿En qué transforma la luz un panel solar fotovoltaico?", "opciones": ["En electricidad", "En combustible", "En agua caliente"]},
+    {"pregunta": "¿Cuánto tarda la Luna en completar todas sus fases?", "emoji": "🌗", "opciones": ["Casi un mes", "Un día", "Un año"]},
+    {"pregunta": "Ordena de lo más simple a lo más complejo", "ordenar": ["célula", "tejido", "órgano", "aparato"]},
+    {"pregunta": "Ordena las capas de la Tierra desde fuera", "emoji": "🌍", "ordenar": ["corteza", "manto", "núcleo externo", "núcleo interno"]},
+    {"pregunta": "Ordena de más frío a más caliente", "emoji": "🌡️", "ordenar": ["hielo", "agua del grifo", "agua hirviendo", "lava"]}
+  ]
+}

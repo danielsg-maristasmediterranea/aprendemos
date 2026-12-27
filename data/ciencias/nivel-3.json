@@ -1,0 +1,29 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 3,
+  "nombre": "Animales, plantas, la Tierra y el agua",
+  "preguntas": [
+    {"pregunta": "¿Qué tienen todos los animales vertebrados?", "opciones": ["Columna vertebral", "Alas", "Antenas"], "explica": "Los vertebrados tienen huesos o cartílagos que forman la columna."},
+    {"pregunta": "¿Qué animal es invertebrado?", "opciones": ["El caracol", "El sapo", "La serpiente"], "explica": "El caracol no tiene huesos."},
+    {"pregunta": "¿Qué animal es un reptil?", "opciones": ["El lagarto", "La rana", "La trucha"]},
+    {"pregunta": "¿Qué animal es un anfibio?", "opciones": ["La salamandra", "La lagartija", "El delfín"]},
+    {"pregunta": "¿Cuántas patas tiene un insecto?", "emoji": "🐜", "opciones": ["6", "8", "10"]},
+    {"pregunta": "¿Cuántas patas tiene una araña?", "emoji": "🕷️", "opciones": ["8", "6", "10"], "explica": "Las arañas no son insectos: tienen 8 patas."},
+    {"pregunta": "¿Por dónde respiran los peces?", "emoji": "🐠", "opciones": ["Por las branquias", "Por los pulmones", "Por las aletas"]},
+    {"pregunta": "¿Cómo se llama el proceso con el que las plantas fabrican su alimento?", "emoji": "🌿", "opciones": ["Fotosíntesis", "Digestión", "Evaporación"]},
+    {"pregunta": "¿En qué parte de la planta se fabrica casi todo el alimento?", "emoji": "🍃", "opciones": ["En las hojas", "En las raíces", "En los pétalos"]},
+    {"pregunta": "¿Cuánto tarda la Tierra en dar una vuelta sobre sí misma?", "emoji": "🌍", "opciones": ["Un día", "Un mes", "Un año"]},
+    {"pregunta": "¿Cuánto tarda la Tierra en dar la vuelta al Sol?", "emoji": "🌍", "opciones": ["Un año", "Un día", "Una semana"]},
+    {"pregunta": "¿Qué planeta está más cerca del Sol?", "opciones": ["Mercurio", "Venus", "Marte"]},
+    {"pregunta": "¿Cómo se llama el paso de líquido a gas?", "opciones": ["Evaporación", "Congelación", "Fusión"]},
+    {"pregunta": "¿Qué órgano ayuda a digerir la comida?", "opciones": ["El estómago", "El corazón", "El pulmón"]},
+    {"pregunta": "¿Qué mueve nuestros huesos?", "emoji": "💪", "opciones": ["Los músculos", "Los pulmones", "La piel"]},
+    {"pregunta": "¿Cuántos huesos tiene más o menos un adulto?", "emoji": "🦴", "opciones": ["206", "50", "1000"]},
+    {"pregunta": "¿Qué energía es renovable?", "opciones": ["La del viento", "La del petróleo", "La del carbón"], "explica": "El viento no se gasta."},
+    {"pregunta": "¿Cuándo se forma una sombra?", "opciones": ["Cuando un objeto tapa la luz", "Cuando hace mucho frío fuera", "Cuando no hay ningún objeto"]},
+    {"pregunta": "¿Qué material es transparente?", "opciones": ["El vidrio", "La madera", "El cartón"]},
+    {"pregunta": "Ordena desde el más cercano al Sol", "emoji": "☀️", "ordenar": ["Mercurio", "Venus", "Tierra", "Marte"]},
+    {"pregunta": "Ordena el viaje del agua empezando por el mar", "emoji": "🌊", "ordenar": ["El agua se evapora", "Se forman nubes", "Llueve", "El río la lleva al mar"]},
+    {"pregunta": "Ordena quién se come a quién, empezando por la planta", "emoji": "🌾", "ordenar": ["hierba", "saltamontes", "rana", "serpiente"]}
+  ]
+}

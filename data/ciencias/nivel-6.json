@@ -1,0 +1,31 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 6,
+  "nombre": "Materia, energía, salud y universo",
+  "preguntas": [
+    {"pregunta": "¿Qué partícula del átomo tiene carga negativa?", "emoji": "⚛️", "opciones": ["El electrón", "El protón", "El neutrón"]},
+    {"pregunta": "¿Cuál es la fórmula del agua?", "emoji": "💧", "opciones": ["H₂O", "CO₂", "O₂"], "explica": "Dos átomos de hidrógeno y uno de oxígeno."},
+    {"pregunta": "¿En qué unidad se mide la fuerza?", "opciones": ["En newtons", "En vatios", "En litros"]},
+    {"pregunta": "Un coche recorre 120 km en 2 horas. ¿Cuál es su velocidad media?", "opciones": ["60 km/h", "240 km/h", "30 km/h"], "explica": "120 ÷ 2 = 60 km/h."},
+    {"pregunta": "En un circuito con una bombilla, abrimos el interruptor. ¿Qué pasa?", "opciones": ["La bombilla se apaga", "La bombilla brilla más", "La pila se carga"], "explica": "Con el circuito abierto no pasa la corriente."},
+    {"pregunta": "¿Qué energía tiene un objeto por moverse?", "opciones": ["Cinética", "Química", "Nuclear"]},
+    {"pregunta": "¿Qué energía gana una mochila al subirla a una estantería?", "opciones": ["Potencial", "Luminosa", "Sonora"], "explica": "La energía potencial depende de la altura."},
+    {"pregunta": "¿Qué energía guarda una pila?", "emoji": "🔋", "opciones": ["Química", "Eólica", "Luminosa"]},
+    {"pregunta": "¿A qué sistema pertenecen las neuronas?", "emoji": "🧠", "opciones": ["Al nervioso", "Al óseo", "Al digestivo"]},
+    {"pregunta": "¿Qué órgano produce la insulina?", "opciones": ["El páncreas", "El corazón", "El pulmón"]},
+    {"pregunta": "¿Qué hacen las vacunas?", "emoji": "💉", "opciones": ["Preparan nuestras defensas", "Curan heridas al instante", "Nos dan muchas vitaminas"]},
+    {"pregunta": "¿Contra qué sirven los antibióticos?", "emoji": "💊", "opciones": ["Contra bacterias", "Contra virus", "Contra fracturas"], "explica": "Los antibióticos no curan los catarros, porque los causan virus."},
+    {"pregunta": "¿Quién explicó la evolución por selección natural?", "emoji": "🐒", "opciones": ["Charles Darwin", "Isaac Newton", "Galileo Galilei"]},
+    {"pregunta": "¿Quién explicó la ley de la gravedad?", "emoji": "🍎", "opciones": ["Isaac Newton", "Charles Darwin", "Louis Pasteur"]},
+    {"pregunta": "¿Qué investigó Marie Curie?", "emoji": "☢️", "opciones": ["La radiactividad", "Las vacunas", "Los volcanes"]},
+    {"pregunta": "¿En qué galaxia está el sistema solar?", "emoji": "🌌", "opciones": ["En la Vía Láctea", "En Andrómeda", "En la Osa Mayor"]},
+    {"pregunta": "¿Qué es el Sol?", "emoji": "☀️", "opciones": ["Una estrella", "Un planeta", "Un satélite"]},
+    {"pregunta": "¿A qué temperatura hierve el agua al nivel del mar?", "emoji": "♨️", "opciones": ["A 100 °C", "A 50 °C", "A 0 °C"]},
+    {"pregunta": "¿Qué causa la mayoría de los terremotos?", "opciones": ["El movimiento de las placas", "La subida de las mareas", "El paso de un eclipse lunar"]},
+    {"pregunta": "¿Qué causa sobre todo las mareas?", "emoji": "🌊", "opciones": ["La atracción de la Luna", "El viento de la costa", "El movimiento de los barcos"]},
+    {"pregunta": "¿Cuál es un combustible fósil?", "opciones": ["El gas natural", "El viento", "La luz solar"]},
+    {"pregunta": "Ordena de más pequeño a más grande", "ordenar": ["átomo", "molécula", "célula", "tejido"]},
+    {"pregunta": "Ordena de más pequeño a más grande", "emoji": "🌌", "ordenar": ["planeta", "sistema solar", "galaxia", "universo"]},
+    {"pregunta": "Ordena la cadena alimentaria empezando por el productor", "emoji": "🌊", "ordenar": ["fitoplancton", "kril", "pingüino", "orca"]}
+  ]
+}

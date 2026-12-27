@@ -1,0 +1,27 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 2,
+  "nombre": "Polígonos y cuerpos",
+  "preguntas": [
+    {"pregunta": "¿Qué figura es?", "figura": "pentagono", "opciones": ["Un pentágono", "Un hexágono", "Un cuadrado"], "explica": "Tiene 5 lados: es un pentágono."},
+    {"pregunta": "¿Qué figura es?", "figura": "hexagono", "opciones": ["Un hexágono", "Un pentágono", "Un triángulo"], "explica": "Tiene 6 lados: es un hexágono."},
+    {"pregunta": "¿Cuántos lados tiene?", "figura": "pentagono", "opciones": ["5", "6", "4"]},
+    {"pregunta": "¿Cuántos lados tiene?", "figura": "hexagono", "opciones": ["6", "5", "8"]},
+    {"pregunta": "¿Cuántos vértices tiene?", "figura": "triangulo", "opciones": ["3", "4", "6"], "explica": "Los vértices son las puntas."},
+    {"pregunta": "¿Cuál es el hexágono?", "opciones": [{"figura": "hexagono"}, {"figura": "cuadrado"}, {"figura": "triangulo"}]},
+    {"pregunta": "¿Cuál de estas figuras NO es un polígono?", "opciones": [{"figura": "circulo"}, {"figura": "pentagono"}, {"figura": "rombo"}], "explica": "Los polígonos tienen los lados rectos."},
+    {"pregunta": "¿Qué cuerpo es?", "figura": "cubo", "opciones": ["Un cubo", "Una esfera", "Un cono"]},
+    {"pregunta": "¿Qué cuerpo es?", "figura": "esfera", "opciones": ["Una esfera", "Un cilindro", "Un cubo"]},
+    {"pregunta": "¿Qué cuerpo es?", "figura": "cilindro", "opciones": ["Un cilindro", "Un cono", "Una pirámide"]},
+    {"pregunta": "¿Qué cuerpo es?", "figura": "cono", "opciones": ["Un cono", "Un cilindro", "Una esfera"]},
+    {"pregunta": "¿Qué cuerpo es?", "figura": "piramide", "opciones": ["Una pirámide", "Un cubo", "Un cilindro"]},
+    {"pregunta": "¿Qué cuerpo se parece a una lata?", "emoji": "🥫", "opciones": [{"figura": "cilindro"}, {"figura": "cono"}, {"figura": "cubo"}]},
+    {"pregunta": "¿Qué cuerpo se parece a un cucurucho?", "emoji": "🍦", "opciones": [{"figura": "cono"}, {"figura": "cilindro"}, {"figura": "esfera"}]},
+    {"pregunta": "¿Cuántas caras tiene un cubo?", "figura": "cubo", "opciones": ["6", "4", "8"], "explica": "Arriba, abajo y 4 alrededor: 6."},
+    {"pregunta": "¿Qué forma tienen las caras de un cubo?", "figura": "cubo", "opciones": ["Cuadrados", "Triángulos", "Círculos"]},
+    {"pregunta": "¿Cómo son los 4 lados de un cuadrado?", "figura": "cuadrado", "opciones": ["Todos iguales", "Todos distintos", "Curvos"]},
+    {"pregunta": "¿Qué línea es quebrada?", "opciones": [{"figura": "quebrada"}, {"figura": "curva"}, {"figura": "recta"}]},
+    {"pregunta": "¿Cuántos lados tienen dos triángulos en total?", "opciones": ["6", "5", "3"], "explica": "3 + 3 = 6."},
+    {"pregunta": "Ordena de menos lados a más lados", "explica": "3, 4, 5 y 6 lados.", "ordenar": ["triángulo", "cuadrado", "pentágono", "hexágono"]}
+  ]
+}

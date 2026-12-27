@@ -1,0 +1,29 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 2,
+  "nombre": "Seres vivos, materiales y reciclaje",
+  "preguntas": [
+    {"pregunta": "¿Qué animal es herbívoro?", "opciones": ["La vaca", "El león", "El lobo"], "explica": "Los herbívoros comen plantas."},
+    {"pregunta": "¿Qué animal es carnívoro?", "opciones": ["El león", "El conejo", "El caballo"], "explica": "Los carnívoros comen otros animales."},
+    {"pregunta": "El oso come plantas y animales. ¿Cómo se llama a los animales así?", "emoji": "🐻", "opciones": ["Omnívoros", "Herbívoros", "Carnívoros"]},
+    {"pregunta": "¿Qué era la rana antes de ser rana?", "emoji": "🐸", "opciones": ["Un renacuajo", "Un gusano", "Un pez"]},
+    {"pregunta": "¿Qué era la mariposa cuando salió del huevo?", "emoji": "🦋", "opciones": ["Una oruga", "Una araña", "Una abeja"]},
+    {"pregunta": "¿Qué animal es un mamífero?", "opciones": ["El delfín", "El tiburón", "El pulpo"], "explica": "El delfín respira aire y toma leche de su madre."},
+    {"pregunta": "¿En qué estado está el agua del hielo?", "emoji": "🧊", "opciones": ["Sólido", "Líquido", "Gas"]},
+    {"pregunta": "¿En qué estado está el vapor de agua?", "opciones": ["Gas", "Sólido", "Líquido"]},
+    {"pregunta": "¿Qué se tira al contenedor amarillo?", "emoji": "♻️", "opciones": ["Latas y envases de plástico", "Periódicos y cajas de cartón", "Botellas de vidrio"]},
+    {"pregunta": "¿Qué se tira al contenedor azul?", "emoji": "♻️", "opciones": ["Papel y cartón", "Botellas de vidrio", "Restos de comida"]},
+    {"pregunta": "¿Qué se tira al contenedor verde?", "emoji": "♻️", "opciones": ["Botellas de vidrio", "Latas de refresco", "Cajas de cartón"]},
+    {"pregunta": "¿Qué hace el corazón?", "emoji": "❤️", "opciones": ["Mueve la sangre", "Digiere la comida", "Nos ayuda a pensar"]},
+    {"pregunta": "¿Para qué sirven los pulmones?", "emoji": "🫁", "opciones": ["Para respirar", "Para masticar", "Para andar"]},
+    {"pregunta": "¿Qué protege nuestro cerebro?", "emoji": "🧠", "opciones": ["El cráneo", "Las costillas", "La rodilla"]},
+    {"pregunta": "¿Qué gira alrededor de la Tierra?", "opciones": ["La Luna", "El Sol", "Marte"]},
+    {"pregunta": "¿Cuántos meses tiene un año?", "opciones": ["12", "10", "7"]},
+    {"pregunta": "¿En qué planeta vivimos?", "opciones": ["En la Tierra", "En Marte", "En Saturno"]},
+    {"pregunta": "¿Qué ave no puede volar?", "opciones": ["El pingüino", "El águila", "El gorrión"]},
+    {"pregunta": "¿Qué atrae un imán?", "emoji": "🧲", "opciones": ["Un clavo de hierro", "Un lápiz de madera", "Un vaso de plástico"]},
+    {"pregunta": "Ordena la vida de la mariposa", "emoji": "🦋", "ordenar": ["huevo", "oruga", "crisálida", "mariposa"]},
+    {"pregunta": "Ordena la vida de la rana", "emoji": "🐸", "ordenar": ["huevo", "renacuajo", "rana"]},
+    {"pregunta": "Ordena cómo crece una tomatera", "emoji": "🍅", "ordenar": ["semilla", "brote", "flor", "fruto"]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 1,
+  "nombre": "Figuras básicas",
+  "preguntas": [
+    {"pregunta": "¿Cuál es el círculo?", "opciones": [{"figura": "circulo"}, {"figura": "cuadrado"}, {"figura": "triangulo"}]},
+    {"pregunta": "¿Cuál es el triángulo?", "opciones": [{"figura": "triangulo"}, {"figura": "cuadrado"}, {"figura": "circulo"}]},
+    {"pregunta": "¿Cuál es el cuadrado?", "opciones": [{"figura": "cuadrado"}, {"figura": "circulo"}, {"figura": "triangulo"}]},
+    {"pregunta": "¿Cuál es el rectángulo?", "opciones": [{"figura": "rectangulo"}, {"figura": "triangulo"}, {"figura": "circulo"}]},
+    {"pregunta": "¿Qué figura es?", "figura": "circulo", "opciones": ["Un círculo", "Un cuadrado", "Un triángulo"]},
+    {"pregunta": "¿Qué figura es?", "figura": "triangulo", "opciones": ["Un triángulo", "Un círculo", "Un rectángulo"]},
+    {"pregunta": "¿Qué figura es?", "figura": "cuadrado", "opciones": ["Un cuadrado", "Un triángulo", "Un círculo"]},
+    {"pregunta": "¿Qué figura es?", "figura": "rectangulo", "opciones": ["Un rectángulo", "Un círculo", "Un triángulo"]},
+    {"pregunta": "¿Cuántos lados tiene?", "figura": "triangulo", "opciones": ["3", "4", "5"], "explica": "Cuenta los lados: 1, 2 y 3."},
+    {"pregunta": "¿Cuántos lados tiene?", "figura": "cuadrado", "opciones": ["4", "3", "5"], "explica": "Cuenta los lados: 1, 2, 3 y 4."},
+    {"pregunta": "¿Cuántas puntas tiene?", "figura": "rectangulo", "opciones": ["4", "2", "3"], "explica": "Tiene una punta en cada esquina: 4."},
+    {"pregunta": "¿Qué figura NO tiene puntas?", "opciones": [{"figura": "circulo"}, {"figura": "cuadrado"}, {"figura": "rectangulo"}]},
+    {"pregunta": "¿Qué línea es curva?", "opciones": [{"figura": "curva"}, {"figura": "recta"}, {"figura": "quebrada"}]},
+    {"pregunta": "¿Qué línea es recta?", "opciones": [{"figura": "recta"}, {"figura": "curva"}, {"figura": "quebrada"}]},
+    {"pregunta": "¿Qué forma tiene una rueda?", "emoji": "🚲", "opciones": [{"figura": "circulo"}, {"figura": "triangulo"}, {"figura": "cuadrado"}]},
+    {"pregunta": "¿Qué forma tiene una puerta?", "emoji": "🚪", "opciones": [{"figura": "rectangulo"}, {"figura": "circulo"}, {"figura": "triangulo"}]},
+    {"pregunta": "¿Qué forma tiene una pelota?", "emoji": "⚽", "opciones": [{"figura": "esfera"}, {"figura": "cubo"}, {"figura": "cono"}]},
+    {"pregunta": "¿Qué forma tiene un dado?", "emoji": "🎲", "opciones": [{"figura": "cubo"}, {"figura": "esfera"}, {"figura": "cono"}]},
+    {"pregunta": "¿Cuál puede rodar hacia cualquier lado?", "opciones": [{"figura": "esfera"}, {"figura": "cubo"}, {"figura": "piramide"}]},
+    {"pregunta": "Ordena de menos lados a más lados", "explica": "3, 4 y 5 lados.", "ordenar": ["triángulo", "cuadrado", "pentágono"]}
+  ]
+}

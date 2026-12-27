@@ -1,0 +1,31 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 6,
+  "nombre": "Sintaxis, ortografía y literatura",
+  "preguntas": [
+    {"pregunta": "«Luis compró un libro». ¿Cuál es el complemento directo?", "opciones": ["un libro", "Luis", "compró"], "explica": "Luis lo compró: «lo» sustituye a un libro."},
+    {"pregunta": "«Di un regalo a mi madre». ¿Cuál es el complemento indirecto?", "opciones": ["a mi madre", "un regalo", "di"], "explica": "Le di un regalo: «le» sustituye a mi madre."},
+    {"pregunta": "«La sopa está caliente». ¿Cuál es el atributo?", "opciones": ["caliente", "la sopa", "está"]},
+    {"pregunta": "¿Qué verbo es copulativo?", "opciones": ["parecer", "correr", "comer"], "explica": "Los copulativos son ser, estar y parecer."},
+    {"pregunta": "«El gol fue marcado por Ana». ¿En qué voz está?", "opciones": ["Pasiva", "Activa", "Imperativa"], "explica": "El sujeto, el gol, recibe la acción."},
+    {"pregunta": "Completa: «Ojalá ___ mañana».", "opciones": ["llueva", "llueve", "llovió"], "explica": "Los deseos llevan subjuntivo."},
+    {"pregunta": "Completa: «Chicos, ___ un momento, por favor».", "opciones": ["callad", "callar", "callado"], "explica": "El imperativo de vosotros acaba en -d."},
+    {"pregunta": "¿Qué verbo está bien escrito?", "opciones": ["prever", "preveer", "prevér"], "explica": "Es pre + ver."},
+    {"pregunta": "Completa: «No sé ___ se fue».", "opciones": ["por qué", "porque", "porqué"], "explica": "Es una pregunta indirecta: por qué."},
+    {"pregunta": "Completa: «Nadie sabe el ___ de su enfado».", "opciones": ["porqué", "por qué", "porque"], "explica": "Con «el» delante es un nombre: el porqué."},
+    {"pregunta": "«Tengo un hambre que me comería un elefante». ¿Qué recurso es?", "opciones": ["Hipérbole", "Onomatopeya", "Aliteración"], "explica": "Es una exageración."},
+    {"pregunta": "«Tres tristes tigres tragaban trigo». ¿Qué recurso es?", "opciones": ["Aliteración", "Metáfora", "Comparación"], "explica": "Repite los mismos sonidos."},
+    {"pregunta": "¿En qué tipo de texto hay acotaciones?", "emoji": "🎭", "opciones": ["En el teatro", "En la noticia", "En la receta"], "explica": "Las acotaciones indican cómo actuar."},
+    {"pregunta": "¿Cuántos versos tiene un soneto?", "opciones": ["14", "10", "8"]},
+    {"pregunta": "¿Quién escribió «Don Quijote de la Mancha»?", "opciones": ["Miguel de Cervantes", "Lope de Vega", "Federico García Lorca"]},
+    {"pregunta": "¿Qué lengua es oficial en Galicia, además del castellano?", "opciones": ["El gallego", "El euskera", "El catalán"]},
+    {"pregunta": "¿Qué lengua es oficial en el País Vasco, además del castellano?", "opciones": ["El euskera", "El gallego", "El catalán"]},
+    {"pregunta": "Completa: «Ayer ___ diez kilómetros».", "opciones": ["anduve", "andé", "andube"]},
+    {"pregunta": "Completa: «El año pasado yo ___ hasta Asturias».", "opciones": ["conduje", "conducí", "condují"]},
+    {"pregunta": "En «El gato está bajo la mesa», ¿qué es «bajo»?", "opciones": ["Preposición", "Adjetivo", "Verbo"]},
+    {"pregunta": "¿Qué palabra es una conjunción?", "opciones": ["pero", "con", "muy"], "explica": "Las conjunciones unen palabras u oraciones."},
+    {"pregunta": "¿Qué significa «bio» en «biología»?", "opciones": ["Vida", "Agua", "Tierra"]},
+    {"pregunta": "¿Qué palabra es sinónimo de «efímero»?", "opciones": ["breve", "eterno", "enorme"]},
+    {"pregunta": "Ordena como en el diccionario", "explica": "Mira la tercera letra y, si coincide, la cuarta.", "ordenar": ["honor", "hora", "horizonte", "hormiga"]}
+  ]
+}

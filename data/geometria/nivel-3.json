@@ -1,0 +1,24 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 3,
+  "nombre": "Ángulos, rectas y perímetros",
+  "preguntas": [
+    {"pregunta": "¿Qué ángulo es?", "figura": {"tipo": "angulo", "grados": 90}, "opciones": ["Recto", "Agudo", "Obtuso"], "explica": "Es como la esquina de un folio: recto."},
+    {"pregunta": "¿Qué ángulo es?", "figura": {"tipo": "angulo", "grados": 40}, "opciones": ["Agudo", "Recto", "Obtuso"], "explica": "Es más cerrado que uno recto: agudo."},
+    {"pregunta": "¿Qué ángulo es?", "figura": {"tipo": "angulo", "grados": 135}, "opciones": ["Obtuso", "Agudo", "Recto"], "explica": "Es más abierto que uno recto: obtuso."},
+    {"pregunta": "¿Cómo son estas rectas?", "figura": "paralelas", "opciones": ["Paralelas", "Secantes", "Perpendiculares"], "explica": "Nunca se cortan: son paralelas."},
+    {"pregunta": "¿Cómo son estas rectas?", "figura": "perpendiculares", "opciones": ["Perpendiculares", "Paralelas", "Curvas"], "explica": "Se cortan formando ángulos rectos."},
+    {"pregunta": "¿Qué rectas se cortan?", "opciones": [{"figura": "secantes"}, {"figura": "paralelas"}]},
+    {"pregunta": "¿Qué triángulo tiene los tres lados iguales?", "figura": "equilatero", "opciones": ["Equilátero", "Isósceles", "Escaleno"]},
+    {"pregunta": "¿Qué triángulo tiene los tres lados distintos?", "figura": "escaleno", "opciones": ["Escaleno", "Equilátero", "Isósceles"]},
+    {"pregunta": "¿Qué triángulo tiene solo dos lados iguales?", "figura": "isosceles", "opciones": ["Isósceles", "Equilátero", "Escaleno"]},
+    {"pregunta": "¿Cuántos lados tiene un octógono?", "figura": "octogono", "opciones": ["8", "6", "10"]},
+    {"pregunta": "¿Cómo se llama la línea naranja?", "figura": "radio", "opciones": ["Radio", "Diámetro", "Perímetro"], "explica": "El radio va del centro al borde."},
+    {"pregunta": "¿Cómo se llama la línea naranja?", "figura": "diametro", "opciones": ["Diámetro", "Radio", "Lado"], "explica": "El diámetro cruza el círculo pasando por el centro."},
+    {"pregunta": "¿Qué es el perímetro de una figura?", "opciones": ["La suma de sus lados", "El número de lados", "Su centro"]},
+    {"pregunta": "¿Cuál es el rombo?", "opciones": [{"figura": "rombo"}, {"figura": "trapecio"}, {"figura": "rectangulo"}]},
+    {"generar": "perimetro", "forma": "cuadrado"},
+    {"generar": "perimetro", "forma": "rectangulo"},
+    {"generar": "perimetro", "forma": "triangulo"}
+  ]
+}

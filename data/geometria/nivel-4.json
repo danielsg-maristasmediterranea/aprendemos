@@ -1,0 +1,26 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 4,
+  "nombre": "Cuadriláteros, grados y áreas",
+  "preguntas": [
+    {"pregunta": "¿Cuántos grados mide un ángulo recto?", "figura": {"tipo": "angulo", "grados": 90}, "opciones": ["90°", "180°", "45°"]},
+    {"pregunta": "¿Cuántos grados mide un ángulo llano?", "figura": {"tipo": "angulo", "grados": 180}, "opciones": ["180°", "90°", "360°"], "explica": "Son dos ángulos rectos juntos: 90 + 90."},
+    {"pregunta": "¿Cuánto mide, más o menos, este ángulo?", "figura": {"tipo": "angulo", "grados": 45}, "opciones": ["45°", "90°", "120°"], "explica": "Es la mitad de un ángulo recto."},
+    {"pregunta": "¿Cuánto mide, más o menos, este ángulo?", "figura": {"tipo": "angulo", "grados": 120}, "opciones": ["120°", "60°", "90°"], "explica": "Es más abierto que uno recto."},
+    {"pregunta": "¿Qué figura es?", "figura": "rombo", "opciones": ["Un rombo", "Un trapecio", "Un rectángulo"]},
+    {"pregunta": "¿Qué figura es?", "figura": "trapecio", "opciones": ["Un trapecio", "Un rombo", "Un cuadrado"], "explica": "Solo tiene dos lados paralelos."},
+    {"pregunta": "¿Qué figura es?", "figura": "romboide", "opciones": ["Un romboide", "Un trapecio", "Un cuadrado"]},
+    {"pregunta": "¿Cómo se llaman los polígonos de 4 lados?", "figura": "trapecio", "opciones": ["Cuadriláteros", "Triángulos", "Pentágonos"]},
+    {"pregunta": "¿Cómo se llama un triángulo con un ángulo recto?", "figura": "triangulo-rectangulo", "opciones": ["Rectángulo", "Acutángulo", "Obtusángulo"]},
+    {"pregunta": "¿Cuántos ejes de simetría tiene un cuadrado?", "figura": "cuadrado", "opciones": ["4", "2", "1"], "explica": "Vertical, horizontal y las dos diagonales."},
+    {"pregunta": "¿Cuántas diagonales tiene un cuadrado?", "figura": "cuadrado", "opciones": ["2", "4", "1"]},
+    {"pregunta": "¿Cuántas aristas tiene un cubo?", "figura": "cubo", "opciones": ["12", "8", "6"], "explica": "4 arriba, 4 abajo y 4 verticales."},
+    {"pregunta": "¿Cuántos vértices tiene un cubo?", "figura": "cubo", "opciones": ["8", "6", "12"], "explica": "4 arriba y 4 abajo."},
+    {"pregunta": "Ordena de más cerrado a más abierto", "ordenar": ["agudo", "recto", "obtuso", "llano"]},
+    {"generar": "area", "forma": "rectangulo"},
+    {"generar": "area", "forma": "cuadrado"},
+    {"generar": "perimetro", "forma": "rectangulo", "min": 4, "max": 15},
+    {"generar": "perimetro", "forma": "regular", "lados": 6},
+    {"generar": "radio", "min": 2, "max": 10}
+  ]
+}

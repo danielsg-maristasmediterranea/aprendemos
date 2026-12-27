@@ -12,6 +12,7 @@ import { pantallaIngles } from './ingles.js';
 import { pantallaJuegos } from './juegos.js';
 import { pantallaAventura } from './aventura.js';
 import { pantallaColeccion } from './coleccion.js';
+import { pantallaPreguntas } from './preguntas.js';
 import { pantallaPadres } from './padres.js';
 
 // Pantallas donde es seguro recargar para aplicar una versión nueva.
@@ -21,7 +22,7 @@ function pantallaInicio(cont) {
   cont.innerHTML = `
     <img class="logo" src="iconos/icono-512.png" alt="">
     <h1>Aprendemos</h1>
-    <p class="subtitulo">Matemáticas, lectura, inglés y juegos</p>
+    <p class="subtitulo">Aprende jugando</p>
     <button class="btn btn-grande" data-accion="empezar">▶ Empezar</button>`;
   cont.onclick = (e) => {
     if (!e.target.closest('[data-accion="empezar"]')) return;
@@ -40,6 +41,9 @@ registrarPantallas(
     mates: pantallaMates,
     lectura: pantallaLectura,
     ingles: pantallaIngles,
+    geometria: pantallaPreguntas('geometria'),
+    lengua: pantallaPreguntas('lengua'),
+    ciencias: pantallaPreguntas('ciencias'),
     juegos: pantallaJuegos,
     aventura: pantallaAventura,
     coleccion: pantallaColeccion,

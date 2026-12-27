@@ -1,0 +1,29 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 4,
+  "nombre": "Ecosistemas, cuerpo, materia y fuerzas",
+  "preguntas": [
+    {"pregunta": "¿Qué ser vivo es un productor en una cadena alimentaria?", "opciones": ["La hierba", "El lobo", "El conejo"], "explica": "Los productores fabrican su propio alimento."},
+    {"pregunta": "¿Quiénes descomponen los restos de los seres vivos?", "emoji": "🍄", "opciones": ["Hongos y bacterias", "Águilas y buitres", "Las flores"]},
+    {"pregunta": "¿Qué máquina simple es un balancín?", "opciones": ["Una palanca", "Una polea", "Una rueda"]},
+    {"pregunta": "¿Qué material es aislante de la electricidad?", "emoji": "🔌", "opciones": ["El plástico", "El cobre", "El hierro"]},
+    {"pregunta": "¿Qué material conduce bien la electricidad?", "emoji": "⚡", "opciones": ["El cobre", "La madera", "La goma"]},
+    {"pregunta": "¿Cuál es el planeta más grande del sistema solar?", "opciones": ["Júpiter", "Saturno", "La Tierra"]},
+    {"pregunta": "¿Cuántos planetas tiene el sistema solar?", "opciones": ["8", "9", "7"], "explica": "Plutón se considera un planeta enano desde 2006."},
+    {"pregunta": "¿Qué ocurre en un eclipse de Sol?", "opciones": ["La Luna tapa el Sol", "La Tierra tapa el Sol", "El Sol se apaga"], "explica": "La Luna se coloca entre el Sol y la Tierra."},
+    {"pregunta": "¿Qué órganos filtran la sangre?", "opciones": ["Los riñones", "Los pulmones", "Los intestinos"]},
+    {"pregunta": "¿A qué aparato pertenece el corazón?", "emoji": "❤️", "opciones": ["Al circulatorio", "Al digestivo", "Al respiratorio"]},
+    {"pregunta": "¿Qué gas del aire necesitamos al respirar?", "opciones": ["El oxígeno", "El helio", "El dióxido de carbono"]},
+    {"pregunta": "¿Qué mezcla es homogénea?", "opciones": ["Agua con sal disuelta", "Agua con arena y piedras", "Una ensalada de tomate"], "explica": "No se distinguen sus componentes."},
+    {"pregunta": "¿Cómo separarías la arena del agua?", "opciones": ["Con un filtro", "Con un imán", "Con una lupa"]},
+    {"pregunta": "¿Qué fuerza hace caer los objetos?", "emoji": "🍎", "opciones": ["La gravedad", "El magnetismo", "El rozamiento"]},
+    {"pregunta": "¿Qué roca es volcánica?", "emoji": "🌋", "opciones": ["El basalto", "El mármol", "La arenisca"]},
+    {"pregunta": "¿Qué hacen las abejas al polinizar?", "emoji": "🐝", "opciones": ["Llevan polen de flor en flor", "Riegan las flores con agua", "Plantan semillas en la tierra"]},
+    {"pregunta": "¿Qué animal es ovíparo?", "opciones": ["La gallina", "El perro", "La ballena"], "explica": "Los ovíparos nacen de huevos."},
+    {"pregunta": "¿Qué mamífero puede volar?", "opciones": ["El murciélago", "El avestruz", "El águila"], "explica": "El avestruz y el águila son aves."},
+    {"pregunta": "¿Con qué se mide la temperatura?", "opciones": ["Con el termómetro", "Con la báscula", "Con la regla"]},
+    {"pregunta": "Ordena el camino de la comida", "emoji": "🍽️", "ordenar": ["boca", "esófago", "estómago", "intestino"]},
+    {"pregunta": "Ordena de más pequeño a más grande", "ordenar": ["hormiga", "gato", "caballo", "ballena"]},
+    {"pregunta": "Ordena desde el más cercano al Sol", "emoji": "🪐", "ordenar": ["Júpiter", "Saturno", "Urano", "Neptuno"]}
+  ]
+}

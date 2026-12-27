@@ -1,0 +1,29 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 3,
+  "nombre": "Frases, verbos y familias de palabras",
+  "preguntas": [
+    {"pregunta": "«Mañana iremos al cine». ¿En qué tiempo está el verbo?", "opciones": ["Futuro", "Pasado", "Presente"], "explica": "Mañana todavía no ha llegado: es futuro."},
+    {"pregunta": "«Marta cantó una canción». ¿Cuál es el verbo?", "opciones": ["cantó", "canción", "Marta"], "explica": "El verbo dice lo que hizo Marta: cantó."},
+    {"pregunta": "«El perro ladra mucho». ¿Cuál es el sujeto?", "opciones": ["El perro", "ladra", "mucho"], "explica": "¿Quién ladra? El perro."},
+    {"pregunta": "«Mis primos viven en Granada». ¿Cuál es el predicado?", "opciones": ["viven en Granada", "Mis primos", "en Granada"], "explica": "El predicado es lo que se dice del sujeto, con su verbo."},
+    {"pregunta": "¿Qué palabra es un pronombre personal?", "opciones": ["nosotros", "mesa", "bonito"]},
+    {"pregunta": "¿Qué pronombre sustituye a «Ana y Luis»?", "opciones": ["ellos", "nosotros", "él"]},
+    {"pregunta": "¿Qué palabra es de la familia de «pan»?", "emoji": "🍞", "opciones": ["panadería", "pantalón", "pandereta"], "explica": "En la panadería se vende pan."},
+    {"pregunta": "¿Cuál es la sílaba tónica de «ventana»?", "opciones": ["ta", "ven", "na"], "explica": "Es la que suena más fuerte: ven-TA-na."},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🥚", "opciones": ["huevo", "uevo", "huebo"], "explica": "Las palabras que empiezan por hue- llevan h."},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🌧️", "opciones": ["lluvia", "yuvia", "llubia"]},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🐜", "opciones": ["hormiga", "ormiga", "hormija"]},
+    {"pregunta": "¿Cómo se llama un grupo de abejas?", "emoji": "🐝", "opciones": ["enjambre", "rebaño", "bandada"]},
+    {"pregunta": "¿Cómo se llama un grupo de ovejas?", "emoji": "🐑", "opciones": ["rebaño", "enjambre", "jauría"]},
+    {"pregunta": "¿Qué palabra nombra un asiento del parque y también un lugar donde se guarda el dinero?", "opciones": ["banco", "silla", "caja"], "explica": "Banco tiene varios significados."},
+    {"pregunta": "¿Qué es lo contrario de «hacer»?", "opciones": ["deshacer", "rehacer", "hacía"], "explica": "El prefijo des- da el significado contrario."},
+    {"pregunta": "Completa: «Ayer mis amigos ___ a casa».", "opciones": ["vinieron", "vienen", "vendrán"]},
+    {"pregunta": "¿Cuál de estos nombres es femenino?", "opciones": ["mano", "mapa", "problema"], "explica": "Decimos la mano, pero el mapa y el problema."},
+    {"pregunta": "¿Qué texto explica los pasos para hacer una comida?", "emoji": "👩‍🍳", "opciones": ["Una receta", "Un poema", "Una noticia"]},
+    {"pregunta": "¿Qué signo separa las palabras de una lista?", "opciones": ["La coma", "El punto final", "La interrogación"], "explica": "Compré pan, leche, huevos y fruta."},
+    {"pregunta": "¿Qué palabra es sinónimo de «empezar»?", "opciones": ["comenzar", "terminar", "descansar"]},
+    {"pregunta": "Ordena como en el diccionario", "explica": "Todas empiezan por c: mira la segunda letra.", "ordenar": ["casa", "cena", "cine", "cometa"]},
+    {"pregunta": "Ordena la frase", "emoji": "✉️", "ordenar": ["El", "cartero", "trajo", "una", "carta"]}
+  ]
+}

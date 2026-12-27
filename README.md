@@ -1,6 +1,6 @@
 # Aprendemos ⭐
 
-App educativa para practicar en casa con el iPad: matemáticas, comprensión lectora, inglés, minijuegos y un modo Aventura.
+App educativa para practicar en casa con el iPad: matemáticas, geometría, lengua, comprensión lectora, inglés, ciencias, minijuegos y un modo Aventura.
 
 - HTML, CSS y JavaScript sin frameworks ni compilación.
 - Funciona sin conexión una vez instalada (PWA).
@@ -18,6 +18,7 @@ App educativa para practicar en casa con el iPad: matemáticas, comprensión lec
 | PWA sin conexión y actualizaciones automáticas | ✅ |
 | Comprensión lectora (6 niveles, 16 textos por nivel) | ✅ |
 | Inglés (6 niveles, 24 palabras por nivel, micrófono) | ✅ |
+| Geometría, Lengua y Ciencias (6 niveles, 17–24 ejercicios por nivel) | ✅ |
 | Juegos (contrarreloj y jefe final) | ✅ |
 | Modo Aventura (2 mundos: el castillo dormido y la selva silenciosa) y mochila | ✅ |
 
@@ -184,7 +185,7 @@ Cada mundo es un archivo con su historia y un camino de **paradas** que se abren
 - `tipo`: puede ser
   - `racha`: mejor racha.
   - `estrellas`: estrellas totales.
-  - `aciertos`: aciertos totales; con `"materia": "mates"` (o `lectura`, `ingles`, `juegos`), solo los de esa materia.
+  - `aciertos`: aciertos totales; con `"materia": "mates"` (o `geometria`, `lengua`, `lectura`, `ingles`, `ciencias`, `juegos`), solo los de esa materia.
   - `nivel`: nivel alcanzado; también admite `materia`.
   - `dias`: días distintos jugados.
   - `rondasPerfectas`: rondas sin fallos.
@@ -228,6 +229,48 @@ Hay un archivo por nivel (`nivel-1.json` … `nivel-6.json`):
 **Cómo funciona:** la app elige primero los textos que el niño no ha leído. Cuando los ha leído todos, repite el que leyó hace más tiempo. Puede releer el texto mientras contesta y escucharlo con 🔊. Si acierta todas las preguntas a la primera en 4 textos seguidos, sube de nivel de lectura.
 
 **Para añadir un nivel nuevo** (por ejemplo, un `nivel-7.json`): añádelo en `data/indice.json` y en la lista `ARCHIVOS` de `sw.js`, y sube la `VERSION`.
+
+### Geometría, Lengua y Ciencias — `data/<materia>/nivel-N.json`
+
+Las tres usan el mismo formato (`data/geometria/`, `data/lengua/` y `data/ciencias/`), con una pregunta por línea:
+
+```json
+{
+  "nivel": 2,
+  "nombre": "Palabras y ortografía",
+  "preguntas": [
+    { "pregunta": "¿Qué palabra está bien escrita?", "opciones": ["campo", "canpo", "camppo"], "explica": "Antes de p y b se escribe m." },
+    { "pregunta": "¿Qué fabrican las abejas?", "emoji": "🐝", "opciones": ["Miel", "Leche", "Lana"] },
+    { "pregunta": "Ordena la frase", "ordenar": ["Mi", "hermana", "tiene", "una", "bicicleta"] }
+  ]
+}
+```
+
+- `opciones`: **la primera es siempre la correcta**; la app las baraja. Lo mejor es poner 3.
+- `ordenar`: en lugar de `opciones`, la lista ya en el orden correcto. La app la desordena.
+- `emoji`, `figura` y `explica` son opcionales. `explica` se muestra cuando el niño falla dos veces.
+- `figura`: un dibujo. También puede ser una opción: `"opciones": [{ "figura": "cubo" }, { "figura": "cono" }]`.
+  - Figuras planas: `circulo`, `ovalo`, `cuadrado`, `rectangulo`, `triangulo`, `equilatero`, `isosceles`, `escaleno`, `triangulo-rectangulo`, `pentagono`, `hexagono`, `heptagono`, `octogono`, `rombo`, `romboide`, `trapecio`.
+  - Líneas y círculo: `recta`, `curva`, `quebrada`, `paralelas`, `secantes`, `perpendiculares`, `radio`, `diametro`.
+  - Cuerpos: `cubo`, `prisma`, `esfera`, `cilindro`, `cono`, `piramide`.
+  - Con datos: `{ "tipo": "angulo", "grados": 60 }` y `{ "tipo": "plano", "x": 2, "y": 5 }`.
+
+**Ejercicios con números al azar (geometría).** Una línea con `generar` crea números distintos cada vez:
+
+```json
+{ "generar": "perimetro", "forma": "rectangulo", "min": 2, "max": 9 }
+```
+
+| `generar` | Opciones |
+|---|---|
+| `perimetro` | `forma`: `cuadrado`, `rectangulo`, `triangulo` o `regular` (con `lados`: 5, 6 u 8); `min`, `max` |
+| `area` | `forma`: `cuadrado`, `rectangulo` o `triangulo`; `min`, `max` |
+| `volumen` | `forma`: `cubo` o `prisma`; `min`, `max` |
+| `radio`, `circunferencia`, `area-circulo` | `min`, `max` |
+| `angulo-suma` | `total`: 90 o 180 |
+| `angulo-triangulo`, `coordenadas` | ninguna |
+
+**Cómo funciona:** cada ronda tiene 10 preguntas y salen más a menudo las nuevas y las que ha fallado. Con 2 rondas perfectas seguidas sube de nivel.
 
 ### Inglés — `data/ingles/nivel-N.json`
 
@@ -300,6 +343,8 @@ js/matematicas.js     Sección de matemáticas
 js/lectura.js         Sección de comprensión lectora
 js/ingles.js          Sección de inglés
 js/microfono.js       Grabación y reconocimiento de voz
+js/preguntas.js       Secciones de geometría, lengua y ciencias
+js/figuras.js         Dibujos de geometría y ejercicios con números al azar
 js/juegos.js          Contrarreloj y jefe final
 js/aventura.js        Mapa, retos y premios del modo Aventura
 js/coleccion.js       Mochila: objetos y accesorios del avatar

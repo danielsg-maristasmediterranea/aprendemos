@@ -1,0 +1,29 @@
+{
+  "_ayuda": ["La primera opción es la correcta; la app las baraja.", "Campos de cada pregunta: pregunta, opciones, y si quieres emoji, figura y explica (se ve al fallar).", "En lugar de opciones puedes poner ordenar: la lista en el orden correcto."],
+  "nivel": 1,
+  "nombre": "Letras, sílabas y primeras palabras",
+  "preguntas": [
+    {"pregunta": "¿Con qué letra empieza este animal?", "emoji": "🐘", "opciones": ["E", "A", "O"], "explica": "Es un elefante: empieza por E."},
+    {"pregunta": "¿Con qué letra empieza este dibujo?", "emoji": "🌙", "opciones": ["L", "N", "M"], "explica": "Es la luna: empieza por L."},
+    {"pregunta": "¿Cuál de estas letras es una vocal?", "opciones": ["a", "m", "s"], "explica": "Las vocales son a, e, i, o, u."},
+    {"pregunta": "¿Cuántas sílabas tiene «pelota»?", "opciones": ["3", "2", "4"], "explica": "pe-lo-ta: tres palmadas."},
+    {"pregunta": "¿Cuántas sílabas tiene «sol»?", "emoji": "☀️", "opciones": ["1", "2", "3"], "explica": "«Sol» se dice de un solo golpe de voz."},
+    {"pregunta": "Hay un gato. Vienen más. Ahora hay muchos…", "emoji": "🐱", "opciones": ["gatos", "gato", "gata"]},
+    {"pregunta": "Hay una flor. Salen más. Ahora hay muchas…", "emoji": "🌼", "opciones": ["flores", "flors", "flor"]},
+    {"pregunta": "¿Cómo se dice: un niño y una…?", "opciones": ["niña", "niños", "niñas"]},
+    {"pregunta": "¿Qué es lo contrario de «grande»?", "opciones": ["pequeño", "alto", "gordo"]},
+    {"pregunta": "¿Qué es lo contrario de «frío»?", "opciones": ["caliente", "helado", "mojado"]},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🏠", "opciones": ["casa", "kasa", "cassa"]},
+    {"pregunta": "¿Qué palabra está bien escrita?", "emoji": "🧀", "opciones": ["queso", "keso", "qeso"], "explica": "Se escribe con qu: queso."},
+    {"pregunta": "¿Cómo se escribe bien este nombre?", "opciones": ["Lucía", "lucía", "lucÍa"], "explica": "Los nombres de persona empiezan por mayúscula."},
+    {"pregunta": "¿Qué signo va al final de una pregunta?", "opciones": ["?", ".", "!"]},
+    {"pregunta": "¿Qué palabra rima con «gato»?", "opciones": ["pato", "perro", "mesa"], "explica": "Gato y pato acaban igual."},
+    {"pregunta": "Completa: «El perro ___ en el parque».", "opciones": ["corre", "corren", "correr"]},
+    {"pregunta": "Completa: «La ___ es roja».", "emoji": "🍎", "opciones": ["manzana", "plátano", "coches"]},
+    {"pregunta": "¿Qué palabra es un animal?", "opciones": ["caballo", "silla", "correr"]},
+    {"pregunta": "¿Qué palabra lleva la letra «ñ»?", "emoji": "🕷️", "opciones": ["araña", "rana", "arena"]},
+    {"pregunta": "Ordena las sílabas", "emoji": "🦋", "ordenar": ["ma", "ri", "po", "sa"]},
+    {"pregunta": "Ordena las sílabas", "emoji": "🍅", "ordenar": ["to", "ma", "te"]},
+    {"pregunta": "Ordena la frase", "ordenar": ["La", "niña", "come", "pan"]}
+  ]
+}
