@@ -1,6 +1,6 @@
 # Aprendemos ⭐
 
-App educativa para practicar en casa con el iPad: matemáticas, comprensión lectora, inglés y minijuegos.
+App educativa para practicar en casa con el iPad: matemáticas, comprensión lectora, inglés, minijuegos y un modo Aventura.
 
 - HTML, CSS y JavaScript sin frameworks ni compilación.
 - Funciona sin conexión una vez instalada (PWA).
@@ -19,6 +19,7 @@ App educativa para practicar en casa con el iPad: matemáticas, comprensión lec
 | Comprensión lectora (6 niveles, 16 textos por nivel) | ✅ |
 | Inglés (6 niveles, 24 palabras por nivel, micrófono) | ✅ |
 | Juegos (contrarreloj y jefe final) | ✅ |
+| Modo Aventura (1 mundo: el castillo dormido) y mochila | ✅ |
 
 ---
 
@@ -140,6 +141,36 @@ Los juegos no tienen archivo propio: mezclan preguntas de **matemáticas** (del 
 
 Para cambiar la duración, la vida del jefe, los corazones o los premios, edita las constantes del principio de `js/juegos.js` y sube la `VERSION` de `sw.js`.
 
+### Aventura — `data/aventura/castillo.json`
+
+Cada mundo es un archivo con su historia y un camino de **paradas** que se abren en orden. La historia es igual para todos, pero las preguntas de mates e inglés salen del nivel de cada niño, y las pistas de lectura, de su nivel de lectura.
+
+| `tipo` | Reto |
+|---|---|
+| `puerta` | Operaciones con teclado; cada acierto abre un candado |
+| `pergamino` | Leer una pista y deducir la respuesta |
+| `guardian` | Vocabulario en inglés, tocando la respuesta o diciéndola en voz alta |
+| `puente` | Mezcla de mates e inglés; cada acierto pone una tabla |
+| `cofre` | Un premio, sin preguntas |
+| `jefe` | Batalla con mates e inglés; `vida` son sus puntos de vida |
+
+```json
+{ "id": "puente", "tipo": "puente", "nombre": "El puente roto", "emoji": "🌉", "aciertos": 5,
+  "historia": "Al puente le faltan cinco tablas.", "exito": "¡Puente arreglado!",
+  "premio": { "objeto": "llave-plata" } }
+```
+
+- `aciertos`: preguntas que hay que superar.
+- `premio` (opcional): `{ "objeto": id }`, de la lista `objetos` del mismo archivo, o `{ "accesorio": id }`, de `data/aventura/accesorios.json`.
+- `pistas` (solo en `pergamino`): grupos según el nivel de lectura. El grupo `"1"` sirve para los niveles 1 y 2, el `"3"` para 3 y 4, y el `"5"` para 5 y 6. Cada pista tiene `texto`, `pregunta`, `opciones` (**la primera es la correcta**) y `pista`, la ayuda que sale al fallar. Pon al menos una más de las que pide `aciertos`.
+- No cambies los `id` después de publicarlos, porque con ellos se guarda el progreso.
+
+**Si el niño falla:** sale una pista y puede volver a intentarlo. Solo cuentan los aciertos a la primera, pero si sigue fallando las preguntas se hacen más fáciles y también cuenta el segundo intento. Con el jefe, cada derrota da un corazón más, hasta 6. Nunca se pierde lo avanzado, y las paradas superadas se pueden repetir. La aventura no cambia el nivel de las materias.
+
+**Para añadir un mundo:** copia `castillo.json` con otro nombre, cambia su `id` y añádelo a la lista `aventura` de `data/indice.json` y a `ARCHIVOS` en `sw.js`. Sube la `VERSION`. Con más de un mundo aparece una pantalla para elegir, y cada mundo se abre al completar el anterior. El repositorio es público: no pongas nombres reales de los niños en las historias.
+
+**Accesorios del avatar** (`data/aventura/accesorios.json`): `lugar` es `cabeza` o `mano`. Los que tienen `estrellas` se consiguen al llegar a ese total, sin gastarlas; los demás son premios de la aventura.
+
 ### Logros — `data/logros.json`
 
 ```json
@@ -159,6 +190,8 @@ Para cambiar la duración, la vida del jefe, los corazones o los premios, edita 
   - `subidas`: veces que ha subido de nivel jugando.
   - `pronunciadas`: palabras de inglés reconocidas por voz.
   - `record`: mejor marca en la contrarreloj.
+  - `paradas`: paradas de la aventura superadas.
+  - `mundos`: mundos de la aventura completados.
 - `valor`: número que hay que alcanzar.
 
 ### Comprensión lectora — `data/lectura/nivel-N.json`
@@ -265,6 +298,8 @@ js/lectura.js         Sección de comprensión lectora
 js/ingles.js          Sección de inglés
 js/microfono.js       Grabación y reconocimiento de voz
 js/juegos.js          Contrarreloj y jefe final
+js/aventura.js        Mapa, retos y premios del modo Aventura
+js/coleccion.js       Mochila: objetos y accesorios del avatar
 js/padres.js          Zona de padres
 data/                 Contenido editable (JSON)
 iconos/               Iconos de la app

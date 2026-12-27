@@ -12,7 +12,7 @@
    Si añades un archivo nuevo, añádelo también a ARCHIVOS.
    ========================================================= */
 
-const VERSION = '1.3.0';
+const VERSION = '1.4.0';
 const PREFIJO = 'aprendemos-';
 const CACHE = PREFIJO + VERSION;
 
@@ -36,9 +36,13 @@ const ARCHIVOS = [
   'js/ingles.js',
   'js/microfono.js',
   'js/juegos.js',
+  'js/aventura.js',
+  'js/coleccion.js',
   'js/padres.js',
   'data/indice.json',
   'data/logros.json',
+  'data/aventura/castillo.json',
+  'data/aventura/accesorios.json',
   'data/matematicas/niveles.json',
   'data/lectura/nivel-1.json',
   'data/lectura/nivel-2.json',

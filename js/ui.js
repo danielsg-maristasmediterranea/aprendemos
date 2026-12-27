@@ -10,6 +10,14 @@ export function aplicarColor(color) {
   document.documentElement.style.setProperty('--acento', color || '#7c5cff');
 }
 
+// Avatar del perfil con los accesorios que lleva puestos.
+export function avatarPerfil(p, clase = '') {
+  const { cabeza, mano } = p.aventura?.puesto || {};
+  return `<span class="avatar ${clase}" style="--color:${esc(p.color)}">${esc(p.avatar)}${
+    cabeza ? `<span class="acc-cabeza">${esc(cabeza.emoji)}</span>` : ''}${
+    mano ? `<span class="acc-mano">${esc(mano.emoji)}</span>` : ''}</span>`;
+}
+
 // Cabecera con botón de volver y marcadores del perfil.
 export function cabecera({ titulo, volver = 'menu', volverParams = null, perfil }) {
   return `

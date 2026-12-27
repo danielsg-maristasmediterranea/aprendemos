@@ -56,6 +56,9 @@ export function valorLogro(perfil, def) {
     case 'jefe': return perfil.jefes;
     case 'subidas': return perfil.subidas;
     case 'record': return perfil.juegos?.record || 0;
+    case 'paradas':
+      return Object.values(perfil.aventura.mundos).reduce((s, m) => s + Object.keys(m.hechas || {}).length, 0);
+    case 'mundos': return Object.values(perfil.aventura.mundos).filter((m) => m.terminado).length;
     case 'pronunciadas': return perfil.ingles?.pronunciadas || 0;
     default:
       console.warn('Tipo de logro desconocido:', def.tipo);

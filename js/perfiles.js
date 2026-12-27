@@ -1,7 +1,7 @@
 // Pantalla para elegir quién va a jugar.
 import * as almacen from './almacen.js';
 import { ir } from './nav.js';
-import { esc } from './ui.js';
+import { esc, avatarPerfil } from './ui.js';
 import { hablar } from './audio.js';
 
 export const AVATARES = ['🦁', '🐯', '🐼', '🦊', '🐸', '🐵', '🦄', '🐙', '🐢', '🐬', '🦖', '🐱', '🐶', '🐰', '🐧', '🦉', '🚀', '⚽', '🎨', '🌈'];
@@ -16,7 +16,7 @@ export function pantallaPerfiles(cont) {
       <div class="rejilla-perfiles">
         ${lista.map((p) => `
           <button class="tarjeta-perfil" style="--color:${esc(p.color)}" data-perfil="${esc(p.id)}">
-            <span class="avatar" style="--color:${esc(p.color)}">${esc(p.avatar)}</span>
+            ${avatarPerfil(p)}
             <span class="nombre">${esc(p.nombre)}</span>
             <span class="estrellas">⭐ ${p.estrellas}</span>
           </button>`).join('')}

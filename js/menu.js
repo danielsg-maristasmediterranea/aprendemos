@@ -1,7 +1,8 @@
 // Menú de materias del perfil activo.
 import * as almacen from './almacen.js';
 import { ir } from './nav.js';
-import { esc } from './ui.js';
+import { esc, avatarPerfil } from './ui.js';
+import { resumenAventura } from './aventura.js';
 import { hablar } from './audio.js';
 
 const SECCIONES = [
@@ -17,13 +18,14 @@ export function pantallaMenu(cont) {
 
   cont.innerHTML = `
     <header class="saludo">
-      <span class="avatar medio" style="--color:${esc(p.color)}">${esc(p.avatar)}</span>
+      ${avatarPerfil(p, 'medio')}
       <h1>¡Hola, ${esc(p.nombre)}!</h1>
       <div class="marcadores">
         <span class="marcador">🔥 ${p.racha}</span>
         <span class="marcador">⭐ ${p.estrellas}</span>
       </div>
     </header>
+    <div id="aventura" class="sitio-aventura"></div>
     <nav class="rejilla-materias">
       ${SECCIONES.map((s) => `
         <button class="materia" style="--c:${s.color}" data-seccion="${s.id}">
@@ -35,8 +37,25 @@ export function pantallaMenu(cont) {
     </nav>
     <div class="barra-inferior">
       <button class="btn btn-secundario" data-accion="logros">🏆 Mis logros</button>
+      <button class="btn btn-secundario" data-accion="coleccion">🎒 Mi mochila</button>
       <button class="btn btn-secundario" data-accion="perfiles">👥 Cambiar de jugador</button>
     </div>`;
+
+  // El menú aparece al momento; el botón de la aventura, en cuanto se lee su contenido.
+  const sitio = cont.querySelector('#aventura');
+  resumenAventura(p).then((av) => {
+    if (!av) return sitio.remove();
+    sitio.innerHTML = `
+      <button class="banner-aventura" data-accion="aventura">
+        <span class="emoji">${esc(av.emoji)}</span>
+        <span class="banner-texto">
+          <strong>Aventura: ${esc(av.nombre)}</strong>
+          <span>${esc(av.texto)}</span>
+          <span class="banner-barra"><span style="width:${av.porcentaje}%"></span></span>
+        </span>
+        <span class="banner-ir">▶</span>
+      </button>`;
+  });
 
   cont.onclick = (e) => {
     const s = e.target.closest('[data-seccion]');
@@ -45,6 +64,8 @@ export function pantallaMenu(cont) {
       return sec.lista ? ir(sec.id) : ir('pronto', sec);
     }
     const a = e.target.closest('[data-accion]')?.dataset.accion;
+    if (a === 'aventura') ir('aventura');
+    if (a === 'coleccion') ir('coleccion');
     if (a === 'logros') ir('logros');
     if (a === 'perfiles') ir('perfiles');
   };

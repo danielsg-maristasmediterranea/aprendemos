@@ -10,6 +10,8 @@ import { pantallaMates } from './matematicas.js';
 import { pantallaLectura } from './lectura.js';
 import { pantallaIngles } from './ingles.js';
 import { pantallaJuegos } from './juegos.js';
+import { pantallaAventura } from './aventura.js';
+import { pantallaColeccion } from './coleccion.js';
 import { pantallaPadres } from './padres.js';
 
 // Pantallas donde es seguro recargar para aplicar una versión nueva.
@@ -39,6 +41,8 @@ registrarPantallas(
     lectura: pantallaLectura,
     ingles: pantallaIngles,
     juegos: pantallaJuegos,
+    aventura: pantallaAventura,
+    coleccion: pantallaColeccion,
     logros: pantallaLogros,
     padres: pantallaPadres,
     pronto: pantallaPronto
@@ -56,7 +60,7 @@ cuandoHayaVersionNueva(() => {
 
 // Pequeño clic al pulsar cualquier botón
 document.addEventListener('click', (e) => {
-  if (e.target.closest('.btn, .btn-redondo, .materia, .tarjeta-perfil, .selector button')) sonido('pulsar');
+  if (e.target.closest('.btn, .btn-redondo, .materia, .banner-aventura, .nodo, .mundo, .accesorio, .tarjeta-perfil, .selector button')) sonido('pulsar');
 });
 
 almacen.pedirPersistencia();

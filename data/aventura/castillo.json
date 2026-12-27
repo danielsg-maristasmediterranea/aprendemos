@@ -1,0 +1,426 @@
+{
+  "_ayuda": [
+    "Un mundo de la aventura. La historia es igual para todos; las preguntas de mates e inglés salen del nivel de cada niño.",
+    "tipo de parada: puerta (mates con teclado), guardian (inglés), puente (mates e inglés), pergamino (lectura), cofre (premio), jefe (batalla).",
+    "aciertos: cuántas preguntas hay que superar en esa parada.",
+    "premio (opcional): { \"objeto\": id } de la lista objetos, o { \"accesorio\": id } de data/aventura/accesorios.json.",
+    "pistas (solo pergamino): grupos por nivel de lectura. El grupo \"3\" vale desde el nivel 3 hasta el siguiente grupo. La primera opción es la correcta.",
+    "No cambies los id después de publicarlos: con ellos se guarda el progreso."
+  ],
+  "id": "castillo",
+  "nombre": "El castillo dormido",
+  "emoji": "🏰",
+  "intro": [
+    {
+      "emoji": "🏰",
+      "texto": "Había una vez un castillo lleno de luces de colores."
+    },
+    {
+      "emoji": "🐉",
+      "texto": "Una noche, el dragón Bostezos sopló y apagó todas las luces. ¡El rey y todo el castillo se quedaron dormidos!"
+    },
+    {
+      "emoji": "🗝️",
+      "texto": "Para despertarlos hacen falta tres llaves mágicas. Solo tú puedes encontrarlas. ¿Entras?"
+    }
+  ],
+  "final": [
+    {
+      "emoji": "✨",
+      "texto": "¡Las luces del castillo vuelven a brillar!"
+    },
+    {
+      "emoji": "🤴",
+      "texto": "El rey abre un ojo, luego el otro… ¡y se despierta! «¡Gracias por salvarnos!», dice."
+    },
+    {
+      "emoji": "🐉",
+      "texto": "¿Y Bostezos? Solo apagaba las luces porque no podía dormir. Ahora tiene su propia cama en la torre."
+    }
+  ],
+  "objetos": [
+    {
+      "id": "llave-bronce",
+      "nombre": "Llave de bronce",
+      "emoji": "🗝️"
+    },
+    {
+      "id": "llave-plata",
+      "nombre": "Llave de plata",
+      "emoji": "🔑"
+    },
+    {
+      "id": "llave-oro",
+      "nombre": "Llave de oro",
+      "emoji": "🔐"
+    },
+    {
+      "id": "libro-magico",
+      "nombre": "Libro mágico",
+      "emoji": "📗"
+    },
+    {
+      "id": "farol",
+      "nombre": "Farol del fantasma",
+      "emoji": "🏮"
+    }
+  ],
+  "paradas": [
+    {
+      "id": "puerta",
+      "tipo": "puerta",
+      "nombre": "La puerta del castillo",
+      "emoji": "🚪",
+      "aciertos": 3,
+      "historia": "La puerta tiene tres candados. Cada operación que resuelvas abre uno.",
+      "exito": "¡Clac, clac, clac! La puerta se abre muy despacio."
+    },
+    {
+      "id": "escaleras",
+      "tipo": "pergamino",
+      "nombre": "El pergamino perdido",
+      "emoji": "📜",
+      "aciertos": 2,
+      "historia": "En el suelo hay un pergamino con pistas. Léelas bien para encontrar la primera llave.",
+      "exito": "¡Has seguido bien las pistas!",
+      "premio": {
+        "objeto": "llave-bronce"
+      },
+      "pistas": {
+        "1": [
+          {
+            "texto": "La llave está detrás de una puerta roja.\n\nLa puerta no es grande. Es pequeña.",
+            "pregunta": "¿Qué puerta abres?",
+            "opciones": [
+              "La roja pequeña",
+              "La roja grande",
+              "La azul pequeña"
+            ],
+            "pista": "Fíjate en dos cosas: el color y el tamaño."
+          },
+          {
+            "texto": "El gato del rey duerme en la cocina.\n\nLa llave está donde duerme el gato.",
+            "pregunta": "¿Adónde vas?",
+            "opciones": [
+              "A la cocina",
+              "Al jardín",
+              "A la torre"
+            ],
+            "pista": "Busca dónde duerme el gato."
+          },
+          {
+            "texto": "Sube por la escalera que tiene flores.\n\nNo subas por la que tiene arañas.",
+            "pregunta": "¿Por dónde subes?",
+            "opciones": [
+              "Por la de las flores",
+              "Por la de las arañas",
+              "Por la del barro"
+            ],
+            "pista": "La primera frase te dice por dónde sí."
+          },
+          {
+            "texto": "Primero pasó el ratón. Después pasó el mago.\n\nEl último que pasó tiene la llave.",
+            "pregunta": "¿Quién tiene la llave?",
+            "opciones": [
+              "El mago",
+              "El ratón",
+              "La reina"
+            ],
+            "pista": "¿Quién pasó después?"
+          }
+        ],
+        "3": [
+          {
+            "texto": "Hay tres pasillos. En el de la izquierda se oyen ronquidos. El del centro está lleno de agua. En el de la derecha hay una vela encendida.\n\nEl mago escribió: «Sigue la luz y no te mojarás los pies».",
+            "pregunta": "¿Qué pasillo eliges?",
+            "opciones": [
+              "El de la derecha",
+              "El del centro",
+              "El de la izquierda"
+            ],
+            "pista": "¿En qué pasillo hay luz?"
+          },
+          {
+            "texto": "El cocinero, la jardinera y el caballero tienen una llave cada uno.\n\nEl cocinero no tiene la de bronce. La jardinera tiene una llave de madera.",
+            "pregunta": "¿Quién tiene la llave de bronce?",
+            "opciones": [
+              "El caballero",
+              "La jardinera",
+              "El cocinero"
+            ],
+            "pista": "Descarta a los que seguro que no la tienen."
+          },
+          {
+            "texto": "Cuando el reloj da las ocho, la reina cierra la puerta verde. A las nueve cierra la azul. La amarilla no se cierra nunca.\n\nAhora son las ocho y media.",
+            "pregunta": "¿Qué puerta está cerrada?",
+            "opciones": [
+              "La verde",
+              "La azul",
+              "La amarilla"
+            ],
+            "pista": "A las ocho y media todavía no son las nueve."
+          },
+          {
+            "texto": "El guardia escribió en su diario: «He dejado la llave donde guardamos lo que da calor en invierno. No es la chimenea, porque allí hay fuego».",
+            "pregunta": "¿Dónde buscas?",
+            "opciones": [
+              "En el armario de las mantas",
+              "En la chimenea",
+              "En la bodega del hielo"
+            ],
+            "pista": "¿Qué más da calor en invierno, además del fuego?"
+          }
+        ],
+        "5": [
+          {
+            "texto": "Hay tres puertas con tres carteles, pero solo un cartel dice la verdad.\n\nPuerta de hierro: «La llave está aquí».\nPuerta de madera: «La llave no está aquí».\nPuerta de cristal: «La llave no está en la puerta de hierro».",
+            "pregunta": "¿Detrás de qué puerta está la llave?",
+            "opciones": [
+              "De la de madera",
+              "De la de hierro",
+              "De la de cristal"
+            ],
+            "pista": "Prueba cada puerta y cuenta cuántos carteles dirían la verdad. Tiene que ser solo uno."
+          },
+          {
+            "texto": "El rey desconfiaba de los lugares evidentes. Nunca guardaba la llave bajo candado ni en su dormitorio.\n\nDecía que el mejor escondite es aquel por el que todos pasan y en el que nadie se fija.",
+            "pregunta": "¿Dónde es más probable que esté?",
+            "opciones": [
+              "Bajo la alfombra de la entrada",
+              "En la caja fuerte del tesoro",
+              "En su mesilla de noche"
+            ],
+            "pista": "Descarta los sitios evidentes: el candado y el dormitorio."
+          },
+          {
+            "texto": "La escalera norte tiene más peldaños que la sur, pero menos que la este. La oeste tiene menos que la sur.\n\nEl pergamino dice: «Sube por la segunda más larga».",
+            "pregunta": "¿Qué escalera eliges?",
+            "opciones": [
+              "La norte",
+              "La este",
+              "La sur"
+            ],
+            "pista": "Ordénalas de más larga a más corta."
+          },
+          {
+            "texto": "Cuando se apagaron las luces, la bibliotecaria estaba en la torre con el astrónomo. El jardinero regaba solo en el patio.\n\nLas huellas que llevan hasta la llave son de barro fresco.",
+            "pregunta": "¿De quién son, probablemente, las huellas?",
+            "opciones": [
+              "Del jardinero",
+              "De la bibliotecaria",
+              "Del astrónomo"
+            ],
+            "pista": "¿Quién estaba en un sitio donde hay barro?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "loro",
+      "tipo": "guardian",
+      "nombre": "El loro que habla inglés",
+      "emoji": "🦜",
+      "aciertos": 4,
+      "historia": "Este loro guarda la segunda llave, ¡pero solo entiende inglés!",
+      "exito": "«Very good!», dice el loro, y te da su llave.",
+      "premio": {
+        "objeto": "llave-plata"
+      }
+    },
+    {
+      "id": "cofre",
+      "tipo": "cofre",
+      "nombre": "El cofre del patio",
+      "emoji": "🎁",
+      "historia": "¡Un cofre! Parece que alguien lo ha dejado aquí para ti.",
+      "premio": {
+        "accesorio": "escudo"
+      }
+    },
+    {
+      "id": "puente",
+      "tipo": "puente",
+      "nombre": "El puente roto",
+      "emoji": "🌉",
+      "aciertos": 5,
+      "historia": "Al puente le faltan cinco tablas. Con cada acierto colocas una.",
+      "exito": "¡Puente arreglado! Ya puedes cruzar."
+    },
+    {
+      "id": "biblioteca",
+      "tipo": "pergamino",
+      "nombre": "La biblioteca encantada",
+      "emoji": "📚",
+      "aciertos": 2,
+      "historia": "Aquí se esconde un libro mágico. Lee las notas que ha dejado el bibliotecario.",
+      "exito": "El libro se abre solo y sus páginas brillan.",
+      "premio": {
+        "objeto": "libro-magico"
+      },
+      "pistas": {
+        "1": [
+          {
+            "texto": "El libro mágico es verde.\n\nTiene una estrella en la tapa.",
+            "pregunta": "¿Qué libro es?",
+            "opciones": [
+              "El verde con una estrella",
+              "El verde con una luna",
+              "El rojo con una estrella"
+            ],
+            "pista": "Tiene que cumplir las dos cosas: el color y el dibujo."
+          },
+          {
+            "texto": "El libro mágico no está arriba. Tampoco está abajo.\n\nEstá en el centro.",
+            "pregunta": "¿Dónde está el libro?",
+            "opciones": [
+              "En el centro",
+              "Arriba",
+              "Abajo"
+            ],
+            "pista": "Lee otra vez la última frase."
+          },
+          {
+            "texto": "Este libro habla de un animal.\n\nVive en el mar y tiene ocho patas.",
+            "pregunta": "¿Qué libro es?",
+            "opciones": [
+              "El del pulpo",
+              "El del caballo",
+              "El del pájaro"
+            ],
+            "pista": "¿Cuál de esos animales vive en el mar?"
+          },
+          {
+            "texto": "El búho lee de noche. El oso lee de día.\n\nEl libro mágico solo se lee de noche.",
+            "pregunta": "¿Quién lee el libro mágico?",
+            "opciones": [
+              "El búho",
+              "El oso",
+              "El pato"
+            ],
+            "pista": "¿Quién lee de noche?"
+          }
+        ],
+        "3": [
+          {
+            "texto": "En la mesa hay tres libros: uno de cocina, otro de dragones y otro de estrellas.\n\nEl que buscas es más gordo que el de cocina, pero más fino que el de dragones.",
+            "pregunta": "¿Qué libro buscas?",
+            "opciones": [
+              "El de estrellas",
+              "El de cocina",
+              "El de dragones"
+            ],
+            "pista": "No puede ser ninguno de los dos con los que se compara."
+          },
+          {
+            "texto": "El libro mágico está junto a la ventana. Anoche llovió mucho y alguien dejó la ventana abierta.\n\nHoy el libro tiene las páginas arrugadas.",
+            "pregunta": "¿Por qué tiene las páginas arrugadas?",
+            "opciones": [
+              "Porque se mojó",
+              "Porque lo pisó un caballo",
+              "Porque lo dobló el fantasma"
+            ],
+            "pista": "¿Qué pudo entrar por la ventana?"
+          },
+          {
+            "texto": "El fantasma lee poesía los lunes y cuentos los martes. Los demás días no lee nada.\n\nHoy está leyendo un libro de cuentos.",
+            "pregunta": "¿Qué día es hoy?",
+            "opciones": [
+              "Martes",
+              "Lunes",
+              "Domingo"
+            ],
+            "pista": "¿Qué día lee cuentos?"
+          },
+          {
+            "texto": "Para abrir el libro, di su palabra favorita.\n\nEs algo blanco y frío que cae del cielo en invierno. Con ella puedes hacer un muñeco.",
+            "pregunta": "¿Cuál es la palabra?",
+            "opciones": [
+              "Nieve",
+              "Lluvia",
+              "Arena"
+            ],
+            "pista": "¿De qué puedes hacer un muñeco en invierno?"
+          }
+        ],
+        "5": [
+          {
+            "texto": "Alba es mayor que Bruno, y Bruno es mayor que Carla.\n\nEl libro de hechizos no lo escribió ni la persona mayor ni la más joven de los tres.",
+            "pregunta": "¿Quién escribió el libro?",
+            "opciones": [
+              "Bruno",
+              "Alba",
+              "Carla"
+            ],
+            "pista": "Ordena a los tres por edad."
+          },
+          {
+            "texto": "El libro de los sueños no soporta el ruido ni la luz. Por eso lo guardaron lejos del patio, donde entrenan los caballeros, y lejos de los ventanales.",
+            "pregunta": "¿Dónde puede estar?",
+            "opciones": [
+              "En el sótano silencioso",
+              "En la sala de los ventanales",
+              "En el cuarto que da al patio"
+            ],
+            "pista": "Descarta los sitios con ruido y los sitios con luz."
+          },
+          {
+            "texto": "En la primera página hay una adivinanza:\n\n«Quien tiene prisa me pierde y quien espera me gana. No me puedes tocar, pero todos dicen que me gastan».",
+            "pregunta": "¿De qué habla?",
+            "opciones": [
+              "Del tiempo",
+              "Del dinero",
+              "Del silencio"
+            ],
+            "pista": "Se gasta y se pierde, pero no se puede tocar."
+          },
+          {
+            "texto": "El cronista escribió: «El rey no se durmió por cansancio, como contaban en la aldea. Se durmió porque alguien apagó las luces y, con ellas, la magia que lo mantenía despierto».",
+            "pregunta": "Según el cronista, ¿por qué se durmió el rey?",
+            "opciones": [
+              "Porque se apagó la magia",
+              "Porque estaba cansado",
+              "Porque se lo pidió la aldea"
+            ],
+            "pista": "Cuidado: una cosa es lo que contaban en la aldea y otra lo que dice el cronista."
+          }
+        ]
+      }
+    },
+    {
+      "id": "torre",
+      "tipo": "puerta",
+      "nombre": "La torre del reloj",
+      "emoji": "🕰️",
+      "aciertos": 4,
+      "historia": "La última llave está dentro del reloj. Resuelve cuatro operaciones para ponerlo en marcha.",
+      "exito": "¡Tic, tac! El reloj funciona y aparece la tercera llave.",
+      "premio": {
+        "objeto": "llave-oro"
+      }
+    },
+    {
+      "id": "fantasma",
+      "tipo": "guardian",
+      "nombre": "El fantasma viajero",
+      "emoji": "👻",
+      "aciertos": 4,
+      "historia": "No te asustes: este fantasma viene de Londres y solo quiere charlar en inglés.",
+      "exito": "El fantasma sonríe y te regala su farol para que veas en la oscuridad.",
+      "premio": {
+        "objeto": "farol"
+      }
+    },
+    {
+      "id": "dragon",
+      "tipo": "jefe",
+      "nombre": "El dragón Bostezos",
+      "emoji": "🐉",
+      "jefe": "el dragón Bostezos",
+      "vida": 8,
+      "historia": "¡Aquí está quien apagó las luces! Usa todo lo que has aprendido.",
+      "premio": {
+        "accesorio": "corona"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "_ayuda": [
+    "Accesorios para el avatar. lugar: cabeza o mano.",
+    "Con 'estrellas' se consiguen al llegar a ese total de estrellas (no se gastan). Sin 'estrellas', son premio de una parada de la aventura."
+  ],
+  "accesorios": [
+    {
+      "id": "gorra",
+      "nombre": "Gorra",
+      "emoji": "🧢",
+      "lugar": "cabeza",
+      "estrellas": 25
+    },
+    {
+      "id": "globo",
+      "nombre": "Globo",
+      "emoji": "🎈",
+      "lugar": "mano",
+      "estrellas": 50
+    },
+    {
+      "id": "lazo",
+      "nombre": "Lazo",
+      "emoji": "🎀",
+      "lugar": "cabeza",
+      "estrellas": 100
+    },
+    {
+      "id": "guitarra",
+      "nombre": "Guitarra",
+      "emoji": "🎸",
+      "lugar": "mano",
+      "estrellas": 200
+    },
+    {
+      "id": "chistera",
+      "nombre": "Chistera",
+      "emoji": "🎩",
+      "lugar": "cabeza",
+      "estrellas": 350
+    },
+    {
+      "id": "birrete",
+      "nombre": "Birrete",
+      "emoji": "🎓",
+      "lugar": "cabeza",
+      "estrellas": 600
+    },
+    {
+      "id": "escudo",
+      "nombre": "Escudo del castillo",
+      "emoji": "🛡️",
+      "lugar": "mano"
+    },
+    {
+      "id": "corona",
+      "nombre": "Corona real",
+      "emoji": "👑",
+      "lugar": "cabeza"
+    }
+  ]
+}

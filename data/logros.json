@@ -26,6 +26,9 @@
     { "id": "jefe-1",          "nombre": "Vencedor del jefe",  "emoji": "🐉", "tipo": "jefe",     "valor": 1,   "descripcion": "Derrota a un jefe final." },
     { "id": "jefe-5",          "nombre": "Cazador de jefes",   "emoji": "⚔️", "tipo": "jefe",     "valor": 5,   "descripcion": "Derrota a 5 jefes finales." },
     { "id": "record-15",       "nombre": "Rayo veloz",         "emoji": "⚡", "tipo": "record",   "valor": 15,  "descripcion": "Acierta 15 en la contrarreloj." },
-    { "id": "record-30",       "nombre": "Supersónico",        "emoji": "🌠", "tipo": "record",   "valor": 30,  "descripcion": "Acierta 30 en la contrarreloj." }
+    { "id": "record-30",       "nombre": "Supersónico",        "emoji": "🌠", "tipo": "record",   "valor": 30,  "descripcion": "Acierta 30 en la contrarreloj." },
+    { "id": "aventura-1",      "nombre": "Comienza la aventura", "emoji": "🗺️", "tipo": "paradas", "valor": 1,  "descripcion": "Supera tu primera parada de la aventura." },
+    { "id": "aventura-5",      "nombre": "Explorador valiente", "emoji": "🧭", "tipo": "paradas",  "valor": 5,   "descripcion": "Supera 5 paradas de la aventura." },
+    { "id": "mundo-1",         "nombre": "¡El rey despierta!", "emoji": "🏰", "tipo": "mundos",   "valor": 1,   "descripcion": "Completa un mundo de la aventura." }
   ]
 }

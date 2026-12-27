@@ -65,6 +65,8 @@ function progresoVacio(curso) {
     lectura: { leidos: {}, perfectosSeguidos: 0 },
     ingles: { palabras: {}, perfectasSeguidas: 0, pronunciadas: 0 },
     juegos: { record: 0, partidas: 0 },
+    // mundos: { [id]: { visto, hechas: { [parada]: fecha }, terminado, derrotas } }; puesto: { cabeza, mano }
+    aventura: { mundos: {}, objetos: {}, accesorios: {}, puesto: {} },
     estrellas: 0,
     racha: 0,
     rachaMax: 0,
@@ -87,6 +89,7 @@ function normalizarPerfil(p) {
     mates: { ...base.mates, ...(p.mates || {}) },
     lectura: { ...base.lectura, ...(p.lectura || {}), leidos: { ...(p.lectura?.leidos || {}) } },
     juegos: { ...base.juegos, ...(p.juegos || {}) },
+    aventura: { ...base.aventura, ...(p.aventura || {}) },
     ingles: { ...base.ingles, ...(p.ingles || {}), palabras: { ...(p.ingles?.palabras || {}) } },
     stats: { ...base.stats, ...(p.stats || {}) },
     logros: p.logros || {},

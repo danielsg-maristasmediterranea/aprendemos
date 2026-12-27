@@ -385,7 +385,7 @@ function tablaProgreso(p) {
                   <td>${porcentaje(s.aciertos, s.fallos)}</td><td>${porcentaje(w.a, w.f)}</td></tr>`;
         }).join('')}
       </table>
-      <p class="suave">⭐ ${p.estrellas} estrellas · 🔥 mejor racha ${p.rachaMax} · 💯 ${p.rondasPerfectas} rondas perfectas · 📖 ${Object.keys(p.lectura.leidos).length} textos leídos · ⏱️ récord ${p.juegos.record} · 🐉 ${p.jefes} jefes · 📅 ${p.diasJugados} días · 🏆 ${Object.keys(p.logros).length} logros</p>
+      <p class="suave">⭐ ${p.estrellas} estrellas · 🔥 mejor racha ${p.rachaMax} · 💯 ${p.rondasPerfectas} rondas perfectas · 📖 ${Object.keys(p.lectura.leidos).length} textos leídos · ⏱️ récord ${p.juegos.record} · 🐉 ${p.jefes} jefes · 🗺️ ${Object.values(p.aventura.mundos).reduce((s, m) => s + Object.keys(m.hechas || {}).length, 0)} paradas de aventura · 📅 ${p.diasJugados} días · 🏆 ${Object.keys(p.logros).length} logros</p>
       ${palabrasDificiles(p)}
       <h3>Últimos 7 días</h3>
       <div style="overflow-x:auto">

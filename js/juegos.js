@@ -55,8 +55,13 @@ export async function crearFuente(perfil, { dificil = false } = {}) {
     console.warn('Juegos sin inglés:', e.message);
   }
 
-  function preguntaMates() {
-    const paso = dificil ? nivelMates.pasos[pasoMax] : elegir(nivelMates.pasos.slice(0, pasoMax + 1));
+  // Pasos hasta el suyo, precedidos por los del nivel anterior: con «ayuda» se retrocede en esta lista.
+  const anteriores = cfg.niveles.filter((l) => l.nivel < nivelMates.nivel).at(-1)?.pasos || [];
+
+  function preguntaMates(ayuda = 0) {
+    const escalera = [...anteriores, ...nivelMates.pasos.slice(0, pasoMax + 1)];
+    const paso = ayuda ? escalera[Math.max(0, escalera.length - 1 - ayuda * 2)]
+      : dificil ? nivelMates.pasos[pasoMax] : elegir(nivelMates.pasos.slice(0, pasoMax + 1));
     const p = generar(paso);
     const r = p.respuesta;
     const cand = new Set();
@@ -68,21 +73,28 @@ export async function crearFuente(perfil, { dificil = false } = {}) {
     const parte = (k) => (k === p.oculto ? '<span class="hueco vacio-hueco">?</span>' : `<span>${formatoNumero(p[k])}</span>`);
     return {
       materia: 'mates',
-      html: `<div class="operacion pequena">${parte('a')}<span class="signo">${SIGNO[p.op]}</span>${parte('b')}<span class="signo">=</span>${parte('c')}</div>`,
+      operacion: p,
+      pista: pistaMates(p),
+      html: `<div class="operacion pequena" style="--letras:${[p.a, p.b, p.c].map((n) => formatoNumero(n).length).reduce((x, y) => x + y)}">${parte('a')}<span class="signo">${SIGNO[p.op]}</span>${parte('b')}<span class="signo">=</span>${parte('c')}</div>`,
       voz: () => hablar(textoVoz(p)),
       opciones: barajar([{ html: formatoNumero(r), correcta: true }, ...[...cand].map((v) => ({ html: formatoNumero(v), correcta: false }))]),
       solucion: formatoNumero(r)
     };
   }
 
-  function preguntaIngles() {
-    const objetivo = elegir(palabras);
-    const otras = barajar(palabras.filter((p) => p.en !== objetivo.en && p.emoji !== objetivo.emoji)).slice(0, 3);
+  let recientes = [];
+  function preguntaIngles(ayuda = 0) {
+    const objetivo = elegir(palabras.filter((p) => !recientes.includes(p.en)));
+    recientes = [...recientes, objetivo.en].slice(-Math.min(5, palabras.length - 1));
+    const otras = barajar(palabras.filter((p) => p.en !== objetivo.en && p.emoji !== objetivo.emoji)).slice(0, ayuda ? 2 : 3);
     const visual = (p) => (p.imagen ? `<img class="visual en-opcion" src="${esc(p.imagen)}" alt="">` : `<span class="visual en-opcion">${esc(p.emoji)}</span>`);
     const modo = elegir(['dibujo', 'significado']);
     if (modo === 'dibujo') {
       return {
         materia: 'ingles',
+        palabra: objetivo,
+        decible: true,
+        pista: `Empieza por «${objetivo.en[0]}»`,
         html: `<p class="enunciado">¿Cómo se dice en inglés?</p><span class="visual grande-juego">${objetivo.imagen ? `<img src="${esc(objetivo.imagen)}" alt="">` : esc(objetivo.emoji)}</span>`,
         voz: () => hablar('¿Cómo se dice en inglés?'),
         opciones: barajar([objetivo, ...otras]).map((p) => ({ html: esc(p.en), correcta: p === objetivo })),
@@ -92,6 +104,8 @@ export async function crearFuente(perfil, { dificil = false } = {}) {
     }
     return {
       materia: 'ingles',
+      palabra: objetivo,
+      pista: perfil.niveles.ingles <= 1 || !objetivo.emoji ? `Empieza por «${objetivo.es[0]}»` : `Es esto: ${objetivo.emoji}`,
       html: `<p class="enunciado">¿Qué significa?</p><span class="palabra-en">${esc(objetivo.en)}</span>`,
       voz: () => hablar(objetivo.en, 'en-GB'),
       opciones: barajar([objetivo, ...otras]).map((p) => ({ html: perfil.niveles.ingles <= 1 ? visual(p) : esc(p.es), correcta: p === objetivo })),
@@ -100,10 +114,28 @@ export async function crearFuente(perfil, { dificil = false } = {}) {
     };
   }
 
-  return () => (palabras.length >= 4 && Math.random() < 0.5 ? preguntaIngles() : preguntaMates());
+  // materia: 'mates', 'ingles' o nada (mezcla). ayuda: 0 = normal; cuanto mayor, más fácil.
+  return ({ materia, ayuda = 0 } = {}) => {
+    const ingles = palabras.length >= 4 && (materia ? materia === 'ingles' : Math.random() < 0.5);
+    return ingles ? preguntaIngles(ayuda) : preguntaMates(ayuda);
+  };
 }
 
-function htmlPregunta(q) {
+function pistaMates({ a, b, c, op, oculto }) {
+  const n = formatoNumero;
+  if (oculto === 'c') {
+    if (op === '+') return `Empieza en ${n(Math.max(a, b))} y suma ${n(Math.min(a, b))}`;
+    if (op === '-') return `¿Cuánto falta para ir de ${n(b)} a ${n(a)}?`;
+    if (op === '×') return `Son ${n(a)} grupos de ${n(b)}`;
+    return `¿Qué número por ${n(b)} da ${n(a)}?`;
+  }
+  if (op === '+') return `¿Cuánto falta para ir de ${n(oculto === 'a' ? b : a)} a ${n(c)}?`;
+  if (op === '-') return oculto === 'a' ? `Suma ${n(c)} y ${n(b)}` : `¿Cuánto falta para ir de ${n(c)} a ${n(a)}?`;
+  if (op === '×') return `¿Cuántas veces cabe ${n(oculto === 'a' ? b : a)} en ${n(c)}?`;
+  return oculto === 'a' ? `Multiplica ${n(c)} por ${n(b)}` : `¿Cuántas veces cabe ${n(c)} en ${n(a)}?`;
+}
+
+export function htmlPregunta(q) {
   return `
     <div class="tarjeta-juego">
       <button class="btn-redondo leer" data-accion="leer" aria-label="Leer en voz alta">🔊</button>
@@ -283,27 +315,38 @@ async function contrarreloj(cont, perfil) {
 
 // ---------- Jefe final ----------
 
-async function jefeFinal(cont, perfil) {
-  const siguientePregunta = await crearFuente(perfil, { dificil: true });
-  const jefe = JEFES[Math.min(perfil.niveles.mates, JEFES.length) - 1];
-  const estado = { vida: VIDA_JEFE, corazones: CORAZONES, combo: 0, estrellas: 0, q: null, bloqueado: false, fin: false, logros: [] };
+// La aventura lo reutiliza con su propio jefe: «volver» es la pantalla de salida, «alGanar» se llama
+// en lugar del resumen de victoria y «alPerder» se avisa antes de ofrecer la revancha.
+export async function jefeFinal(cont, perfil, {
+  titulo = 'Jefe final',
+  jefe = JEFES[Math.min(perfil.niveles.mates, JEFES.length) - 1],
+  vidaMax = VIDA_JEFE,
+  corazonesMax = CORAZONES,
+  dificil = true,
+  volver = { pantalla: 'juegos', params: {}, texto: '🎮 Juegos' },
+  repetir = { juego: 'jefe' },
+  alGanar = null,
+  alPerder = null
+} = {}) {
+  const siguientePregunta = await crearFuente(perfil, { dificil });
+  const estado = { vida: vidaMax, corazones: corazonesMax, combo: 0, estrellas: 0, q: null, bloqueado: false, fin: false, logros: [] };
 
   cont.innerHTML = `
-    ${cabecera({ titulo: 'Jefe final', volver: 'juegos', perfil })}
+    ${cabecera({ titulo, volver: volver.pantalla, volverParams: volver.params, perfil })}
     <section class="arena">
       <div class="jefe-caja">
         <div class="jefe" id="jefe">${jefe.emoji}</div>
         <div class="nombre-jefe">${esc(jefe.nombre)}</div>
         <div class="vida-jefe"><div id="vida" style="width:100%"></div></div>
-        <div class="corazones" id="corazones">${'❤️'.repeat(CORAZONES)}</div>
+        <div class="corazones" id="corazones">${'❤️'.repeat(corazonesMax)}</div>
       </div>
       <div class="juego-zona" id="zona"></div>
     </section>`;
   const $ = (s) => cont.querySelector(s);
 
   function pintarEstado() {
-    $('#vida').style.width = (estado.vida / VIDA_JEFE) * 100 + '%';
-    $('#corazones').textContent = '❤️'.repeat(estado.corazones) + '🤍'.repeat(CORAZONES - estado.corazones);
+    $('#vida').style.width = (estado.vida / vidaMax) * 100 + '%';
+    $('#corazones').textContent = '❤️'.repeat(estado.corazones) + '🤍'.repeat(corazonesMax - estado.corazones);
   }
 
   function nueva() {
@@ -375,6 +418,7 @@ async function jefeFinal(cont, perfil) {
     $('#jefe').classList.add('vencido');
     sonido('logro');
     hablar(`¡Has derrotado ${aJefe(jefe.nombre)}!`);
+    if (alGanar) return alGanar({ estrellas: estado.estrellas + PREMIO_JEFE, logros: estado.logros });
     $('#zona').innerHTML = `
       <div class="resumen">
         <div class="grande">🏆</div>
@@ -392,6 +436,7 @@ async function jefeFinal(cont, perfil) {
 
   async function derrota() {
     estado.fin = true;
+    alPerder?.();
     almacen.guardar();
     sonido('fallo');
     hablar('¡Casi lo consigues! Inténtalo otra vez');
@@ -400,9 +445,10 @@ async function jefeFinal(cont, perfil) {
         <div class="grande">💪</div>
         <h1>¡Casi!</h1>
         <p style="font-size:1.3rem">${esc(aJefe(jefe.nombre)).replace(/^a/, 'A')} le quedaban ${estado.vida} de vida</p>
+        ${alPerder ? '<p style="font-size:1.2rem">La próxima vez tendrás más ayuda.</p>' : ''}
         <p style="font-size:1.6rem;font-weight:800">+${estado.estrellas} ⭐</p>
         <div class="botones">
-          <button class="btn btn-secundario" data-fin="juegos">🎮 Juegos</button>
+          <button class="btn btn-secundario" data-fin="juegos">${esc(volver.texto)}</button>
           <button class="btn" data-fin="otra">⚔️ Revancha</button>
         </div>
       </div>`;
@@ -411,8 +457,8 @@ async function jefeFinal(cont, perfil) {
 
   const manejador = (e) => {
     const fin = e.target.closest('[data-fin]')?.dataset.fin;
-    if (fin === 'juegos') return ir('juegos');
-    if (fin === 'otra') return ir('juegos', { juego: 'jefe' });
+    if (fin === 'juegos') return ir(volver.pantalla, volver.params);
+    if (fin === 'otra') return ir(volver.pantalla, { ...volver.params, ...repetir });
     if (e.target.closest('[data-accion="leer"]')) return estado.q?.voz();
     const op = e.target.closest('[data-opcion]');
     if (op) responder(Number(op.dataset.opcion), op);
