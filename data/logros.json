@@ -34,6 +34,7 @@
     { "id": "mundo-2",         "nombre": "¡Vuelve la música!", "emoji": "🎶", "tipo": "mundos",   "valor": 2,   "descripcion": "Completa dos mundos de la aventura." },
     { "id": "mundo-3",         "nombre": "¡Luz en el mar!",    "emoji": "🏮", "tipo": "mundos",   "valor": 3,   "descripcion": "Completa tres mundos de la aventura." },
     { "id": "mundo-4",         "nombre": "¡Volcán encendido!", "emoji": "🌋", "tipo": "mundos",   "valor": 4,   "descripcion": "Completa cuatro mundos de la aventura." },
+    { "id": "mundo-5",         "nombre": "Leyenda de los cinco mundos", "emoji": "🌌", "tipo": "mundos", "valor": 5, "descripcion": "Completa cinco mundos de la aventura." },
     { "id": "geometria-50",    "nombre": "Arquitecto",         "emoji": "📐", "tipo": "aciertos", "materia": "geometria", "valor": 50, "descripcion": "Acierta 50 preguntas de geometría." },
     { "id": "lengua-50",       "nombre": "Maestro de las letras", "emoji": "✏️", "tipo": "aciertos", "materia": "lengua", "valor": 50, "descripcion": "Acierta 50 preguntas de lengua." },
     { "id": "ciencias-50",     "nombre": "Gran científico",    "emoji": "🔬", "tipo": "aciertos", "materia": "ciencias", "valor": 50, "descripcion": "Acierta 50 preguntas de ciencias." }

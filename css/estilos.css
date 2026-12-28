@@ -941,6 +941,48 @@ body.herido::after {
   conic-gradient(from 128deg at 50% 6%, #7a4a38 0 104deg, transparent 0),
   linear-gradient(180deg, #ff9d5c, #ffe0ae 62%); }
 .mundo[data-tema="volcan"] { background: linear-gradient(180deg, #f0702e, #7a2418); }
+/* El espacio empieza vacío y se llena de estrellas */
+.mapa[data-tema="espacio"] { background: linear-gradient(180deg, #14161f, #262a36); }
+.mapa[data-tema="espacio"] .mapa-luz { background:
+  radial-gradient(circle at 43% 21%, #fff 0 2.5px, transparent 3px),
+  radial-gradient(circle at 85% 8%, #fff 0 1px, transparent 3px),
+  radial-gradient(circle at 70% 14%, #fff 0 2px, transparent 3px),
+  radial-gradient(circle at 76% 9%, #fff 0 1.5px, transparent 3px),
+  radial-gradient(circle at 6% 13%, #fff 0 2.5px, transparent 3px),
+  radial-gradient(circle at 55% 10%, #fff 0 1.5px, transparent 3px),
+  radial-gradient(circle at 13% 72%, #fff 0 2.5px, transparent 3px),
+  radial-gradient(circle at 9% 74%, #fff 0 1px, transparent 3px),
+  radial-gradient(circle at 30% 82%, #fff 0 1px, transparent 3px),
+  radial-gradient(circle at 75% 76%, #fff 0 2.5px, transparent 3px),
+  radial-gradient(circle at 8% 30%, #fff 0 1px, transparent 3px),
+  radial-gradient(circle at 73% 19%, #fff 0 2px, transparent 3px),
+  radial-gradient(circle at 55% 20%, #fff 0 1px, transparent 3px),
+  radial-gradient(circle at 75% 41%, #fff 0 1.5px, transparent 3px),
+  radial-gradient(circle at 15% 76%, #fff 0 1.5px, transparent 3px),
+  radial-gradient(circle at 49% 14%, #fff 0 1px, transparent 3px),
+  radial-gradient(circle at 74% 9%, #fff 0 1.5px, transparent 3px),
+  radial-gradient(circle at 65% 89%, #fff 0 2.5px, transparent 3px),
+  radial-gradient(circle at 42% 61%, #fff 0 2.5px, transparent 3px),
+  radial-gradient(circle at 48% 40%, #fff 0 1.5px, transparent 3px),
+  radial-gradient(circle at 25% 91%, #fff 0 1.5px, transparent 3px),
+  radial-gradient(circle at 12% 75%, #fff 0 2px, transparent 3px),
+  radial-gradient(circle at 69% 65%, #fff 0 2px, transparent 3px),
+  radial-gradient(circle at 95% 59%, #fff 0 2px, transparent 3px),
+  radial-gradient(circle at 79% 11%, #fff 0 1px, transparent 3px),
+  radial-gradient(circle at 67% 55%, #fff 0 1.5px, transparent 3px),
+  radial-gradient(circle at 98% 45%, #fff 0 1.5px, transparent 3px),
+  radial-gradient(circle at 64% 55%, #fff 0 1px, transparent 3px),
+  radial-gradient(circle at 87% 11%, #fff 0 2px, transparent 3px),
+  radial-gradient(circle at 45% 90%, #fff 0 2px, transparent 3px),
+  radial-gradient(circle at 78% 65%, #fff 0 2.5px, transparent 3px),
+  radial-gradient(circle at 10% 13%, #fff 0 2px, transparent 3px),
+  radial-gradient(circle at 62% 91%, #fff 0 1px, transparent 3px),
+  radial-gradient(circle at 9% 95%, #fff 0 2px, transparent 3px),
+  radial-gradient(ellipse at 22% 30%, rgba(236, 72, 190, .55), transparent 42%),
+  radial-gradient(ellipse at 78% 62%, rgba(40, 190, 230, .5), transparent 46%),
+  radial-gradient(circle at 50% 108%, #6f7dff 0 16vmin, #3a3fb0 36vmin, transparent calc(36vmin + 1px)),
+  linear-gradient(180deg, #120a3a, #2a1266); }
+.mundo[data-tema="espacio"] { background: linear-gradient(180deg, #b03ac0, #1b1260); }
 .arena .en-lista { grid-template-columns: minmax(0, 1fr); }
 .arena .en-lista .opcion-ingles { overflow-wrap: anywhere; }
 @media (orientation: portrait) {

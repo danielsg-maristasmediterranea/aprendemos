@@ -12,7 +12,7 @@
    Si añades un archivo nuevo, añádelo también a ARCHIVOS.
    ========================================================= */
 
-const VERSION = '1.8.0';
+const VERSION = '1.9.0';
 const PREFIJO = 'aprendemos-';
 const CACHE = PREFIJO + VERSION;
 
@@ -47,6 +47,7 @@ const ARCHIVOS = [
   'data/aventura/selva.json',
   'data/aventura/mar.json',
   'data/aventura/volcan.json',
+  'data/aventura/espacio.json',
   'data/aventura/accesorios.json',
   'data/matematicas/niveles.json',
   'data/geometria/nivel-1.json',

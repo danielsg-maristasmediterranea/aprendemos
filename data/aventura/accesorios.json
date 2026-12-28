@@ -93,6 +93,18 @@
       "nombre": "Helado de Carámbano",
       "emoji": "🍦",
       "lugar": "mano"
+    },
+    {
+      "id": "platillo",
+      "nombre": "Platillo volante",
+      "emoji": "🛸",
+      "lugar": "cabeza"
+    },
+    {
+      "id": "cohete",
+      "nombre": "Cohete de juguete",
+      "emoji": "🚀",
+      "lugar": "mano"
     }
   ]
 }

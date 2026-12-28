@@ -1,0 +1,360 @@
+{
+  "_ayuda": [
+    "Quinto mundo de la aventura. El formato está explicado en castillo.json y en el README."
+  ],
+  "id": "espacio",
+  "nombre": "La galaxia perdida",
+  "emoji": "🚀",
+  "tema": "espacio",
+  "decorado": [
+    "🌍",
+    "⭐",
+    "🪐",
+    "🌙",
+    "⭐",
+    "🌟",
+    "☄️",
+    "🛰️"
+  ],
+  "intro": [
+    {
+      "emoji": "🌌",
+      "texto": "Esta noche has mirado al cielo y no había ni una estrella. ¡Alguien se las ha llevado todas!"
+    },
+    {
+      "emoji": "🚀",
+      "texto": "Sin estrellas, las naves se pierden y nadie puede pedir deseos. En el jardín te espera un cohete."
+    },
+    {
+      "emoji": "🧲",
+      "texto": "Para recuperarlas necesitas un mapa del cielo, una batería y un imán gigante. ¡Ponte el cinturón!"
+    }
+  ],
+  "final": [
+    {
+      "emoji": "🌟",
+      "texto": "Enchufas la batería al imán gigante y las estrellas salen volando. ¡Cada una vuelve a su sitio del mapa!"
+    },
+    {
+      "emoji": "🤖",
+      "texto": "El robot Tuercas baja la cabeza: «Solo quería tenerlas cerca. Vivo muy lejos y no tengo con quién hablar»."
+    },
+    {
+      "emoji": "📡",
+      "texto": "La astronauta le regala una radio. Ahora Tuercas cuida las estrellas y charla cada noche con toda la galaxia."
+    },
+    {
+      "emoji": "🏅",
+      "texto": "El castillo, la selva, el mar, el volcán y el espacio te dan las gracias. ¡Cinco mundos salvados!"
+    }
+  ],
+  "objetos": [
+    {
+      "id": "mapa-cielo",
+      "nombre": "Mapa del cielo",
+      "emoji": "🗺️"
+    },
+    {
+      "id": "bateria",
+      "nombre": "Batería espacial",
+      "emoji": "🔋"
+    },
+    {
+      "id": "iman",
+      "nombre": "Imán gigante",
+      "emoji": "🧲"
+    },
+    {
+      "id": "diccionario",
+      "nombre": "Diccionario marciano",
+      "emoji": "📗"
+    },
+    {
+      "id": "cometa",
+      "nombre": "Cometa de bolsillo",
+      "emoji": "☄️"
+    }
+  ],
+  "paradas": [
+    {
+      "id": "despegue",
+      "tipo": "puerta",
+      "nombre": "La cuenta atrás",
+      "emoji": "🚀",
+      "aciertos": 4,
+      "piezas": [
+        "🔴",
+        "🟢"
+      ],
+      "historia": "El cohete tiene cuatro luces rojas. Resuelve las operaciones para ponerlas verdes y despegar.",
+      "exito": "Tres, dos, uno… ¡Despegamos!"
+    },
+    {
+      "id": "luna",
+      "tipo": "guardian",
+      "nombre": "La astronauta de la Luna",
+      "emoji": "👩‍🚀",
+      "aciertos": 5,
+      "piezas": [
+        "🌑",
+        "🌕"
+      ],
+      "historia": "En la Luna vive una astronauta que habla inglés. Ella sabe dónde estaba cada estrella.",
+      "exito": "«Good luck!», dice, y te da su mapa del cielo.",
+      "premio": {
+        "objeto": "mapa-cielo"
+      }
+    },
+    {
+      "id": "estacion",
+      "tipo": "pergamino",
+      "nombre": "La estación espacial",
+      "emoji": "🛰️",
+      "aciertos": 3,
+      "piezas": [
+        "📡",
+        "📨"
+      ],
+      "historia": "A la estación llegan mensajes de toda la galaxia. Léelos bien: hay que contestarlos.",
+      "exito": "¡Mensajes contestados! Los tripulantes te dan una batería.",
+      "premio": {
+        "objeto": "bateria"
+      },
+      "pistas": {
+        "1": [
+          {
+            "texto": "El cohete rojo va a la Luna. El cohete azul va a Marte.\n\nTú quieres ir a la Luna.",
+            "pregunta": "¿Qué cohete tomas?",
+            "opciones": [
+              "El rojo",
+              "El azul",
+              "Los dos"
+            ],
+            "pista": "¿Cuál va a la Luna?"
+          },
+          {
+            "texto": "En la nave todo flota. El lápiz está en el techo. La manzana está en la puerta.\n\nTienes hambre.",
+            "pregunta": "¿Adónde vas?",
+            "opciones": [
+              "A la puerta",
+              "Al techo",
+              "A la cama"
+            ],
+            "pista": "¿Qué se puede comer? ¿Dónde está?"
+          },
+          {
+            "texto": "Hay tres botones. El verde abre la puerta. El rojo apaga la luz. El azul pone música.\n\nQuieres salir.",
+            "pregunta": "¿Qué botón pulsas?",
+            "opciones": [
+              "El verde",
+              "El rojo",
+              "El azul"
+            ],
+            "pista": "Para salir hay que abrir la puerta."
+          },
+          {
+            "texto": "El marciano tiene dos ojos y tres brazos. El robot tiene un ojo y dos brazos.\n\nTe saluda alguien con un ojo.",
+            "pregunta": "¿Quién te saluda?",
+            "opciones": [
+              "El robot",
+              "El marciano",
+              "Los dos"
+            ],
+            "pista": "Cuenta los ojos de cada uno."
+          }
+        ],
+        "3": [
+          {
+            "texto": "La estación recibe tres señales. La primera suena cada hora. La segunda suena una vez al día. La tercera solo ha sonado una vez.",
+            "pregunta": "¿Qué señal suena más a menudo?",
+            "opciones": [
+              "La primera",
+              "La segunda",
+              "La tercera"
+            ],
+            "pista": "¿Qué pasa más veces: algo de cada hora o algo de cada día?"
+          },
+          {
+            "texto": "En la Luna pesamos menos que en la Tierra, y por eso damos saltos muy altos. En Júpiter pesaríamos mucho más que en la Tierra.",
+            "pregunta": "¿Dónde costaría más saltar?",
+            "opciones": [
+              "En Júpiter",
+              "En la Luna",
+              "En la Tierra"
+            ],
+            "pista": "Cuanto más pesamos, más cuesta saltar."
+          },
+          {
+            "texto": "La nave sale el lunes y tarda tres días en llegar a la Luna. Se queda allí dos días y después regresa.",
+            "pregunta": "¿Qué día empieza el regreso?",
+            "opciones": [
+              "El sábado",
+              "El jueves",
+              "El viernes"
+            ],
+            "pista": "Cuenta tres días desde el lunes y después dos más."
+          },
+          {
+            "texto": "El planeta Zim es más grande que el planeta Zam. El planeta Zum es más pequeño que Zam.",
+            "pregunta": "¿Qué planeta es el más pequeño?",
+            "opciones": [
+              "Zum",
+              "Zam",
+              "Zim"
+            ],
+            "pista": "Ponlos en fila, del más grande al más pequeño."
+          }
+        ],
+        "5": [
+          {
+            "texto": "La luz del Sol tarda unos ocho minutos en llegar a la Tierra. Por eso, si el Sol cambiara de color de repente, no lo notaríamos enseguida.",
+            "pregunta": "¿Cuándo veríamos el cambio?",
+            "opciones": [
+              "Unos ocho minutos después",
+              "En el mismo momento",
+              "Unos ocho minutos antes"
+            ],
+            "pista": "¿Cuánto tarda la luz en llegar hasta nosotros?"
+          },
+          {
+            "texto": "En Venus pasa algo curioso: el planeta tarda más tiempo en dar una vuelta sobre sí mismo que en dar una vuelta completa alrededor del Sol.",
+            "pregunta": "¿Qué dura menos en Venus?",
+            "opciones": [
+              "La vuelta alrededor del Sol",
+              "La vuelta sobre sí mismo",
+              "Las dos duran lo mismo"
+            ],
+            "pista": "Si una tarda más, la otra dura menos."
+          },
+          {
+            "texto": "Llega un mensaje en clave. Cada letra se ha cambiado por la siguiente del abecedario. Por ejemplo, SOL se escribe TPM.\n\nEl mensaje dice: NBS.",
+            "pregunta": "¿Qué palabra es?",
+            "opciones": [
+              "MAR",
+              "OCT",
+              "SOL"
+            ],
+            "pista": "Cambia cada letra por la anterior: antes de la N va la M."
+          },
+          {
+            "texto": "Los robots Bip, Pup y Zas se reparten tres tareas: pilotar, cocinar y reparar. Cada uno hace una.\n\nBip no cocina ni repara. Pup no repara.",
+            "pregunta": "¿Quién repara la nave?",
+            "opciones": [
+              "Zas",
+              "Pup",
+              "Bip"
+            ],
+            "pista": "Mira quiénes no reparan."
+          }
+        ]
+      }
+    },
+    {
+      "id": "asteroides",
+      "tipo": "puente",
+      "materias": [
+        "geometria"
+      ],
+      "nombre": "El campo de asteroides",
+      "emoji": "🌑",
+      "aciertos": 4,
+      "piezas": [
+        "⚫",
+        "💫"
+      ],
+      "historia": "¡Cuidado con las rocas! El ordenador necesita que calcules formas y medidas para esquivarlas.",
+      "exito": "¡Has pasado sin un solo rasguño!"
+    },
+    {
+      "id": "caja",
+      "tipo": "cofre",
+      "nombre": "La caja flotante",
+      "emoji": "📦",
+      "historia": "Una caja da vueltas junto a la nave. En la etiqueta pone: «Para quien pase por aquí».",
+      "premio": {
+        "accesorio": "platillo"
+      }
+    },
+    {
+      "id": "marte",
+      "tipo": "puente",
+      "materias": [
+        "ciencias"
+      ],
+      "nombre": "El laboratorio de Marte",
+      "emoji": "🔬",
+      "aciertos": 4,
+      "piezas": [
+        "🧪",
+        "💡"
+      ],
+      "historia": "Unos científicos construyen un imán gigante, pero les faltan cuatro ideas. Ayúdales con las preguntas de ciencias.",
+      "exito": "¡Funciona! Te prestan el imán para tu misión.",
+      "premio": {
+        "objeto": "iman"
+      }
+    },
+    {
+      "id": "marciano",
+      "tipo": "puente",
+      "materias": [
+        "lengua"
+      ],
+      "nombre": "El marciano preguntón",
+      "emoji": "👽",
+      "aciertos": 4,
+      "piezas": [
+        "❔",
+        "💬"
+      ],
+      "historia": "Este marciano está aprendiendo español y tiene muchas dudas. Ayúdale con las palabras.",
+      "exito": "Está tan contento que te regala su diccionario.",
+      "premio": {
+        "objeto": "diccionario"
+      }
+    },
+    {
+      "id": "tunel",
+      "tipo": "puente",
+      "materias": [
+        "ciencias",
+        "mates",
+        "lengua",
+        "geometria",
+        "ingles"
+      ],
+      "nombre": "El túnel de los cometas",
+      "emoji": "🌀",
+      "aciertos": 5,
+      "piezas": [
+        "🌑",
+        "☄️"
+      ],
+      "historia": "Al final de este túnel vive el robot Tuercas. Cada acierto llama a un cometa que te empuja. ¡Hay preguntas de todo!",
+      "exito": "¡Qué velocidad! El cometa más pequeño quiere irse contigo.",
+      "premio": {
+        "objeto": "cometa"
+      }
+    },
+    {
+      "id": "tuercas",
+      "tipo": "jefe",
+      "materias": [
+        "ciencias",
+        "mates",
+        "lengua",
+        "geometria",
+        "ingles"
+      ],
+      "nombre": "El robot Tuercas",
+      "emoji": "🤖",
+      "jefe": "el robot Tuercas",
+      "vida": 12,
+      "historia": "¡Él ha guardado todas las estrellas en un frasco! Acierta las preguntas para que te deje abrirlo.",
+      "exito": "Tuercas se queda sin preguntas y te entrega el frasco.",
+      "premio": {
+        "accesorio": "cohete"
+      }
+    }
+  ]
+}

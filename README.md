@@ -20,7 +20,7 @@ App educativa para practicar en casa con el iPad: matemáticas, geometría, leng
 | Inglés (6 niveles, 24 palabras por nivel, micrófono) | ✅ |
 | Geometría, Lengua y Ciencias (6 niveles, 17–24 ejercicios por nivel) | ✅ |
 | Juegos (contrarreloj y jefe final) | ✅ |
-| Modo Aventura (4 mundos: el castillo dormido, la selva silenciosa, el mar apagado y el volcán helado) y mochila | ✅ |
+| Modo Aventura (5 mundos: el castillo dormido, la selva silenciosa, el mar apagado, el volcán helado y la galaxia perdida) y mochila | ✅ |
 
 ---
 
@@ -142,7 +142,7 @@ Los juegos no tienen archivo propio: mezclan preguntas de **matemáticas** (del 
 
 Para cambiar la duración, la vida del jefe, los corazones o los premios, edita las constantes del principio de `js/juegos.js` y sube la `VERSION` de `sw.js`.
 
-### Aventura — `data/aventura/castillo.json`, `selva.json`, `mar.json` y `volcan.json`
+### Aventura — `data/aventura/castillo.json`, `selva.json`, `mar.json`, `volcan.json` y `espacio.json`
 
 Cada mundo es un archivo con su historia y un camino de **paradas** que se abren en orden. La historia es igual para todos, pero las preguntas de cada materia salen del nivel de cada niño, y las pistas de lectura, de su nivel de lectura.
 
@@ -170,7 +170,7 @@ Cada mundo es un archivo con su historia y un camino de **paradas** que se abren
 
 **Si el niño falla:** sale una pista y puede volver a intentarlo. Solo cuentan los aciertos a la primera, pero si sigue fallando las preguntas se hacen más fáciles y también cuenta el segundo intento. Con el jefe, cada derrota da un corazón más, hasta 6. Nunca se pierde lo avanzado, y las paradas superadas se pueden repetir. La aventura no cambia el nivel de las materias.
 
-**Paisaje del mundo** (opcional): `decorado` es una lista de hasta 8 emojis para el mapa. `tema` elige los colores: `"selva"`, `"mar"`, `"volcan"`, o nada para el cielo nocturno del castillo. Un tema nuevo se define en `css/estilos.css`.
+**Paisaje del mundo** (opcional): `decorado` es una lista de hasta 8 emojis para el mapa. `tema` elige los colores: `"selva"`, `"mar"`, `"volcan"`, `"espacio"`, o nada para el cielo nocturno del castillo. Un tema nuevo se define en `css/estilos.css`.
 
 **Para añadir un mundo:** copia `castillo.json` con otro nombre, cambia su `id` y añádelo a la lista `aventura` de `data/indice.json` y a `ARCHIVOS` en `sw.js`. Sube la `VERSION`. Con más de un mundo aparece una pantalla para elegir, y cada mundo se abre al completar el anterior. El repositorio es público: no pongas nombres reales de los niños en las historias.
 
