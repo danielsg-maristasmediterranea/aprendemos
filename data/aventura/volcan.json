@@ -1,0 +1,356 @@
+{
+  "_ayuda": [
+    "Cuarto mundo de la aventura. El formato está explicado en castillo.json y en el README."
+  ],
+  "id": "volcan",
+  "nombre": "El volcán helado",
+  "emoji": "🌋",
+  "tema": "volcan",
+  "decorado": [
+    "🌲",
+    "🦕",
+    "🌿",
+    "🦖",
+    "🌲",
+    "🦅",
+    "☁️",
+    "🦋"
+  ],
+  "intro": [
+    {
+      "emoji": "🌋",
+      "texto": "En el valle de los dinosaurios siempre hacía calorcito, gracias a un volcán muy tranquilo."
+    },
+    {
+      "emoji": "🥶",
+      "texto": "Pero una noche el volcán se apagó. ¡Ahora todo está cubierto de hielo y los dinosaurios tiritan!"
+    },
+    {
+      "emoji": "🔥",
+      "texto": "Para encenderlo hacen falta un martillo, una llama y la guindilla más picante del mundo. ¡Abrígate bien!"
+    }
+  ],
+  "final": [
+    {
+      "emoji": "🌋",
+      "texto": "El martillo rompe el hielo, la llama prende y la guindilla hace estornudar al volcán. ¡Achís! ¡Vuelve el calor!"
+    },
+    {
+      "emoji": "⛄",
+      "texto": "Carámbano suspira: «Lo apagué porque el calor me derrite. No quería que nadie pasara frío»."
+    },
+    {
+      "emoji": "🏔️",
+      "texto": "Los dinosaurios lo llevan a la montaña más alta, donde siempre nieva. ¡Y suben a verlo con un trineo!"
+    }
+  ],
+  "objetos": [
+    {
+      "id": "hueso",
+      "nombre": "Hueso de dinosaurio",
+      "emoji": "🦴"
+    },
+    {
+      "id": "martillo",
+      "nombre": "Martillo del herrero",
+      "emoji": "🔨"
+    },
+    {
+      "id": "llama",
+      "nombre": "Llama del dragoncito",
+      "emoji": "🔥"
+    },
+    {
+      "id": "guindilla",
+      "nombre": "Guindilla gigante",
+      "emoji": "🌶️"
+    },
+    {
+      "id": "huevo",
+      "nombre": "Huevo de dinosaurio",
+      "emoji": "🥚"
+    }
+  ],
+  "paradas": [
+    {
+      "id": "puerta-hielo",
+      "tipo": "puerta",
+      "nombre": "La puerta de hielo",
+      "emoji": "🧊",
+      "aciertos": 4,
+      "piezas": [
+        "🧊",
+        "💧"
+      ],
+      "historia": "Un muro de hielo cierra la entrada del valle. Cada operación resuelta derrite un bloque.",
+      "exito": "¡El muro se ha derretido! Ya puedes entrar en el valle."
+    },
+    {
+      "id": "rastro",
+      "tipo": "pergamino",
+      "nombre": "El rastro en la nieve",
+      "emoji": "🦕",
+      "aciertos": 3,
+      "piezas": [
+        "❄️",
+        "🐾"
+      ],
+      "historia": "Un dinosaurio pequeño se ha perdido en la nieve. Lee las pistas y sigue su rastro.",
+      "exito": "¡Lo has encontrado! Su mamá te regala su hueso favorito.",
+      "premio": {
+        "objeto": "hueso"
+      },
+      "pistas": {
+        "1": [
+          {
+            "texto": "El dinosaurio verde come hojas. El dinosaurio rojo come peces.\n\nEn la nieve hay hojas mordidas.",
+            "pregunta": "¿Quién ha pasado por aquí?",
+            "opciones": [
+              "El verde",
+              "El rojo",
+              "Los dos"
+            ],
+            "pista": "¿Quién come hojas?"
+          },
+          {
+            "texto": "Hay tres piedras en fila. La primera está fría. La segunda está caliente. La tercera está mojada.\n\nPisa la caliente.",
+            "pregunta": "¿Qué piedra pisas?",
+            "opciones": [
+              "La segunda",
+              "La primera",
+              "La tercera"
+            ],
+            "pista": "Busca cuál está caliente."
+          },
+          {
+            "texto": "El dinosaurio pequeño tiene sueño. Su mamá lo busca.\n\nEstá dormido detrás de la roca.",
+            "pregunta": "¿Dónde está el pequeño?",
+            "opciones": [
+              "Detrás de la roca",
+              "Encima de la roca",
+              "Dentro del lago"
+            ],
+            "pista": "Lee otra vez la última frase."
+          },
+          {
+            "texto": "La nieve tapa el camino. Con el sol, la nieve se derrite.\n\nAhora sale el sol.",
+            "pregunta": "¿Qué le pasa a la nieve?",
+            "opciones": [
+              "Se derrite",
+              "Se pone dura",
+              "Se hace grande"
+            ],
+            "pista": "¿Qué hace la nieve con el sol?"
+          }
+        ],
+        "3": [
+          {
+            "texto": "El tricornio deja huellas redondas. El corredor deja huellas de tres dedos. La tortuga deja una raya con la cola.\n\nLas huellas que ves tienen tres dedos.",
+            "pregunta": "¿De quién son?",
+            "opciones": [
+              "Del corredor",
+              "Del tricornio",
+              "De la tortuga"
+            ],
+            "pista": "Compara los dedos de las huellas."
+          },
+          {
+            "texto": "El dinosaurio cruzó el lago helado por la mañana. A mediodía salió el sol y el hielo se rompió.\n\nTú llegas al lago por la tarde.",
+            "pregunta": "¿Qué es lo más seguro?",
+            "opciones": [
+              "Rodear el lago",
+              "Andar sobre el hielo",
+              "Correr sobre el hielo"
+            ],
+            "pista": "¿Cómo está el hielo cuando llegas?"
+          },
+          {
+            "texto": "El nido está entre un árbol seco y una cascada. La cascada queda a la derecha del nido.",
+            "pregunta": "¿Qué hay a la izquierda del nido?",
+            "opciones": [
+              "El árbol seco",
+              "La cascada",
+              "Otro nido"
+            ],
+            "pista": "Haz un dibujo con las tres cosas en fila."
+          },
+          {
+            "texto": "Las crías comieron por turnos. La blanca comió la primera. La gris comió antes que la verde. La azul comió la última.",
+            "pregunta": "¿Cuál comió en segundo lugar?",
+            "opciones": [
+              "La gris",
+              "La verde",
+              "La azul"
+            ],
+            "pista": "Coloca primero la blanca y la azul. Después, las otras dos."
+          }
+        ],
+        "5": [
+          {
+            "texto": "Hace años, el volcán lanzó ceniza durante tres días. El viento soplaba hacia el norte, así que los dinosaurios del sur ni siquiera estornudaron.",
+            "pregunta": "¿Dónde cayó más ceniza?",
+            "opciones": [
+              "Al norte del volcán",
+              "Al sur del volcán",
+              "Igual en todas partes"
+            ],
+            "pista": "¿Hacia dónde llevaba el viento la ceniza?"
+          },
+          {
+            "texto": "Las huellas pequeñas están muy juntas al principio y cada vez más separadas después. Justo donde empiezan a separarse, aparecen otras mucho más grandes.",
+            "pregunta": "¿Qué hizo el animal pequeño?",
+            "opciones": [
+              "Echó a correr",
+              "Se tumbó a descansar",
+              "Caminó más despacio"
+            ],
+            "pista": "Al dar zancadas largas, las huellas quedan separadas. ¿Cuándo damos zancadas largas?"
+          },
+          {
+            "texto": "La exploradora anotó las temperaturas del valle. Al amanecer había 4 grados bajo cero. A mediodía había subido 9 grados, y por la noche bajó 7.",
+            "pregunta": "¿Qué temperatura había por la noche?",
+            "opciones": [
+              "2 grados bajo cero",
+              "5 grados sobre cero",
+              "2 grados sobre cero"
+            ],
+            "pista": "Empieza en −4, suma 9 y después resta 7."
+          },
+          {
+            "texto": "Para que se forme un fósil, los restos deben quedar enterrados pronto. Con el paso de miles de años, el barro que los cubre se convierte en roca. Al aire libre casi siempre desaparecen.",
+            "pregunta": "¿Qué restos pudieron convertirse en fósil?",
+            "opciones": [
+              "Los cubiertos por el barro",
+              "Los tendidos al sol en una roca",
+              "Los que arrastró el viento"
+            ],
+            "pista": "¿Qué tiene que pasar pronto con los restos?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taller",
+      "tipo": "puente",
+      "materias": [
+        "geometria"
+      ],
+      "nombre": "El taller del herrero",
+      "emoji": "⚒️",
+      "aciertos": 4,
+      "piezas": [
+        "▫️",
+        "🔶"
+      ],
+      "historia": "El herrero necesita cuatro piezas con la forma y la medida justas. Ayúdale con la geometría.",
+      "exito": "¡Todas encajan! El herrero te presta su mejor martillo.",
+      "premio": {
+        "objeto": "martillo"
+      }
+    },
+    {
+      "id": "dragoncito",
+      "tipo": "guardian",
+      "nombre": "El dragoncito friolero",
+      "emoji": "🐲",
+      "aciertos": 5,
+      "piezas": [
+        "💨",
+        "🔥"
+      ],
+      "historia": "Este dragoncito solo entiende el inglés y tiene la tripa helada. Con cada acierto entra en calor.",
+      "exito": "«Thank you!», dice, y te regala una llama que nunca se apaga.",
+      "premio": {
+        "objeto": "llama"
+      }
+    },
+    {
+      "id": "refugio",
+      "tipo": "cofre",
+      "nombre": "El refugio",
+      "emoji": "🏕️",
+      "historia": "En el refugio hay una caja para los valientes que suben al volcán. ¡Ábrela!",
+      "premio": {
+        "accesorio": "casco"
+      }
+    },
+    {
+      "id": "huerto",
+      "tipo": "puente",
+      "materias": [
+        "ciencias"
+      ],
+      "nombre": "El huerto bajo la nieve",
+      "emoji": "🌱",
+      "aciertos": 4,
+      "piezas": [
+        "🌱",
+        "🌶️"
+      ],
+      "historia": "Aquí crecen las guindillas más picantes del mundo. Responde a las preguntas de ciencias para que maduren.",
+      "exito": "¡Qué rojas están! Coges la más grande con mucho cuidado.",
+      "premio": {
+        "objeto": "guindilla"
+      }
+    },
+    {
+      "id": "muro",
+      "tipo": "puente",
+      "materias": [
+        "lengua"
+      ],
+      "nombre": "El muro de las palabras",
+      "emoji": "🧱",
+      "aciertos": 4,
+      "piezas": [
+        "❔",
+        "🔤"
+      ],
+      "historia": "Alguien borró las palabras de este muro. Complétalo para descubrir la entrada secreta del volcán.",
+      "exito": "El muro dice: «Bienvenido, corazón valiente», y se abre."
+    },
+    {
+      "id": "lava",
+      "tipo": "puente",
+      "materias": [
+        "ciencias",
+        "mates",
+        "lengua",
+        "geometria",
+        "ingles"
+      ],
+      "nombre": "El río de lava dormida",
+      "emoji": "🌉",
+      "aciertos": 5,
+      "piezas": [
+        "⚫",
+        "🟠"
+      ],
+      "historia": "La lava se ha enfriado y las piedras resbalan. Cada acierto calienta una. ¡Hay preguntas de todo!",
+      "exito": "¡Has cruzado! Entre las piedras calientes había un huevo a salvo del frío.",
+      "premio": {
+        "objeto": "huevo"
+      }
+    },
+    {
+      "id": "carambano",
+      "tipo": "jefe",
+      "materias": [
+        "ciencias",
+        "mates",
+        "lengua",
+        "geometria",
+        "ingles"
+      ],
+      "nombre": "El muñeco Carámbano",
+      "emoji": "⛄",
+      "jefe": "el muñeco Carámbano",
+      "vida": 10,
+      "historia": "¡Él apagó el volcán! Acierta las preguntas para llegar hasta el cráter y volver a encenderlo.",
+      "exito": "Carámbano se aparta y te deja llegar al cráter.",
+      "premio": {
+        "accesorio": "helado"
+      }
+    }
+  ]
+}

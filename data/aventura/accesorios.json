@@ -81,6 +81,18 @@
       "nombre": "Farolillo del mar",
       "emoji": "🏮",
       "lugar": "mano"
+    },
+    {
+      "id": "casco",
+      "nombre": "Casco de montaña",
+      "emoji": "⛑️",
+      "lugar": "cabeza"
+    },
+    {
+      "id": "helado",
+      "nombre": "Helado de Carámbano",
+      "emoji": "🍦",
+      "lugar": "mano"
     }
   ]
 }

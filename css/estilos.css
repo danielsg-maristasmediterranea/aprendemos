@@ -928,6 +928,19 @@ body.herido::after {
 .mapa[data-tema="mar"] { background: linear-gradient(180deg, #2b3550, #151b30 70%, #2a2833 88%, #3a3540); }
 .mapa[data-tema="mar"] .mapa-luz { background: radial-gradient(ellipse at 50% -10%, rgba(255, 255, 255, .55), transparent 45%), linear-gradient(180deg, #5fd3f3, #1b8fd0 45%, #0f5fa8 86%, #f0d9a0 87%, #d9b56d); }
 .mundo[data-tema="mar"] { background: linear-gradient(180deg, #1b9fd8, #0b3f7d); }
+/* El valle del volcán empieza helado y entra en calor */
+.mapa[data-tema="volcan"] { background:
+  linear-gradient(180deg, transparent 62%, #8fa3b8 62%, #5b7088),
+  conic-gradient(from 176deg at 50% 9%, #eef5fb 0 8deg, transparent 0),
+  conic-gradient(from 128deg at 50% 6%, #a9bccd 0 104deg, transparent 0),
+  linear-gradient(180deg, #5d7389, #93a8bb 62%); }
+.mapa[data-tema="volcan"] .mapa-luz { background:
+  linear-gradient(180deg, transparent 62%, #86a04a 62%, #4f6b2c),
+  radial-gradient(circle at 50% 8%, #fff0a0, #ff8a2f 5%, transparent 15%),
+  conic-gradient(from 176deg at 50% 9%, #ff6a2b 0 8deg, transparent 0),
+  conic-gradient(from 128deg at 50% 6%, #7a4a38 0 104deg, transparent 0),
+  linear-gradient(180deg, #ff9d5c, #ffe0ae 62%); }
+.mundo[data-tema="volcan"] { background: linear-gradient(180deg, #f0702e, #7a2418); }
 .arena .en-lista { grid-template-columns: minmax(0, 1fr); }
 .arena .en-lista .opcion-ingles { overflow-wrap: anywhere; }
 @media (orientation: portrait) {
