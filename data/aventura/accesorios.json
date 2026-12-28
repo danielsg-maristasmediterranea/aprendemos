@@ -69,6 +69,18 @@
       "nombre": "Cascos de música",
       "emoji": "🎧",
       "lugar": "cabeza"
+    },
+    {
+      "id": "gafas-buceo",
+      "nombre": "Gafas de bucear",
+      "emoji": "🤿",
+      "lugar": "cabeza"
+    },
+    {
+      "id": "farolillo",
+      "nombre": "Farolillo del mar",
+      "emoji": "🏮",
+      "lugar": "mano"
     }
   ]
 }

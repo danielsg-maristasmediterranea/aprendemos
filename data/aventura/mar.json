@@ -1,0 +1,353 @@
+{
+  "_ayuda": [
+    "Tercer mundo de la aventura. El formato está explicado en castillo.json y en el README.",
+    "«materias» elige de qué se pregunta en un puente o en el jefe: mates, ingles, geometria, lengua, ciencias."
+  ],
+  "id": "mar",
+  "nombre": "El mar apagado",
+  "emoji": "🌊",
+  "tema": "mar",
+  "decorado": [
+    "🌿",
+    "🐠",
+    "🐚",
+    "🐡",
+    "🌿",
+    "🐟",
+    "🦀",
+    "🐢"
+  ],
+  "intro": [
+    {
+      "emoji": "🌊",
+      "texto": "En el fondo del mar hay una ciudad de coral. Un gran farol la iluminaba de día y de noche."
+    },
+    {
+      "emoji": "🌑",
+      "texto": "Pero una nube de tinta negra lo ha cubierto todo. ¡El farol se ha apagado y los peces se pierden!"
+    },
+    {
+      "emoji": "🔱",
+      "texto": "Para encenderlo hacen falta tres tesoros: la caracola, el tridente y la perla. ¡Coge aire y al agua!"
+    }
+  ],
+  "final": [
+    {
+      "emoji": "🏮",
+      "texto": "¡La caracola suena, el tridente brilla y la perla se enciende! El farol ilumina otra vez toda la ciudad."
+    },
+    {
+      "emoji": "🦑",
+      "texto": "El calamar Tintón se pone colorado: «Suelto tinta cuando me asusto, y la oscuridad me asusta mucho»."
+    },
+    {
+      "emoji": "🐠",
+      "texto": "Los peces le preparan una casa junto al farol. Ahora Tintón usa su tinta para pintar cuadros."
+    }
+  ],
+  "objetos": [
+    {
+      "id": "caracola",
+      "nombre": "Caracola del delfín",
+      "emoji": "🐚"
+    },
+    {
+      "id": "brujula",
+      "nombre": "Brújula del capitán",
+      "emoji": "🧭"
+    },
+    {
+      "id": "tridente",
+      "nombre": "Tridente antiguo",
+      "emoji": "🔱"
+    },
+    {
+      "id": "perla",
+      "nombre": "Perla de la sirena",
+      "emoji": "🦪"
+    },
+    {
+      "id": "estrella-mar",
+      "nombre": "Estrella de mar",
+      "emoji": "⭐"
+    }
+  ],
+  "paradas": [
+    {
+      "id": "arrecife",
+      "tipo": "puente",
+      "materias": [
+        "ciencias"
+      ],
+      "nombre": "El arrecife de coral",
+      "emoji": "🐠",
+      "aciertos": 4,
+      "piezas": [
+        "🌑",
+        "🐠"
+      ],
+      "historia": "Los peces del arrecife son muy curiosos. Responde a sus preguntas de ciencias y saldrán a acompañarte.",
+      "exito": "¡Ya tienes cuatro amigos que nadan contigo!"
+    },
+    {
+      "id": "delfin",
+      "tipo": "guardian",
+      "nombre": "El delfín saltarín",
+      "emoji": "🐬",
+      "aciertos": 4,
+      "piezas": [
+        "💧",
+        "🐟"
+      ],
+      "historia": "Este delfín ha viajado por todo el mundo y habla inglés. Guarda una caracola mágica.",
+      "exito": "«Well done!», dice el delfín, y te da la caracola.",
+      "premio": {
+        "objeto": "caracola"
+      }
+    },
+    {
+      "id": "barco",
+      "tipo": "puerta",
+      "nombre": "El barco hundido",
+      "emoji": "🚢",
+      "aciertos": 4,
+      "historia": "El camarote del capitán está cerrado con cuatro candados. Resuelve las operaciones para abrirlos.",
+      "exito": "¡La puerta se abre! Sobre la mesa hay una brújula.",
+      "premio": {
+        "objeto": "brujula"
+      }
+    },
+    {
+      "id": "botellas",
+      "tipo": "pergamino",
+      "nombre": "Mensajes en botellas",
+      "emoji": "🍾",
+      "aciertos": 3,
+      "piezas": [
+        "🍾",
+        "📜"
+      ],
+      "historia": "Por la ventana del barco entran botellas con mensajes. Léelos para saber por dónde seguir.",
+      "exito": "¡Has entendido todos los mensajes! Ya sabes el camino.",
+      "pistas": {
+        "1": [
+          {
+            "texto": "El pulpo vive en la cueva. El cangrejo vive en la arena.\n\nEl tesoro está en casa del pulpo.",
+            "pregunta": "¿Dónde está el tesoro?",
+            "opciones": [
+              "En la cueva",
+              "En la arena",
+              "En el barco"
+            ],
+            "pista": "¿Dónde vive el pulpo?"
+          },
+          {
+            "texto": "La botella verde está rota. La botella azul está vacía.\n\nEl mapa está en la botella roja.",
+            "pregunta": "¿Qué botella abres?",
+            "opciones": [
+              "La roja",
+              "La verde",
+              "La azul"
+            ],
+            "pista": "Busca dónde está el mapa."
+          },
+          {
+            "texto": "Nada hasta la roca grande. Después busca las algas.\n\nDebajo de las algas hay una puerta.",
+            "pregunta": "¿Qué hay debajo de las algas?",
+            "opciones": [
+              "Una puerta",
+              "Una roca",
+              "Un pez"
+            ],
+            "pista": "Lee otra vez la última frase."
+          },
+          {
+            "texto": "El caballito de mar es pequeño y amarillo. La ballena es grande y azul.\n\nTu guía es pequeño.",
+            "pregunta": "¿Quién es tu guía?",
+            "opciones": [
+              "El caballito de mar",
+              "La ballena azul",
+              "El tiburón blanco"
+            ],
+            "pista": "¿Cuál de los dos es pequeño?"
+          }
+        ],
+        "3": [
+          {
+            "texto": "El capitán escribió: «Al amanecer vimos delfines. A mediodía empezó la tormenta. Por la noche el barco ya estaba en el fondo».",
+            "pregunta": "¿Cuándo se hundió el barco?",
+            "opciones": [
+              "Después del mediodía",
+              "Antes del amanecer",
+              "Al ver los delfines"
+            ],
+            "pista": "El barco se hundió después de empezar la tormenta."
+          },
+          {
+            "texto": "La medusa brilla, pero pica. El pez linterna brilla y no pica. El erizo pica y no brilla.\n\nNecesitas luz y no quieres hacerte daño.",
+            "pregunta": "¿A quién sigues?",
+            "opciones": [
+              "Al pez linterna",
+              "A la medusa",
+              "Al erizo"
+            ],
+            "pista": "Tiene que cumplir dos cosas: brillar y no picar."
+          },
+          {
+            "texto": "Las tortugas marinas salen del mar para enterrar sus huevos en la arena. Después vuelven al agua, y las crías nacen solas.",
+            "pregunta": "¿Dónde nacen las crías?",
+            "opciones": [
+              "En la playa",
+              "En el agua",
+              "En una cueva"
+            ],
+            "pista": "Nacen donde están los huevos."
+          },
+          {
+            "texto": "Tres buceadores bajan al fondo. Vera bucea más hondo que Hugo. Hugo bucea más hondo que Inés.",
+            "pregunta": "¿Quién está más cerca de la superficie?",
+            "opciones": [
+              "Inés",
+              "Hugo",
+              "Vera"
+            ],
+            "pista": "La superficie está arriba: busca a quien bucea menos hondo."
+          }
+        ],
+        "5": [
+          {
+            "texto": "Hay tres cofres y solo uno de los carteles dice la verdad.\n\nCofre rojo: «El tesoro está aquí».\nCofre azul: «El tesoro no está aquí».\nCofre verde: «El tesoro no está en el rojo».",
+            "pregunta": "¿En qué cofre está el tesoro?",
+            "opciones": [
+              "En el azul",
+              "En el rojo",
+              "En el verde"
+            ],
+            "pista": "Imagina el tesoro en cada cofre y cuenta cuántos carteles dirían la verdad."
+          },
+          {
+            "texto": "La marea tarda unas seis horas en bajar y otras seis en subir. La puerta solo queda libre con la marea más baja.\n\nA las diez de la mañana la marea estaba en lo más alto.",
+            "pregunta": "¿Cuándo quedará libre la puerta?",
+            "opciones": [
+              "Hacia las cuatro de la tarde",
+              "Hacia la una de la tarde",
+              "Hacia las diez de la noche"
+            ],
+            "pista": "Desde las diez, suma las horas que tarda en bajar."
+          },
+          {
+            "texto": "El submarino estaba a 40 metros de profundidad. Bajó 25 metros más para esquivar una red y después subió 15.",
+            "pregunta": "¿A qué profundidad está ahora?",
+            "opciones": [
+              "A 50 metros",
+              "A 65 metros",
+              "A 80 metros"
+            ],
+            "pista": "Al bajar, la profundidad aumenta; al subir, disminuye."
+          },
+          {
+            "texto": "Muchos animales de las profundidades fabrican su propia luz. Algunos la usan como cebo: otros peces nadan hacia el brillo sin sospechar nada.",
+            "pregunta": "¿Para qué usan la luz esos animales?",
+            "opciones": [
+              "Para cazar",
+              "Para calentarse",
+              "Para dormir"
+            ],
+            "pista": "¿Qué le pasa al pez que se acerca a un cebo?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cueva-pulpo",
+      "tipo": "cofre",
+      "nombre": "La cueva del pulpo",
+      "emoji": "🐙",
+      "historia": "Un pulpo muy amable te saluda con sus ocho brazos. En uno de ellos lleva un regalo para ti.",
+      "premio": {
+        "accesorio": "gafas-buceo"
+      }
+    },
+    {
+      "id": "ruinas",
+      "tipo": "puente",
+      "materias": [
+        "geometria"
+      ],
+      "nombre": "Las ruinas sumergidas",
+      "emoji": "🏛️",
+      "aciertos": 4,
+      "piezas": [
+        "🧱",
+        "🔷"
+      ],
+      "historia": "Un templo antiguo guarda el tridente. El suelo es un mosaico al que le faltan cuatro piezas de geometría.",
+      "exito": "¡El mosaico está completo! El tridente sube desde el suelo.",
+      "premio": {
+        "objeto": "tridente"
+      }
+    },
+    {
+      "id": "sirena",
+      "tipo": "puente",
+      "materias": [
+        "lengua"
+      ],
+      "nombre": "La sirena de las palabras",
+      "emoji": "🧜‍♀️",
+      "aciertos": 4,
+      "piezas": [
+        "💭",
+        "🎵"
+      ],
+      "historia": "La sirena ha olvidado la letra de su canción. Ayúdala con las palabras y te dará su perla.",
+      "exito": "¡Qué bien suena la canción! La sirena te regala su perla.",
+      "premio": {
+        "objeto": "perla"
+      }
+    },
+    {
+      "id": "fosa",
+      "tipo": "puente",
+      "materias": [
+        "ciencias",
+        "mates",
+        "lengua",
+        "geometria",
+        "ingles"
+      ],
+      "nombre": "La fosa oscura",
+      "emoji": "🌑",
+      "aciertos": 5,
+      "piezas": [
+        "⚫",
+        "💡"
+      ],
+      "historia": "Aquí no llega la luz. Cada acierto enciende un pez linterna. ¡Hay preguntas de todo!",
+      "exito": "Cinco peces linterna iluminan el camino. En el fondo brilla una estrella de mar.",
+      "premio": {
+        "objeto": "estrella-mar"
+      }
+    },
+    {
+      "id": "calamar",
+      "tipo": "jefe",
+      "materias": [
+        "ciencias",
+        "mates",
+        "lengua",
+        "geometria",
+        "ingles"
+      ],
+      "nombre": "El calamar Tintón",
+      "emoji": "🦑",
+      "jefe": "el calamar Tintón",
+      "vida": 10,
+      "historia": "¡De él sale toda la tinta! Acierta las preguntas para que el agua vuelva a estar clara.",
+      "exito": "Tintón deja de soltar tinta y el agua se aclara.",
+      "premio": {
+        "accesorio": "farolillo"
+      }
+    }
+  ]
+}

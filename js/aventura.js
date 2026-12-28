@@ -14,6 +14,8 @@ const PREMIO_PARADA = 3;       // estrellas extra la primera vez que se supera u
 const AYUDA_PARA_CONTAR = 2;   // con esta ayuda, acertar al segundo intento también hace avanzar
 const ELOGIOS = ['¡Muy bien!', '¡Genial!', '¡Eso es!', '¡Bravo!', '¡Fantástico!'];
 const TIPOS = ['puerta', 'guardian', 'puente', 'pergamino', 'cofre', 'jefe'];
+// De qué se puede preguntar en un puente o en el jefe, con el campo «materias»
+const MATERIAS_RETO = ['mates', 'ingles', 'geometria', 'lengua', 'ciencias'];
 // Piezas que se van completando en cada tipo de reto: [pendiente, conseguida]
 const PIEZAS = { puerta: ['🔒', '🔓'], guardian: ['💭', '💬'], puente: ['🕳️', '🪵'], pergamino: ['📜', '✨'] };
 
@@ -33,6 +35,8 @@ function validarMundo(m, ruta) {
     if (!p.id || ids.has(p.id)) throw new Error(`${ruta}: hay una parada sin "id" o con el id repetido (${p.id || p.nombre || '?'}).`);
     ids.add(p.id);
     if (!TIPOS.includes(p.tipo)) throw new Error(`${ruta}: la parada "${p.id}" tiene un tipo desconocido (${p.tipo}). Puede ser: ${TIPOS.join(', ')}.`);
+    const rara = (p.materias || []).find((x) => !MATERIAS_RETO.includes(x));
+    if (rara) throw new Error(`${ruta}: la parada "${p.id}" tiene una materia desconocida (${rara}). Puede ser: ${MATERIAS_RETO.join(', ')}.`);
     if (p.tipo === 'pergamino') {
       const grupos = Object.values(p.pistas || {});
       const bien = grupos.length && grupos.every((g) => Array.isArray(g) && g.length &&
@@ -328,6 +332,7 @@ function batalla(cont, perfil, mundo, parada, irAlMapa) {
     vidaMax: parada.vida || 8,
     corazonesMax: Math.min(3 + derrotas, 6), // cada derrota da un corazón más
     dificil: false,
+    materias: parada.materias,
     volver: irAlMapa,
     repetir: { parada: parada.id, jugar: true },
     alPerder: () => { pr.derrotas = derrotas + 1; },
@@ -367,7 +372,7 @@ async function reto(cont, perfil, mundo, parada, irAlMapa) {
   const { tipo } = parada;
   const meta = parada.aciertos || 3;
   const materia = { puerta: 'mates', guardian: 'ingles' }[tipo];
-  const fuente = tipo === 'pergamino' ? crearPistas(perfil, parada) : await crearFuente(perfil);
+  const fuente = tipo === 'pergamino' ? crearPistas(perfil, parada) : await crearFuente(perfil, { materias: tipo === 'puente' ? parada.materias : null });
   const conTeclado = tipo === 'puerta';
   const e = { hechos: 0, ayuda: 0, intentos: 0, entrada: '', q: null, bloqueado: true, estrellas: 0, logros: [] };
   let sinMicro = almacen.ajustes().microfono === false || !micro.puedeReconocer();
@@ -474,9 +479,10 @@ async function reto(cont, perfil, mundo, parada, irAlMapa) {
       return;
     }
     e.bloqueado = true;
-    mensaje(`Era: ${e.q.solucion}`, 'mal');
+    const solucion = `${e.q.solucion}${e.q.explica ? `. ${e.q.explica}` : ''}`;
+    mensaje(`Era: ${solucion}`, 'mal');
     if (e.q.palabra) e.q.alAcertar?.();
-    else if (perfil.leerEnVoz) hablar(`La respuesta era ${e.q.solucion}`);
+    else if (perfil.leerEnVoz) hablar(`La respuesta era ${solucion}`);
     $('#siguiente').innerHTML = '<button class="btn" data-accion="siguiente">Probar otra ➜</button>';
   }
 

@@ -795,7 +795,7 @@ img.visual.en-opcion { width: 80px; height: 80px; }
 .grande-juego img { width: 160px; height: 160px; object-fit: contain; }
 
 .arena { flex: 1; display: grid; grid-template-columns: 1fr; gap: 16px; }
-@media (orientation: landscape) { .juego-zona { --hueco-ancho: 41vw; } .arena { grid-template-columns: 0.7fr 2.3fr; } .arena .juego-zona { --hueco-ancho: 32vw; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }
+@media (orientation: landscape) { .juego-zona { --hueco-ancho: 41vw; } .arena { grid-template-columns: minmax(0, 0.7fr) minmax(0, 2.3fr); } .arena .juego-zona { --hueco-ancho: 32vw; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }
 .jefe-caja {
   position: relative; background: linear-gradient(180deg, #2d2350, #5b3fa8); color: #fff;
   border-radius: 32px; box-shadow: var(--sombra); padding: 20px;
@@ -924,6 +924,26 @@ body.herido::after {
 .mapa[data-tema="selva"] { background: linear-gradient(180deg, #a9b0b3, #c3c7c6 22%, #7f8a85 22%, #59645f); }
 .mapa[data-tema="selva"] .mapa-luz { background: radial-gradient(circle at 88% 9%, #ffd23f 0 36px, transparent 38px), linear-gradient(180deg, #8fdcff, #d6f5e4 22%, #58c06a 22%, #1f7a45); }
 .mundo[data-tema="selva"] { background: linear-gradient(180deg, #2f9e5b, #14532f); }
+/* El mar empieza negro de tinta y se aclara */
+.mapa[data-tema="mar"] { background: linear-gradient(180deg, #2b3550, #151b30 70%, #2a2833 88%, #3a3540); }
+.mapa[data-tema="mar"] .mapa-luz { background: radial-gradient(ellipse at 50% -10%, rgba(255, 255, 255, .55), transparent 45%), linear-gradient(180deg, #5fd3f3, #1b8fd0 45%, #0f5fa8 86%, #f0d9a0 87%, #d9b56d); }
+.mundo[data-tema="mar"] { background: linear-gradient(180deg, #1b9fd8, #0b3f7d); }
+.arena .en-lista { grid-template-columns: minmax(0, 1fr); }
+.arena .en-lista .opcion-ingles { overflow-wrap: anywhere; }
+@media (orientation: portrait) {
+  /* Sitio para la solución: el altavoz queda a un lado y las respuestas son algo más bajas */
+  .reto:not(.reto-puerta) .tarjeta-juego { padding: 24px 84px 20px; }
+  .reto-pergamino .opcion-ingles, .arena .en-lista:not(.con-figuras) .opcion-ingles { min-height: 72px; }
+  .arena .tarjeta-juego > .figura { max-height: 18vh; }
+  .reto .jefe-caja { flex-direction: row; justify-content: center; gap: 24px; padding-block: 8px; }
+  .reto .jefe { font-size: 4rem; }
+}
+@media (orientation: landscape) {
+  .arena .opciones-juego:not(.en-lista) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .arena.reto-pergamino .opciones-juego { grid-template-columns: minmax(0, 1fr); }
+  .arena .opcion-ingles { font-size: 1.35rem; padding: 8px 4px; }
+  .reto-pergamino .tarjeta-juego { padding: 76px 22px 12px; }
+}
 .mundo.cerrado { filter: grayscale(.8); }
 
 /* ---------- Mochila ---------- */
@@ -960,13 +980,13 @@ body.herido::after {
 
 .preguntas .tarjeta-juego { padding: 80px 24px 24px; }
 /* El dibujo va centrado y deja libre la esquina del altavoz */
-.preguntas .tarjeta-juego:has(> .figura) { padding-top: 24px; }
+:is(.preguntas, .arena) .tarjeta-juego:has(> .figura) { padding-top: 24px; }
 .preguntas .opciones-ingles { grid-template-columns: 1fr; }
-.preguntas .con-figuras .opcion-ingles { min-height: 130px; padding: 6px; }
-.preguntas .con-figuras .figura { max-height: 19vh; }
+:is(.preguntas, .arena) .con-figuras .opcion-ingles { min-height: 130px; padding: 6px; }
+:is(.preguntas, .arena) .con-figuras .figura { max-height: 19vh; }
 @media (orientation: portrait) {
   .preguntas { grid-template-rows: 1fr auto; }
-  .preguntas .con-figuras { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); grid-auto-flow: column; grid-auto-columns: 1fr; }
+  :is(.preguntas, .arena) .con-figuras { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); grid-auto-flow: column; grid-auto-columns: 1fr; }
 }
 .ordenar { display: flex; flex-direction: column; justify-content: center; gap: 28px; }
 .huecos-orden, .piezas-orden { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }

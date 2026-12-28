@@ -70,6 +70,40 @@ function elegirRonda(preguntas, memoria) {
   return barajar(ronda);
 }
 
+// ---------- Preguntas sueltas para la aventura ----------
+
+// Devuelve una función que da preguntas de opciones con el formato de juegos.js.
+// Con ayuda (2 o más), salen del nivel anterior.
+export async function crearPreguntas(materia, nivel) {
+  const deOpciones = (n) => n.preguntas.filter((p) => !p.ordenar);
+  const actual = await cargarNivel(materia, nivel);
+  const anterior = actual.disponibles.filter((n) => n < actual.nivelUsado).at(-1);
+  const grupos = [deOpciones(actual)];
+  if (anterior) grupos.push(deOpciones(await cargarNivel(materia, anterior)));
+  const mazos = grupos.map(() => []);
+  return (ayuda = 0) => {
+    const g = ayuda >= 2 ? grupos.length - 1 : 0;
+    if (!mazos[g].length) mazos[g] = barajar(grupos[g]);
+    const def = mazos[g].pop();
+    const p = def.generar ? generarGeometria(def) : def;
+    const opciones = barajar(p.opciones.map((o, k) => ({
+      html: o.figura ? dibujar(o.figura) : esc(o), texto: o.figura ? '' : o, correcta: k === 0
+    })));
+    const visual = p.figura ? dibujar(p.figura) : p.emoji ? `<span class="visual grande-juego">${esc(p.emoji)}</span>` : '';
+    const leibles = opciones.map((o) => o.texto).filter(Boolean);
+    return {
+      materia, opciones,
+      enLista: true, // una respuesta por fila: los textos pueden ser largos
+      conFiguras: opciones.some((o) => !o.texto),
+      html: `${visual}<p class="enunciado">${esc(p.pregunta)}</p>`,
+      voz: () => hablar(`${p.pregunta}${leibles.length ? ` ${leibles.slice(0, -1).join(', ')} o ${leibles.at(-1)}.` : ''}`),
+      pista: 'Vuelve a leer la pregunta y piensa en las que quedan.',
+      solucion: p.opciones[0].figura ? 'la marcada en naranja' : p.opciones[0],
+      explica: p.explica
+    };
+  };
+}
+
 // ---------- Pantalla ----------
 
 export const pantallaPreguntas = (materia) => (cont) => pantalla(cont, materia);

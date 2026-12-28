@@ -5,6 +5,7 @@ import { indice, cargarJSON } from './contenido.js';
 import { hablar, callar, sonido } from './audio.js';
 import { registrar, comprobarLogros, celebrarLogros } from './recompensas.js';
 import { generar, textoVoz } from './matematicas.js';
+import { crearPreguntas } from './preguntas.js';
 import { esc, cabecera, actualizarCabecera, lluviaEstrellas, temblar, preguntar, elegir, formatoNumero } from './ui.js';
 
 const DURACION_CONTRARRELOJ = 60; // segundos
@@ -39,7 +40,8 @@ const aJefe = (nombre) => (nombre.startsWith('el ') ? 'al ' + nombre.slice(3) : 
 
 // ---------- Generador de preguntas mixtas ----------
 
-export async function crearFuente(perfil, { dificil = false } = {}) {
+// materias: de qué se pregunta. Si falta, mates e inglés.
+export async function crearFuente(perfil, { dificil = false, materias = null } = {}) {
   const cfg = await cargarJSON('data/matematicas/niveles.json');
   const nivelMates = cfg.niveles.find((l) => l.nivel === perfil.niveles.mates) || cfg.niveles.filter((l) => l.nivel <= perfil.niveles.mates).at(-1) || cfg.niveles[0];
   // En el jefe final, los pasos más difíciles que ya ha alcanzado
@@ -114,6 +116,28 @@ export async function crearFuente(perfil, { dificil = false } = {}) {
     };
   }
 
+  if (materias?.length) {
+    const dar = {};
+    await Promise.all(materias.map(async (m) => {
+      if (m === 'mates') dar[m] = preguntaMates;
+      else if (m === 'ingles') { if (palabras.length >= 4) dar[m] = preguntaIngles; }
+      else {
+        try {
+          dar[m] = await crearPreguntas(m, perfil.niveles[m]);
+        } catch (e) {
+          console.warn(`Aventura sin ${m}:`, e.message);
+        }
+      }
+    }));
+    if (!Object.keys(dar).length) dar.mates = preguntaMates;
+    // Salen todas las materias antes de repetir ninguna
+    let turno = [];
+    return ({ ayuda = 0 } = {}) => {
+      if (!turno.length) turno = barajar(Object.keys(dar));
+      return dar[turno.pop()](ayuda);
+    };
+  }
+
   // materia: 'mates', 'ingles' o nada (mezcla). ayuda: 0 = normal; cuanto mayor, más fácil.
   return ({ materia, ayuda = 0 } = {}) => {
     const ingles = palabras.length >= 4 && (materia ? materia === 'ingles' : Math.random() < 0.5);
@@ -141,8 +165,8 @@ export function htmlPregunta(q) {
       <button class="btn-redondo leer" data-accion="leer" aria-label="Leer en voz alta">🔊</button>
       ${q.html}
     </div>
-    <div class="opciones-ingles opciones-juego">
-      ${q.opciones.map((o, k) => `<button class="opcion-ingles" data-opcion="${k}">${o.html}</button>`).join('')}
+    <div class="opciones-ingles opciones-juego ${q.conFiguras ? 'con-figuras' : ''} ${q.enLista ? 'en-lista' : ''}">
+      ${q.opciones.map((o, k) => `<button class="opcion-ingles" data-opcion="${k}" ${q.conFiguras ? `aria-label="Dibujo ${k + 1}"` : ''}>${o.html}</button>`).join('')}
     </div>`;
 }
 
@@ -323,12 +347,13 @@ export async function jefeFinal(cont, perfil, {
   vidaMax = VIDA_JEFE,
   corazonesMax = CORAZONES,
   dificil = true,
+  materias = null,
   volver = { pantalla: 'juegos', params: {}, texto: '🎮 Juegos' },
   repetir = { juego: 'jefe' },
   alGanar = null,
   alPerder = null
 } = {}) {
-  const siguientePregunta = await crearFuente(perfil, { dificil });
+  const siguientePregunta = await crearFuente(perfil, { dificil, materias });
   const estado = { vida: vidaMax, corazones: corazonesMax, combo: 0, estrellas: 0, q: null, bloqueado: false, fin: false, logros: [] };
 
   cont.innerHTML = `
